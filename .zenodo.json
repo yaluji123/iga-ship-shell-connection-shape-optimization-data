@@ -1,7 +1,6 @@
 {
-  "title": "Replication data for Stress-driven isogeometric shape optimization at shell connections in ship structures",
+  "title": "Replication data for Isogeometric shape optimization of shell connections using a shared spline curve",
   "upload_type": "dataset",
-  "version": "1.6.1",
   "creators": [
     {
       "name": "Ji, Yuheng",
@@ -28,17 +27,17 @@
       "affiliation": "State Key Laboratory of Ocean Engineering, Shanghai Jiao Tong University, Shanghai 200240, China; School of Ocean and Civil Engineering, Shanghai Jiao Tong University, Shanghai, 200240, China"
     }
   ],
-  "description": "<p>Replication inputs and numerical records for shell and joint verification, the single-edge cantilever, the flat T-beam, and the jointly reshaped hatch corner and coaming. The hatch data include matched adjoint and finite difference searches, 90 mm fixed-distance sampling, comparisons of projection derivatives, and deck-junction and coaming-root stress peaks.</p>",
+  "description": "<p>Inputs, numerical results and verification scripts for isogeometric shape optimization of shell connections using a shared spline curve. The collection covers shell and joint tests, a non-coplanar shell pair with a fixed attachment, a plate with a hole under biaxial tension, a groin vault and a ship hatch with a coaming.</p><p>The shell-pair study compares two ways of extending the joint displacement over the shell surfaces and tests reversal of the curve parameter. The vault study includes the bearing constraints, shape derivatives, rigid-body and rotational symmetry checks for each load case, searches on two meshes with two endpoint weighting rules, and independent finite element evaluations. The hatch records include stress paths, local peaks and adjoint and finite difference searches.</p>",
   "access_right": "open",
   "license": "other-closed",
   "keywords": [
-    "shape optimization",
     "isogeometric analysis",
-    "shells",
-    "moving trimmed interfaces",
+    "shell connections",
+    "shape optimization",
     "Nitsche coupling",
-    "adjoint sensitivity",
-    "hatch corner",
-    "coaming"
-  ]
+    "fixed attachment",
+    "groin vault",
+    "hatch corner"
+  ],
+  "version": "1.7.0"
 }

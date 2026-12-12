@@ -1,0 +1,3 @@
+method,iterations,perturbations,equilibrium,KS_adjoint,compliance_adjoint,auxiliary_KS_adjoint,direct_checks,total_rhs,KS_MPa,stationarity
+analytic,28,0,35,34,34,1,3,107,49.008552058527584,7.065980505767673e-08
+central,28,168,202,2,2,1,3,210,49.008552058527684,7.184284160298454e-08

@@ -1,0 +1,14 @@
+[
+  {
+    "chart": 0,
+    "relative_M_error": 2.522330646455617e-16,
+    "relative_G_error": 2.6487425899569194e-16,
+    "relative_K_error": 6.222013336329789e-16
+  },
+  {
+    "chart": 1,
+    "relative_M_error": 3.130240493272463e-16,
+    "relative_G_error": 3.0042126991408834e-16,
+    "relative_K_error": 7.089040591874225e-16
+  }
+]

@@ -1,0 +1,380 @@
+[
+  {
+    "tol": 5e-14,
+    "mesh": "4x3",
+    "design": "published",
+    "relative_changes": {
+      "vm_MPa": 0.0,
+      "bending_Nm": 0.0
+    },
+    "numerical_nullity": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "min_kept_relative": 4.528181116032749e-11,
+    "max_zero_energy_flux_ratio": 2.089414469441161e-12
+  },
+  {
+    "tol": 5e-14,
+    "mesh": "4x3",
+    "design": "6x4",
+    "relative_changes": {
+      "vm_MPa": 0.0,
+      "bending_Nm": 0.0
+    },
+    "numerical_nullity": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "min_kept_relative": 3.565919114015676e-10,
+    "max_zero_energy_flux_ratio": 1.2246439461712487e-12
+  },
+  {
+    "tol": 5e-14,
+    "mesh": "6x4",
+    "design": "published",
+    "relative_changes": {
+      "vm_MPa": 0.0,
+      "bending_Nm": 0.0
+    },
+    "numerical_nullity": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "min_kept_relative": 4.480289509441971e-12,
+    "max_zero_energy_flux_ratio": 1.013339081127595e-11
+  },
+  {
+    "tol": 5e-14,
+    "mesh": "6x4",
+    "design": "6x4",
+    "relative_changes": {
+      "vm_MPa": 0.0,
+      "bending_Nm": 0.0
+    },
+    "numerical_nullity": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "min_kept_relative": 6.954972550613035e-11,
+    "max_zero_energy_flux_ratio": 1.943455101643863e-12
+  },
+  {
+    "tol": 5e-14,
+    "mesh": "8x6",
+    "design": "published",
+    "relative_changes": {
+      "vm_MPa": 0.0,
+      "bending_Nm": 0.0
+    },
+    "numerical_nullity": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "min_kept_relative": 5.50654215258624e-13,
+    "max_zero_energy_flux_ratio": 1.4294811541673086e-11
+  },
+  {
+    "tol": 5e-14,
+    "mesh": "8x6",
+    "design": "6x4",
+    "relative_changes": {
+      "vm_MPa": 0.0,
+      "bending_Nm": 0.0
+    },
+    "numerical_nullity": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "min_kept_relative": 1.1248905879801178e-11,
+    "max_zero_energy_flux_ratio": 4.9999062419432e-12
+  },
+  {
+    "tol": 2e-13,
+    "mesh": "4x3",
+    "design": "published",
+    "relative_changes": {
+      "vm_MPa": 0.0,
+      "bending_Nm": 0.0
+    },
+    "numerical_nullity": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "min_kept_relative": 4.528181116032749e-11,
+    "max_zero_energy_flux_ratio": 2.089414469441161e-12
+  },
+  {
+    "tol": 2e-13,
+    "mesh": "4x3",
+    "design": "6x4",
+    "relative_changes": {
+      "vm_MPa": 0.0,
+      "bending_Nm": 0.0
+    },
+    "numerical_nullity": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "min_kept_relative": 3.565919114015676e-10,
+    "max_zero_energy_flux_ratio": 1.2246439461712487e-12
+  },
+  {
+    "tol": 2e-13,
+    "mesh": "6x4",
+    "design": "published",
+    "relative_changes": {
+      "vm_MPa": 0.0,
+      "bending_Nm": 0.0
+    },
+    "numerical_nullity": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "min_kept_relative": 4.480289509441971e-12,
+    "max_zero_energy_flux_ratio": 1.013339081127595e-11
+  },
+  {
+    "tol": 2e-13,
+    "mesh": "6x4",
+    "design": "6x4",
+    "relative_changes": {
+      "vm_MPa": 0.0,
+      "bending_Nm": 0.0
+    },
+    "numerical_nullity": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "min_kept_relative": 6.954972550613035e-11,
+    "max_zero_energy_flux_ratio": 1.943455101643863e-12
+  },
+  {
+    "tol": 2e-13,
+    "mesh": "8x6",
+    "design": "published",
+    "relative_changes": {
+      "vm_MPa": 0.0,
+      "bending_Nm": 0.0
+    },
+    "numerical_nullity": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "min_kept_relative": 5.50654215258624e-13,
+    "max_zero_energy_flux_ratio": 1.4294811541673086e-11
+  },
+  {
+    "tol": 2e-13,
+    "mesh": "8x6",
+    "design": "6x4",
+    "relative_changes": {
+      "vm_MPa": 0.0,
+      "bending_Nm": 0.0
+    },
+    "numerical_nullity": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "min_kept_relative": 1.1248905879801178e-11,
+    "max_zero_energy_flux_ratio": 4.9999062419432e-12
+  },
+  {
+    "tol": 1e-12,
+    "mesh": "4x3",
+    "design": "published",
+    "relative_changes": {
+      "vm_MPa": 0.0,
+      "bending_Nm": 0.0
+    },
+    "numerical_nullity": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "min_kept_relative": 4.528181116032749e-11,
+    "max_zero_energy_flux_ratio": 2.089414469441161e-12
+  },
+  {
+    "tol": 1e-12,
+    "mesh": "4x3",
+    "design": "6x4",
+    "relative_changes": {
+      "vm_MPa": 0.0,
+      "bending_Nm": 0.0
+    },
+    "numerical_nullity": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "min_kept_relative": 3.565919114015676e-10,
+    "max_zero_energy_flux_ratio": 1.2246439461712487e-12
+  },
+  {
+    "tol": 1e-12,
+    "mesh": "6x4",
+    "design": "published",
+    "relative_changes": {
+      "vm_MPa": 0.0,
+      "bending_Nm": 0.0
+    },
+    "numerical_nullity": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "min_kept_relative": 4.480289509441971e-12,
+    "max_zero_energy_flux_ratio": 1.013339081127595e-11
+  },
+  {
+    "tol": 1e-12,
+    "mesh": "6x4",
+    "design": "6x4",
+    "relative_changes": {
+      "vm_MPa": 0.0,
+      "bending_Nm": 0.0
+    },
+    "numerical_nullity": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "min_kept_relative": 6.954972550613035e-11,
+    "max_zero_energy_flux_ratio": 1.943455101643863e-12
+  },
+  {
+    "tol": 1e-12,
+    "mesh": "8x6",
+    "design": "published",
+    "relative_changes": {
+      "vm_MPa": -2.577420084026727e-07,
+      "bending_Nm": 2.1929558304822905e-06
+    },
+    "numerical_nullity": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "min_kept_relative": 1.8342133836993139e-10,
+    "max_zero_energy_flux_ratio": 9.055030341293462e-08
+  },
+  {
+    "tol": 1e-12,
+    "mesh": "8x6",
+    "design": "6x4",
+    "relative_changes": {
+      "vm_MPa": 0.0,
+      "bending_Nm": 0.0
+    },
+    "numerical_nullity": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "min_kept_relative": 1.1248905879801178e-11,
+    "max_zero_energy_flux_ratio": 4.9999062419432e-12
+  }
+]

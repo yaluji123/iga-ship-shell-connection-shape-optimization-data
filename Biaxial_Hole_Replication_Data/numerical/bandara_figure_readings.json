@@ -1,0 +1,62 @@
+{
+  "paper_doi": "10.1016/j.cma.2015.11.015",
+  "source": "Published vector graphics in Bandara, R\u00fcberg and Cirak (2016), Figs. 16 and 17",
+  "author_data_doi": "10.17863/CAM.68961",
+  "author_archive_note": "The publicly archived ZIP lists figures 1, 8, 10, 11, 18, 19, 22, 23, 25 and 27, but contains no data for figures 16 or 17.",
+  "figure17": {
+    "L_over_D": 4,
+    "author_immersed_mesh_spacing_over_D": 0.01,
+    "axis_ratios": [
+      {
+        "alpha": 0.5,
+        "reported_axis_ratio_graph": 0.5026100449074272,
+        "marker_centre_xy_pdf_points": [
+          314.10850524902344,
+          153.44171142578125
+        ]
+      },
+      {
+        "alpha": 0.7,
+        "reported_axis_ratio_graph": 0.7112026356907867,
+        "marker_centre_xy_pdf_points": [
+          340.72900390625,
+          134.676513671875
+        ]
+      }
+    ],
+    "axis_origin": [
+      248.27200317382812,
+      198.65701293945312
+    ],
+    "axis_unit_ratio": [
+      380.0299987792969,
+      108.69601440429688
+    ]
+  },
+  "figure16": {
+    "author_immersed_mesh_spacing_over_D": 0.04,
+    "note": "Only the signed plotted ordinate is given. The caption calls it a relative error and then defines it as a difference.",
+    "error_ordinates": [
+      {
+        "alpha": 0.5,
+        "length_over_diameter": 4,
+        "error_ordinate_graph": 0.027785464972318145
+      },
+      {
+        "alpha": 0.5,
+        "length_over_diameter": 7,
+        "error_ordinate_graph": 0.0009630434981015993
+      },
+      {
+        "alpha": 0.7,
+        "length_over_diameter": 4,
+        "error_ordinate_graph": 0.014697255704616998
+      },
+      {
+        "alpha": 0.7,
+        "length_over_diameter": 7,
+        "error_ordinate_graph": -0.001275924936827039
+      }
+    ]
+  }
+}

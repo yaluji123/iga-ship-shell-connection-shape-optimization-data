@@ -9,7 +9,7 @@ on penalty calibration, or in both. The reference differences assemble and
 recalibrate both perturbed configurations. The coefficient order is beta_x,
 beta_y, gamma_x, gamma_y. The response order is KS (MPa) and reaction (N).
 
-The nodal results use the same five shapes and two meshes as Table 5.
+The nodal results use the same five shapes and two meshes as Table 7.
 For the deck, first average the two stress values at a common node and then
 take the maximum over the shared nodes. For the coaming, take the largest
 face value over the same nodes at deck elevation. Element nodal von Mises
@@ -27,4 +27,4 @@ From this directory in a working copy:
 The projection script uses NumPy, SciPy, threadpoolctl and the hatch model
 dependencies specified in the [parent README](../README.md). The first command
 recomputes the derivatives and fresh equilibria. The second uses the stored
-finite element stress values. The third reproduces Fig. 7(e,f).
+finite element stress values. The third reproduces Fig. 8(e,f).

@@ -1,0 +1,5595 @@
+{
+  "analytic": {
+    "iteration_count": 28,
+    "factorizations": 35,
+    "right_hand_sides": 107,
+    "by_role": {
+      "equilibrium": 35,
+      "KS_adjoint": 34,
+      "compliance_adjoint": 34,
+      "auxiliary_KS_adjoint": 1,
+      "direct_checks": 3
+    },
+    "final_beta_mm": [
+      13.955627128441579,
+      -15.426423676821774,
+      -34.22365016756445
+    ],
+    "kkt": {
+      "tolerance": 1e-06,
+      "margins": [
+        0.6518081376918682,
+        0.04788360149879789,
+        0.45543795551098376,
+        0.4952626031983414
+      ],
+      "multipliers": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stationarity_relative": 7.065980505767673e-08,
+      "primal_violation": 0.0,
+      "complementarity": 0.0,
+      "passed": true
+    },
+    "evaluations": [
+      {
+        "evaluation": 0,
+        "stage": "initial_value",
+        "record_sha256": "60daffedd3549769d03641a26679a73ba01f6502c0601d4fbecfbddaa512ec17",
+        "source_output_sha256": "44bfb1ff8aabe6d00eddeb69450c5cde34070c0f25b23e5a10a5b3bee03de8a8",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          48,
+          -96,
+          96
+        ],
+        "KS_MPa": 75.48818309329806,
+        "compliance_Nmm": 2535.9929530652785,
+        "volume_mm3": 1900603.0482678877
+      },
+      {
+        "evaluation": 1,
+        "stage": "optimization",
+        "record_sha256": "c67a7a75877b4a68ac792044af7083762a6f0d656415f8ea524182033936b62d",
+        "source_output_sha256": "dd0e23a38ea30acb1f71498d65b45e5efb0f24e33391a4042ebafa3dd55d2c1d",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          48,
+          -96,
+          96
+        ],
+        "KS_MPa": 75.48818309329806,
+        "compliance_Nmm": 2535.9929530652785,
+        "volume_mm3": 1900603.0482678877,
+        "ks_gradient": [
+          -0.07979313058316186,
+          -0.06490222413928098,
+          0.07700069168277109
+        ],
+        "compliance_gradient": [
+          -6.942081814810115,
+          -4.480628959109499,
+          6.418553137998801
+        ],
+        "volume_gradient": [
+          944.1761201628241,
+          857.2269784303394,
+          1087.3011074806898
+        ]
+      },
+      {
+        "evaluation": 2,
+        "stage": "optimization",
+        "record_sha256": "1d6c80fce0f15d4848a6829a7f30bd91222fe63d0e7ad2f81bf13089203d4e01",
+        "source_output_sha256": "f0870f4e060796a65629fabab893a60635445370d85fc9dce16d0cf347d09b59",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          52.032194685947886,
+          -94.95945054084513,
+          91.67820820675331
+        ],
+        "KS_MPa": 74.71449297398684,
+        "compliance_Nmm": 2473.386926104499,
+        "volume_mm3": 1900625.4394569641,
+        "ks_gradient": [
+          -0.09486686429327976,
+          -0.06338264023472695,
+          0.08716766164272095
+        ],
+        "compliance_gradient": [
+          -7.411477107759193,
+          -4.668615275025215,
+          6.945239622170013
+        ],
+        "volume_gradient": [
+          948.7136182151565,
+          859.9950135326351,
+          1081.8210710514097
+        ]
+      },
+      {
+        "evaluation": 3,
+        "stage": "optimization",
+        "record_sha256": "1da20794a3fbf22f58efcf30218097d38545f2e87df1c5b5efb6bf9e5a24d2f5",
+        "source_output_sha256": "59099bc19723c0175c2398157b92f7823d1e6b56f4554663d35a3b3971b5d03e",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          81.75873589175112,
+          -91.09192519812115,
+          62.511968913313325
+        ],
+        "KS_MPa": 66.82359012842315,
+        "compliance_Nmm": 1967.8543233010216,
+        "volume_mm3": 1901667.8805388792,
+        "ks_gradient": [
+          -0.1850627325708456,
+          -0.09892535336654151,
+          0.12093810616187119
+        ],
+        "compliance_gradient": [
+          -8.90712953749513,
+          -7.361861610631381,
+          7.79104988729707
+        ],
+        "volume_gradient": [
+          980.783654250459,
+          878.6697602409806,
+          1043.2127411622603
+        ]
+      },
+      {
+        "evaluation": 4,
+        "stage": "optimization",
+        "record_sha256": "8b89b8cf51e6983f60394a2336732773217b94005258187846ec5f2b30609776",
+        "source_output_sha256": "13faa8bd7c4c1f578835ae98e795b508c67264b7492b537b18fa74373b6b42a5",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          188.60944864066352,
+          11.219370255827705,
+          -185.1770224003596
+        ],
+        "KS_MPa": 54.26586584086198,
+        "compliance_Nmm": 1635.237352984591,
+        "volume_mm3": 1900629.3905547785,
+        "ks_gradient": [
+          0.003582508596953256,
+          0.0509525343488048,
+          -0.04297514817932552
+        ],
+        "compliance_gradient": [
+          -0.797047668809429,
+          7.443346835007427,
+          -6.793689082502381
+        ],
+        "volume_gradient": [
+          1144.9161724454793,
+          1078.0751140939508,
+          722.7847175933866
+        ]
+      },
+      {
+        "evaluation": 5,
+        "stage": "optimization",
+        "record_sha256": "9f736cbf316e24d193ca2045c26c347671fc86bf3e0e65dd4e05d9a2080ce489",
+        "source_output_sha256": "c063c29d187308fc724d8e978ff51230562a1af5208f5dc4f06764cac12d0dde",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          186.4821057690656,
+          4.860334781679956,
+          -176.0893241283306
+        ],
+        "KS_MPa": 53.59893794386787,
+        "compliance_Nmm": 1530.3068589000015,
+        "volume_mm3": 1897965.8928981032,
+        "ks_gradient": [
+          0.007664347667719208,
+          0.04169743352902762,
+          -0.03631825657168723
+        ],
+        "compliance_gradient": [
+          -0.6451143681572146,
+          7.094569447426261,
+          -6.41129405312072
+        ],
+        "volume_gradient": [
+          1140.912923746806,
+          1072.292350845869,
+          730.9552391059688
+        ]
+      },
+      {
+        "evaluation": 6,
+        "stage": "optimization",
+        "record_sha256": "251b9a5e65c1bd2ea9d104431f68934bd007f13dfd76daabc80067965c172bbe",
+        "source_output_sha256": "3361b5727525d42a6f8bb5295013ffb1699f62f1e0cc3f7dc5687736209ece45",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          171.95749482291816,
+          -34.26309766081433,
+          -119.16184504184719
+        ],
+        "KS_MPa": 51.597268618004136,
+        "compliance_Nmm": 1147.3159181614826,
+        "volume_mm3": 1883769.592500997,
+        "ks_gradient": [
+          0.021835822206687384,
+          -0.0004146978466095831,
+          -0.005118687184009138
+        ],
+        "compliance_gradient": [
+          1.0207166344842622,
+          -0.20713282295639754,
+          -0.853333842132576
+        ],
+        "volume_gradient": [
+          1112.4510288586735,
+          1027.6079006127827,
+          793.7490653848431
+        ]
+      },
+      {
+        "evaluation": 7,
+        "stage": "optimization",
+        "record_sha256": "104a53854a194d86a96f27310912dfe2eed534dd3281ab764550b76a5bd3fc5c",
+        "source_output_sha256": "bddf613d2e44ae6d43815afeb2453f3d2f667c64f8582c186e0ea21a818e2734",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          162.41171245200698,
+          -53.579515202555456,
+          -90.49140467705125
+        ],
+        "KS_MPa": 51.52590638309537,
+        "compliance_Nmm": 1179.873460291687,
+        "volume_mm3": 1876964.3023028027,
+        "ks_gradient": [
+          0.019558939150494635,
+          -0.016797828318475837,
+          0.003520368596176625
+        ],
+        "compliance_gradient": [
+          1.470495129447373,
+          -3.2129908545902253,
+          0.9921657054338693
+        ],
+        "volume_gradient": [
+          1094.9934271457898,
+          999.3978340757426,
+          833.3765354476495
+        ]
+      },
+      {
+        "evaluation": 8,
+        "stage": "optimization",
+        "record_sha256": "ada396c2e1e8f9a63d35819a232772037c03b86464423f547e11484ffa85faba",
+        "source_output_sha256": "e34e751caa9acd91bb8de5bee467319480332c2044cb49ceda9533de3065dee0",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          165.04043109488418,
+          -44.112188206456025,
+          -104.12154506258462
+        ],
+        "KS_MPa": 51.44454362343012,
+        "compliance_Nmm": 1147.9644051471932,
+        "volume_mm3": 1878150.7886742083,
+        "ks_gradient": [
+          0.021430342000558454,
+          -0.00813722534671139,
+          -0.000650601520611381
+        ],
+        "compliance_gradient": [
+          1.3439524569915375,
+          -2.1360347627310063,
+          0.3451178919024319
+        ],
+        "volume_gradient": [
+          1102.3887693305378,
+          1013.1116619178036,
+          814.4212396168621
+        ]
+      },
+      {
+        "evaluation": 9,
+        "stage": "optimization",
+        "record_sha256": "dee42e492f9789f6f36d54aa2994a6858e755c3fd7003bc5f04b9ef2fc545f87",
+        "source_output_sha256": "4bdcdd18a4724656eb3bffb2de6cf873af9f093e5be0428e51d29dc24bc9dcff",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          162.48004221169012,
+          -43.112569891174076,
+          -104.96001741865703
+        ],
+        "KS_MPa": 51.38244526159199,
+        "compliance_Nmm": 1142.2817110884362,
+        "volume_mm3": 1875660.015293971,
+        "ks_gradient": [
+          0.021440086416661022,
+          -0.0075878398810756,
+          -0.0009142920496730614
+        ],
+        "compliance_gradient": [
+          1.3029577760311475,
+          -1.9529210661319205,
+          0.24653345440598598
+        ],
+        "volume_gradient": [
+          1101.3127123247248,
+          1013.7774408934482,
+          813.929483884978
+        ]
+      },
+      {
+        "evaluation": 10,
+        "stage": "optimization",
+        "record_sha256": "1ca83897708cd4f20b04cd14f928dd46752db3d6b2a32d039a65276b65a3ce3b",
+        "source_output_sha256": "bfbf3869adc6a78b19c278505d6209b6e6f17fcf44a6f2d82035991e14b89324",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          148.11516068248272,
+          -41.16125080709606,
+          -104.50807650960456
+        ],
+        "KS_MPa": 51.06273719353949,
+        "compliance_Nmm": 1121.2623711958236,
+        "volume_mm3": 1862245.4422329697,
+        "ks_gradient": [
+          0.020954165524290407,
+          -0.007062756673311226,
+          -0.0010893519268008883
+        ],
+        "compliance_gradient": [
+          1.1598607812555644,
+          -1.4882248838870848,
+          0.022307560598658537
+        ],
+        "volume_gradient": [
+          1092.9269533299066,
+          1012.5566973496813,
+          817.9119349575454
+        ]
+      },
+      {
+        "evaluation": 11,
+        "stage": "optimization",
+        "record_sha256": "95ddfe8dc79a48247e73019c347a3a6a41bca03459ce7e649bb4633f035f84e3",
+        "source_output_sha256": "f1bb39a5680d91c83a161f6dbf070ec3916a60809905b3d9d9b18fb036caca62",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          70.23735214071411,
+          -36.557148767833695,
+          -93.22215212908512
+        ],
+        "KS_MPa": 49.62342639632049,
+        "compliance_Nmm": 1051.1574914561952,
+        "volume_mm3": 1793237.7320887872,
+        "ks_gradient": [
+          0.01364430349166864,
+          -0.001135217647284313,
+          -0.0034094767067947146
+        ],
+        "compliance_gradient": [
+          0.39327247971883544,
+          0.44033799415447145,
+          -0.8831426954871026
+        ],
+        "volume_gradient": [
+          1038.7659491682664,
+          996.8721293679273,
+          852.5105366540569
+        ]
+      },
+      {
+        "evaluation": 12,
+        "stage": "optimization",
+        "record_sha256": "b38b1b05326d3297ac80666c6a7f44aa26f5a906505f88d0752cd581dcb8b37e",
+        "source_output_sha256": "5b1004d99178d05322420faa589c4ca35771a7a1fd2940c290bb759eef31acfe",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -214.40576388234717,
+          -33.65753578691479,
+          4.703232266128561
+        ],
+        "KS_MPa": 52.19264424009249,
+        "compliance_Nmm": 1109.3109426332614,
+        "volume_mm3": 1627888.9386522332,
+        "ks_gradient": [
+          -0.0212651079480878,
+          -0.01318505338099642,
+          0.009794353059071191
+        ],
+        "compliance_gradient": [
+          -1.075733773531592,
+          0.9416714731432343,
+          -0.07288806814073612
+        ],
+        "volume_gradient": [
+          810.7071947136267,
+          895.7288686294664,
+          1061.4517084263675
+        ]
+      },
+      {
+        "evaluation": 13,
+        "stage": "optimization",
+        "record_sha256": "3ec20fa55070585ad78b72d49c1a0d2d9d988912b6f682336b463d7a3d93dff5",
+        "source_output_sha256": "667b505fe6d256a89c9ce28886d72250defa6a7c1063097bb7ba2c2c69e00c8e",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -20.13022498770156,
+          -39.065504464143906,
+          -68.73983646116275
+        ],
+        "KS_MPa": 49.49349858647924,
+        "compliance_Nmm": 1028.47447916363,
+        "volume_mm3": 1721878.7997983177,
+        "ks_gradient": [
+          -0.035238852957175965,
+          0.11261395923422257,
+          -0.06720191189347859
+        ],
+        "compliance_gradient": [
+          -0.8415781317702353,
+          4.6090957566239315,
+          -3.1066527870001
+        ],
+        "volume_gradient": [
+          963.3158718492639,
+          965.5168437498559,
+          912.4338041952973
+        ]
+      },
+      {
+        "evaluation": 14,
+        "stage": "optimization",
+        "record_sha256": "13320e8c98a2aa6a2f94ff272829761f4d9048c45de1fb24ddc638e160a283ec",
+        "source_output_sha256": "0ca1e8ace68ef2263eec3e7452214b9370ac914a27eeb42a46816e4b625c1887",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -262.72513275258166,
+          -61.652641061760406,
+          90.5966070022505
+        ],
+        "KS_MPa": 54.8997756388691,
+        "compliance_Nmm": 1456.3391033246005,
+        "volume_mm3": 1661723.848461635,
+        "ks_gradient": [
+          -0.019309943747796543,
+          -0.03277848506364826,
+          0.02224658258551752
+        ],
+        "compliance_gradient": [
+          0.24139253154234663,
+          -7.525375293400188,
+          5.232615334106196
+        ],
+        "volume_gradient": [
+          758.0391852550875,
+          835.6078287417233,
+          1164.8497048479048
+        ]
+      },
+      {
+        "evaluation": 15,
+        "stage": "optimization",
+        "record_sha256": "b1473e9d5e065e92529a5379368f0c37f4202fc4e992bf48987cd23175ef2a21",
+        "source_output_sha256": "636649cda4c8e24273a1f952f636269094fb97079077f3b6aa162ca430bf5078",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -96.85913033478812,
+          -49.557914600283596,
+          -25.72352695168236
+        ],
+        "KS_MPa": 50.09442627070673,
+        "compliance_Nmm": 1055.2102560033795,
+        "volume_mm3": 1681938.0552878762,
+        "ks_gradient": [
+          -0.00482851414713386,
+          -0.03811201756769513,
+          0.022219642557150237
+        ],
+        "compliance_gradient": [
+          0.8840653811406654,
+          -4.751201645951585,
+          2.620857122942407
+        ],
+        "volume_gradient": [
+          890.1755238699682,
+          919.6765032344399,
+          995.117075560779
+        ]
+      },
+      {
+        "evaluation": 16,
+        "stage": "optimization",
+        "record_sha256": "630bb5dea6595d3b45aed664e3e243ea94231c38421bd04febdf0bfb93ad280e",
+        "source_output_sha256": "18750b746ad5e2e46c5737cd1332d83b4811f8a5c960893c14d8d662be3a19f0",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -46.80126994747984,
+          -43.76551417669361,
+          -56.107546897064765
+        ],
+        "KS_MPa": 49.25716793539425,
+        "compliance_Nmm": 1011.7374619075648,
+        "volume_mm3": 1703715.6252599875,
+        "ks_gradient": [
+          -0.015422583278218948,
+          0.03581820047890834,
+          -0.022317339344346012
+        ],
+        "compliance_gradient": [
+          -0.03454666307806625,
+          -0.32223850451419533,
+          -0.0030552088776664176
+        ],
+        "volume_gradient": [
+          938.0806152672036,
+          950.0561931941943,
+          939.0767613423174
+        ]
+      },
+      {
+        "evaluation": 17,
+        "stage": "optimization",
+        "record_sha256": "40f285fa068f7fb566f24ac30a64d49abe71f5b714b269a9a05eaa56515bfba3",
+        "source_output_sha256": "0013715666584fea7e0fce063f196903ed46981e363f1fc88a035634c5a71304",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -0.9506472023866785,
+          -40.842226481184404,
+          -70.63645430754282
+        ],
+        "KS_MPa": 49.076397205490075,
+        "compliance_Nmm": 1017.5219196079505,
+        "volume_mm3": 1737053.9479728637,
+        "ks_gradient": [
+          -0.0023881334425730288,
+          -0.004652496814050713,
+          0.0013058641127207775
+        ],
+        "compliance_gradient": [
+          -0.11934159405304753,
+          1.2339736871861777,
+          -1.1009640626331494
+        ],
+        "volume_gradient": [
+          977.9533018280947,
+          968.8043573007209,
+          904.25575039211
+        ]
+      },
+      {
+        "evaluation": 18,
+        "stage": "optimization",
+        "record_sha256": "884d5133bcab862d7a7403288a7f36dcdceacf61cedc4177d4a1efa13b095628",
+        "source_output_sha256": "12eaeb471d674af31fbe2ddd94d9e57b52c86e70eace6f73a6a01b0175c987db",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          67.95006127108122,
+          -34.823605504473264,
+          -94.58941272853072
+        ],
+        "KS_MPa": 49.601596234707635,
+        "compliance_Nmm": 1052.9556053974115,
+        "volume_mm3": 1791427.5844319235,
+        "ks_gradient": [
+          0.012558970449615793,
+          0.003312162774515134,
+          -0.005823168015605342
+        ],
+        "compliance_gradient": [
+          0.2638481927994213,
+          0.8934404527992014,
+          -1.1535216758359896
+        ],
+        "volume_gradient": [
+          1037.927243216274,
+          998.3777677718864,
+          851.0043181864104
+        ]
+      },
+      {
+        "evaluation": 19,
+        "stage": "optimization",
+        "record_sha256": "30950ac561fbc9c5a8d7d7ea8e32ff016e7a6fcc78c3a4de96a64b1db0d4c09a",
+        "source_output_sha256": "49f09ca244f7393e4103a36ed8086bbd6be391aa1e53d33ef48bbfe99db1d9ab",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          10.675251975534016,
+          -39.8266798748341,
+          -74.67813523920647
+        ],
+        "KS_MPa": 49.05207375785694,
+        "compliance_Nmm": 1022.2191385989956,
+        "volume_mm3": 1745833.9615345667,
+        "ks_gradient": [
+          0.0013668770503110625,
+          -0.007470093355674907,
+          0.002497464364453845
+        ],
+        "compliance_gradient": [
+          -0.17936483772604042,
+          1.5631947523747367,
+          -1.3295032732424799
+        ],
+        "volume_gradient": [
+          988.2684002095149,
+          973.9131787299222,
+          895.0228140450711
+        ]
+      },
+      {
+        "evaluation": 20,
+        "stage": "optimization",
+        "record_sha256": "6bebdc7152134dcecf3dc412d9edf67bdbc88b3a39d8b9419145a14e6377e103",
+        "source_output_sha256": "720d778ae9908809085a98a063d90b2a913c6342de81bf57839e2896ee665547",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          11.432426277431704,
+          -39.555132569794765,
+          -75.01520865077109
+        ],
+        "KS_MPa": 49.0507305941699,
+        "compliance_Nmm": 1022.9725921907041,
+        "volume_mm3": 1746545.510618799,
+        "ks_gradient": [
+          0.0008404342900511352,
+          -0.004532002695668676,
+          0.0007804781770547175
+        ],
+        "compliance_gradient": [
+          -0.2188223184232061,
+          1.6947661034451713,
+          -1.4086423021008991
+        ],
+        "volume_gradient": [
+          989.0036952917674,
+          974.4350811034316,
+          894.2321036600214
+        ]
+      },
+      {
+        "evaluation": 21,
+        "stage": "optimization",
+        "record_sha256": "7771f57a2d8e65a28f603f75687b08f5fd523e86d41d817ff5a24abd5893a973",
+        "source_output_sha256": "ada9244a4fcbf70717fdfd020cdd4f19cf18f3ef656b2ad0caaa17dd749e16b4",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          10.861866051167164,
+          -39.243947285145595,
+          -74.80599984312872
+        ],
+        "KS_MPa": 49.04989570100726,
+        "compliance_Nmm": 1023.3646931549779,
+        "volume_mm3": 1746471.6909375323,
+        "ks_gradient": [
+          -0.0007882763765356838,
+          -4.341408051588853e-05,
+          -0.0017238564732791565
+        ],
+        "compliance_gradient": [
+          -0.2759062017810751,
+          1.8877052002005088,
+          -1.5190344264098912
+        ],
+        "volume_gradient": [
+          988.5612168875997,
+          974.4435396903235,
+          894.4984522472745
+        ]
+      },
+      {
+        "evaluation": 22,
+        "stage": "optimization",
+        "record_sha256": "9afa1665f733ac83c67025ffe52e4bd11b3cb471a1c72cd8b7dc423c76f5c4c7",
+        "source_output_sha256": "f36a25e181544a5dcf8cd830bda9cc8ad725d373cd29919e186dfc50475a2a1e",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          11.338260404858787,
+          -39.09176449008488,
+          -74.81292005898446
+        ],
+        "KS_MPa": 49.04957562530845,
+        "compliance_Nmm": 1023.5306277872688,
+        "volume_mm3": 1747084.8473121084,
+        "ks_gradient": [
+          -0.000607218016049316,
+          4.81192395797754e-05,
+          -0.0017970668655731183
+        ],
+        "compliance_gradient": [
+          -0.2791928541661121,
+          1.892323668567284,
+          -1.5222611373557697
+        ],
+        "volume_gradient": [
+          988.9458143294929,
+          974.6465806363876,
+          894.2350549194306
+        ]
+      },
+      {
+        "evaluation": 23,
+        "stage": "optimization",
+        "record_sha256": "a1aa01fc8c871b3592365fa170a3e7dc1f9b005f8f26b0a7fce648694b5089a1",
+        "source_output_sha256": "ebfdcd4528c3874717beea5bbdf0742f6891480b460a6413e150a3884981c6ea",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          12.681740039716598,
+          -38.30261866858536,
+          -74.20160818474082
+        ],
+        "KS_MPa": 49.04808485777837,
+        "compliance_Nmm": 1023.7143990343993,
+        "volume_mm3": 1749730.0077976685,
+        "ks_gradient": [
+          -0.00011323640853571054,
+          0.00035719797357112743,
+          -0.002005458653629248
+        ],
+        "compliance_gradient": [
+          -0.2869859959257734,
+          1.8959537772886152,
+          -1.5229798253373945
+        ],
+        "volume_gradient": [
+          989.8675260052105,
+          975.1394914872105,
+          893.9847243912099
+        ]
+      },
+      {
+        "evaluation": 24,
+        "stage": "optimization",
+        "record_sha256": "9f7133abc329806696f27ecfc93edaabb33d0da3edafe95867656abdb15d3811",
+        "source_output_sha256": "bdfd6c7cb2c18e000eb2a093d2a0db007313946aced9582d56a06ea865fe79f0",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          14.722045381479866,
+          -36.24958144029461,
+          -71.75588685085319
+        ],
+        "KS_MPa": 49.04461907427836,
+        "compliance_Nmm": 1023.2939699234921,
+        "volume_mm3": 1755940.6555811565,
+        "ks_gradient": [
+          0.0006355193461125416,
+          0.0008520283064359993,
+          -0.0022653768400226187
+        ],
+        "compliance_gradient": [
+          -0.2933171706736327,
+          1.8724576016506036,
+          -1.5004822617227136
+        ],
+        "volume_gradient": [
+          990.8734490212114,
+          975.6886869576749,
+          894.7948562165623
+        ]
+      },
+      {
+        "evaluation": 25,
+        "stage": "optimization",
+        "record_sha256": "addcdef7d1642d4ad370da610b66c51e683f898c82659a66ca2134cbd9b19467",
+        "source_output_sha256": "44833fe14d72852d15b5efe7842d048b469fcb33d94eb5e37aeaeabc311b7816",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          17.618795619325333,
+          -31.227616451431764,
+          -64.52908528905405
+        ],
+        "KS_MPa": 49.036997174184826,
+        "compliance_Nmm": 1021.0726562361884,
+        "volume_mm3": 1770193.5365972586,
+        "ks_gradient": [
+          0.001685047346488438,
+          0.0016920615026623145,
+          -0.002516279868575541
+        ],
+        "compliance_gradient": [
+          -0.28863839117081447,
+          1.7676505837137946,
+          -1.4113153872978075
+        ],
+        "volume_gradient": [
+          991.3218031762656,
+          975.9680153615611,
+          898.9027507387339
+        ]
+      },
+      {
+        "evaluation": 26,
+        "stage": "optimization",
+        "record_sha256": "5b4a97ef8e37029f0512ddd2748cfccba24fdda01374a9e3628bb471c167089a",
+        "source_output_sha256": "2efb990aa42974f17226dd0f4ac231941dd4f2f72134c5becde1f6a7f136216f",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          19.841672482333728,
+          -22.349731518620956,
+          -49.97922316271043
+        ],
+        "KS_MPa": 49.02510448379023,
+        "compliance_Nmm": 1016.0089958533255,
+        "volume_mm3": 1794208.7225792864,
+        "ks_gradient": [
+          0.0025406844393085683,
+          0.002496639136473534,
+          -0.002268210214156746
+        ],
+        "compliance_gradient": [
+          -0.250025865482919,
+          1.4990511553488608,
+          -1.196949144669825
+        ],
+        "volume_gradient": [
+          989.2885792172399,
+          974.9419556919398,
+          909.2180249329372
+        ]
+      },
+      {
+        "evaluation": 27,
+        "stage": "optimization",
+        "record_sha256": "970259b63fef2d7d69451a5ff9f2c38b1fcf36d0ed05aba9f1eabac5cd70af21",
+        "source_output_sha256": "c250fc18df1272c32e7bd5238ce9c075d2e37ff2418ed1a2582a95a3e876bd80",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          17.876051246673672,
+          -15.227371622776335,
+          -35.96552577466586
+        ],
+        "KS_MPa": 49.01303943098143,
+        "compliance_Nmm": 1010.9723048682537,
+        "volume_mm3": 1812030.8969552878,
+        "ks_gradient": [
+          0.0020771422129822062,
+          0.0006911743793871087,
+          -0.00041073111998193856
+        ],
+        "compliance_gradient": [
+          -0.18917413489117108,
+          1.1962138841344316,
+          -0.9518945130666245
+        ],
+        "volume_gradient": [
+          983.971353548905,
+          972.104169686852,
+          921.5378017716362
+        ]
+      },
+      {
+        "evaluation": 28,
+        "stage": "optimization",
+        "record_sha256": "9107b1c2affc052c4f1d08ca48ccd948bb6de21c981700011fe62be8d710b192",
+        "source_output_sha256": "edce3cc0a5d249faf241a76a358dbdfe61d4e79589370dfd5693c9c99232cc65",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.36502404647489,
+          -15.84900214817841,
+          -34.533671485617276
+        ],
+        "KS_MPa": 49.00869600244088,
+        "compliance_Nmm": 1009.6914623779992,
+        "volume_mm3": 1808319.688444588,
+        "ks_gradient": [
+          -5.209663340630284e-05,
+          -0.000995963028984281,
+          0.0005291791494820217
+        ],
+        "compliance_gradient": [
+          -0.17791134186174842,
+          1.2290732041848715,
+          -0.9435184331803962
+        ],
+        "volume_gradient": [
+          979.9557211188227,
+          970.0039378599378,
+          925.1532805487969
+        ]
+      },
+      {
+        "evaluation": 29,
+        "stage": "optimization",
+        "record_sha256": "5a23899a248b53b9953a25afc58de0c8e64dd1d37e6724cc03812490b82e554d",
+        "source_output_sha256": "9fd8b5b1febbdf552932a2dbcbd5cb1a21bfb076651001b6af728e738de8ae88",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.92002312683465,
+          -15.419449007877084,
+          -34.22485121029699
+        ],
+        "KS_MPa": 49.008554548249776,
+        "compliance_Nmm": 1009.8284442602468,
+        "volume_mm3": 1809566.0811680264,
+        "ks_gradient": [
+          -8.942725303326491e-05,
+          0.00023477885775351204,
+          -0.00013358953475170465
+        ],
+        "compliance_gradient": [
+          -0.19244444678382,
+          1.2570794128215228,
+          -0.9624515478505747
+        ],
+        "volume_gradient": [
+          980.3358014889643,
+          970.2554169353364,
+          925.0521494409835
+        ]
+      },
+      {
+        "evaluation": 30,
+        "stage": "optimization",
+        "record_sha256": "0acb9015382a10916b4aec119b0a68abddb29ed2be0253cb4bc4be8f3329a940",
+        "source_output_sha256": "0b05b6ab47a27d0ab434cab944a15d2722d776e79baa6c91db450f60fdfd2d72",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.9710299216365,
+          -15.416272689872223,
+          -34.20679755636346
+        ],
+        "KS_MPa": 49.00855223955088,
+        "compliance_Nmm": 1009.8053829400416,
+        "volume_mm3": 1809635.8681796875,
+        "ks_gradient": [
+          2.3978330557992457e-05,
+          -5.018584184511652e-05,
+          2.9795583085559865e-05
+        ],
+        "compliance_gradient": [
+          -0.18887020866697954,
+          1.2450301791720628,
+          -0.9552006831921886
+        ],
+        "volume_gradient": [
+          980.3677943992817,
+          970.257245742439,
+          925.051555331866
+        ]
+      },
+      {
+        "evaluation": 31,
+        "stage": "optimization",
+        "record_sha256": "a8a1e0913b8f65f2c071b9b6dfa0ffcad49779401987aae59949957dcbbebd67",
+        "source_output_sha256": "de530008d4586e7c4d851bc25fcf8cdb769363ee55e98e521b3aeb5981f261d0",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.955733704962835,
+          -15.42785465871171,
+          -34.22618579473815
+        ],
+        "KS_MPa": 49.00855205867515,
+        "compliance_Nmm": 1009.8123773160453,
+        "volume_mm3": 1809591.6997969486,
+        "ks_gradient": [
+          8.293696602840878e-08,
+          -3.292779113617597e-07,
+          5.235570174622062e-08
+        ],
+        "compliance_gradient": [
+          -0.18954910318686627,
+          1.2476869470428849,
+          -0.9568317347063602
+        ],
+        "volume_gradient": [
+          980.3614098460636,
+          970.2565632361707,
+          925.0420720738675
+        ]
+      },
+      {
+        "evaluation": 32,
+        "stage": "optimization",
+        "record_sha256": "f5e6e0e63ff71627be99dba55bc3e72d4d316e52da5347c1901b423b74880628",
+        "source_output_sha256": "02510c5af866bd532f06e2cd0dc1860809ba57093e947f6d843661f5a5dca92b",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.955627128441579,
+          -15.426423676821774,
+          -34.22365016756445
+        ],
+        "KS_MPa": 49.008552058527584,
+        "compliance_Nmm": 1009.8117567813621,
+        "volume_mm3": 1809595.3292972276,
+        "ks_gradient": [
+          -2.742101544526282e-08,
+          5.5562294807610935e-08,
+          -1.1949081338974432e-08
+        ],
+        "compliance_gradient": [
+          -0.18954512091358838,
+          1.2476380043357627,
+          -0.9567921507774712
+        ],
+        "volume_gradient": [
+          980.3606549656366,
+          970.2561970103093,
+          925.0441419172894
+        ]
+      },
+      {
+        "evaluation": 33,
+        "stage": "independent_final_fast",
+        "record_sha256": "d7b627fb4120379eda4158635a621aff5012f55bc6140705a54cda7c6266790f",
+        "source_output_sha256": "058ec7709b3619fefbb5ad9a4b14667a4f4c5242cfa8f13b376c2efb87c9884c",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.955627128441579,
+          -15.426423676821774,
+          -34.22365016756445
+        ],
+        "KS_MPa": 49.008552058527584,
+        "compliance_Nmm": 1009.8117567813621,
+        "volume_mm3": 1809595.3292972276,
+        "ks_gradient": [
+          -2.742101544526282e-08,
+          5.5562294807610935e-08,
+          -1.1949081338974432e-08
+        ],
+        "compliance_gradient": [
+          -0.18954512091358838,
+          1.2476380043357627,
+          -0.9567921507774712
+        ],
+        "volume_gradient": [
+          980.3606549656366,
+          970.2561970103093,
+          925.0441419172894
+        ]
+      },
+      {
+        "evaluation": 34,
+        "stage": "independent_final_reference",
+        "record_sha256": "d920890c634be9c4d75f74a1f84be4115a31e7544f55d57c206b0c5dbe0e48f2",
+        "source_output_sha256": "e72a056cbff91bcb56c65950b525b20ee2bec0915277e97bef1a0fd420163c66",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 1,
+          "direct_checks": 3
+        },
+        "beta_mm": [
+          13.955627128441579,
+          -15.426423676821774,
+          -34.22365016756445
+        ],
+        "KS_MPa": 49.008552058527584,
+        "compliance_Nmm": 1009.8117567813621,
+        "volume_mm3": 1809595.3292972276,
+        "ks_gradient": [
+          -2.742101544526282e-08,
+          5.5562294807610935e-08,
+          -1.1949081338974432e-08
+        ],
+        "compliance_gradient": [
+          -0.18954512091358838,
+          1.2476380043357627,
+          -0.9567921507774712
+        ],
+        "volume_gradient": [
+          980.3606549656366,
+          970.2561970103093,
+          925.0441419172894
+        ]
+      }
+    ]
+  },
+  "central": {
+    "iteration_count": 28,
+    "factorizations": 202,
+    "right_hand_sides": 210,
+    "by_role": {
+      "equilibrium": 202,
+      "KS_adjoint": 2,
+      "compliance_adjoint": 2,
+      "auxiliary_KS_adjoint": 1,
+      "direct_checks": 3
+    },
+    "final_beta_mm": [
+      13.95562770482806,
+      -15.426420164951946,
+      -34.223644376915644
+    ],
+    "kkt": {
+      "tolerance": 1e-06,
+      "margins": [
+        0.6518081381919312,
+        0.047883596590310606,
+        0.45543796305089107,
+        0.49526260250957144
+      ],
+      "multipliers": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stationarity_relative": 7.184284160298454e-08,
+      "primal_violation": 0.0,
+      "complementarity": 0.0,
+      "passed": true
+    },
+    "evaluations": [
+      {
+        "evaluation": 0,
+        "stage": "initial_value",
+        "record_sha256": "4d434142a812a0ee2aa8a92d38c706d221891dd45b41e6060a8a27ca9820f5f3",
+        "source_output_sha256": "6c96500e7b390ee000d0d86425ddb241cc7a977bede3128e7da8e5b8453c2c23",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          48,
+          -96,
+          96
+        ],
+        "KS_MPa": 75.48818309329806,
+        "compliance_Nmm": 2535.9929530652785,
+        "volume_mm3": 1900603.0482678877
+      },
+      {
+        "evaluation": 1,
+        "stage": "fd_minus_m0",
+        "record_sha256": "3908975d35fd38e64f7765da9eec04845f74ecc1dc49556981a74d948d8c2c80",
+        "source_output_sha256": "2ebc14e212d5894dfd1ea4b9a7304c7497c07f24dc1123ac4c74b0f686762c5b",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          47.9975,
+          -96,
+          96
+        ],
+        "KS_MPa": 75.4883825682652,
+        "compliance_Nmm": 2536.0103080712497,
+        "volume_mm3": 1900600.6878298598
+      },
+      {
+        "evaluation": 2,
+        "stage": "fd_plus_m0",
+        "record_sha256": "6441060f6c4b71ea32f3022291b685b364ad005db48fbbf226a61b21365e9235",
+        "source_output_sha256": "ade334092444b4fec9022819279612d03b889e1e3c2781c31de5ae6e71991cc2",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          48.0025,
+          -96,
+          96
+        ],
+        "KS_MPa": 75.48798360261239,
+        "compliance_Nmm": 2535.9755976621886,
+        "volume_mm3": 1900605.4087104606
+      },
+      {
+        "evaluation": 3,
+        "stage": "fd_minus_m1",
+        "record_sha256": "74c5db14bd99491b97d31ac9dada0faee2a489cb2781efa9b01a02591b2239d4",
+        "source_output_sha256": "d137da5803fe84d64e8010cd5f8dcff0a3cc9d324df53dd342e4da8119b40155",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          48,
+          -96.0025,
+          96
+        ],
+        "KS_MPa": 75.4883453456479,
+        "compliance_Nmm": 2536.0041544749142,
+        "volume_mm3": 1900600.9052022106
+      },
+      {
+        "evaluation": 4,
+        "stage": "fd_plus_m1",
+        "record_sha256": "2be2c2d52c24846a59323f1b4eae9af1e47e9fe9201917584658dee49cd557ac",
+        "source_output_sha256": "99ac8959fdb99b67d6a9c8d4394f7f9ad3d31f72194c768afc436d370bc599b5",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          48,
+          -95.9975,
+          96
+        ],
+        "KS_MPa": 75.48802083452698,
+        "compliance_Nmm": 2535.9817513301073,
+        "volume_mm3": 1900605.1913371028
+      },
+      {
+        "evaluation": 5,
+        "stage": "fd_minus_m2",
+        "record_sha256": "9069c2005101dd9854b91c4669151101bb39ea8a8b84b8237cec72719520649b",
+        "source_output_sha256": "c73836a016613a39671311b9bcdf95895d994896d971be0879b8c64e9fea6dd9",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          48,
+          -96,
+          95.9975
+        ],
+        "KS_MPa": 75.48799058791447,
+        "compliance_Nmm": 2535.9769064678967,
+        "volume_mm3": 1900600.3300178205
+      },
+      {
+        "evaluation": 6,
+        "stage": "fd_plus_m2",
+        "record_sha256": "67088405393e97d279c51f3d6f7b3b5dca78bb52da6575665548e6f45d227e53",
+        "source_output_sha256": "970231736af725d86cb2f49065e7b2c2cd228c180ea56f69893771eea7ea5e06",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          48,
+          -96,
+          96.0025
+        ],
+        "KS_MPa": 75.48837559137267,
+        "compliance_Nmm": 2536.008999233576,
+        "volume_mm3": 1900605.766523358
+      },
+      {
+        "evaluation": 7,
+        "stage": "optimization",
+        "record_sha256": "71e89227a24f6983f4ad73788d185cdb0a3769a3895fa6f9c3cf411be05753fb",
+        "source_output_sha256": "f0aadf475074f3c56774f438f9fc1200097c5d5f4a2aec09c84a94020e6e1602",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          52.03219468261946,
+          -94.95945053870618,
+          91.67820820798829
+        ],
+        "KS_MPa": 74.7144929742747,
+        "compliance_Nmm": 2473.3869261277605,
+        "volume_mm3": 1900625.4394569818
+      },
+      {
+        "evaluation": 8,
+        "stage": "fd_minus_m0",
+        "record_sha256": "a4c60b6aecf1c93f7106364f5dc2dbad7c1c65b0f7fb4e38d5f60a4e8cd3c0a4",
+        "source_output_sha256": "4305e6866abb5842b19df228ce50b96c04a60eb9367378c0521692261cc55fbc",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          52.029694682619464,
+          -94.95945053870618,
+          91.67820820798829
+        ],
+        "KS_MPa": 74.71473013324872,
+        "compliance_Nmm": 2473.40545462637,
+        "volume_mm3": 1900623.0676752059
+      },
+      {
+        "evaluation": 9,
+        "stage": "fd_plus_m0",
+        "record_sha256": "c63ef277c01026a2642c600869ea54728b8dce18044127bce75c62a7df91c2be",
+        "source_output_sha256": "d7b857f3ad15cbf117a181ba178fcdba94eca05228dad7d3fefa12718fa69cda",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          52.03469468261946,
+          -94.95945053870618,
+          91.67820820798829
+        ],
+        "KS_MPa": 74.71425579892721,
+        "compliance_Nmm": 2473.368397240829,
+        "volume_mm3": 1900627.811243297
+      },
+      {
+        "evaluation": 10,
+        "stage": "fd_minus_m1",
+        "record_sha256": "cf53c5e10c571deb3f1ef5f08fc0a38150b32cae5b22910ba911632975724cdd",
+        "source_output_sha256": "eb9beebcb97896fca248325f85ef78b71129491c63942da8c9257df5d4f1cf80",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          52.03219468261946,
+          -94.96195053870618,
+          91.67820820798829
+        ],
+        "KS_MPa": 74.71465142839034,
+        "compliance_Nmm": 2473.398597520364,
+        "volume_mm3": 1900623.2894712426
+      },
+      {
+        "evaluation": 11,
+        "stage": "fd_plus_m1",
+        "record_sha256": "08fd3e08bba4f1bfc420e80c59c1adb1f89774e62191c88f6bbd4bccce581dec",
+        "source_output_sha256": "d6f08d18ee8abfaab21d4ee7cb0ffdba0d6236f28f5d4f1a5230299baeed2e66",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          52.03219468261946,
+          -94.95695053870618,
+          91.67820820798829
+        ],
+        "KS_MPa": 74.71433451518912,
+        "compliance_Nmm": 2473.375254443985,
+        "volume_mm3": 1900627.5894463104
+      },
+      {
+        "evaluation": 12,
+        "stage": "fd_minus_m2",
+        "record_sha256": "bed1a9e6eb666b7bcdace5a55a5686b622994cafa6a8c1d6ffee04ba4f3d5eb4",
+        "source_output_sha256": "2060080cc9158612c75fcb6943df3b250b424448b6475e22c15d0eebd21bb84c",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          52.03219468261946,
+          -94.95945053870618,
+          91.6757082079883
+        ],
+        "KS_MPa": 74.71427505187667,
+        "compliance_Nmm": 2473.3695628436885,
+        "volume_mm3": 1900622.7349070488
+      },
+      {
+        "evaluation": 13,
+        "stage": "fd_plus_m2",
+        "record_sha256": "51eace8ab01a481192b1a7c81e591860b88bdac4d2ebef5bfe97b9a191296353",
+        "source_output_sha256": "17c9008ca76a306a595859571ea4d57e160b8fb18aae7f849cc80abdad278b32",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          52.03219468261946,
+          -94.95945053870618,
+          91.68070820798829
+        ],
+        "KS_MPa": 74.71471089018459,
+        "compliance_Nmm": 2473.4042890417863,
+        "volume_mm3": 1900628.144012404
+      },
+      {
+        "evaluation": 14,
+        "stage": "optimization",
+        "record_sha256": "0c9bfea50fbab19ca1732f9d9d6b3692bcdb7d1f78781e4d6b628f90bba18142",
+        "source_output_sha256": "62bcae2483c13c011c1a60a7463a2a0576f9813d99ad22324c5f499f7a18fed6",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          81.75873588938941,
+          -91.09192519585869,
+          62.511968912279315
+        ],
+        "KS_MPa": 66.82359012851157,
+        "compliance_Nmm": 1967.8543232973511,
+        "volume_mm3": 1901667.8805374722
+      },
+      {
+        "evaluation": 15,
+        "stage": "fd_minus_m0",
+        "record_sha256": "0db95c90c1bfebb48aea9fa5df8a088ca9affd56203280801cd930a028c297d4",
+        "source_output_sha256": "f82e7cdca481c428677e5fe9d83eac0f97d8d4e71961375e7dc3461e8723c9e4",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          81.75623588938942,
+          -91.09192519585869,
+          62.511968912279315
+        ],
+        "KS_MPa": 66.82405278279768,
+        "compliance_Nmm": 1967.8765912011083,
+        "volume_mm3": 1901665.4285805577
+      },
+      {
+        "evaluation": 16,
+        "stage": "fd_plus_m0",
+        "record_sha256": "c2212984450e73b94409d09cd6bdce92cdae7b42a00c6562ed031c4a92a55ac1",
+        "source_output_sha256": "f7ef93b7f74ca34d814a47f45a572a8e51c8d73da02ac3a5dd89aa6ad22061b8",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          81.76123588938941,
+          -91.09192519585869,
+          62.511968912279315
+        ],
+        "KS_MPa": 66.82312746913531,
+        "compliance_Nmm": 1967.8320555534362,
+        "volume_mm3": 1901670.3324988289
+      },
+      {
+        "evaluation": 17,
+        "stage": "fd_minus_m1",
+        "record_sha256": "deec6588aeacf5e75833f0d91f60cb5a8d84bd463f56e39a6e4a2d121739345f",
+        "source_output_sha256": "dec12ddce5101ff7a1cd82dc720fe33fcef803b2a07e1469357c4426c0b4ebfc",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          81.75873588938941,
+          -91.09442519585869,
+          62.511968912279315
+        ],
+        "KS_MPa": 66.82383743747795,
+        "compliance_Nmm": 1967.8727277138628,
+        "volume_mm3": 1901665.6838650266
+      },
+      {
+        "evaluation": 18,
+        "stage": "fd_plus_m1",
+        "record_sha256": "19a2342c3e526e9f98ead21fd634469b1203878db7fb75085e10b6d16043e485",
+        "source_output_sha256": "8748b3da9775c6ce568f61c3d34c9dab4cddad2b7fbf8b7fe4f0fbb3d998925d",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          81.75873588938941,
+          -91.0894251958587,
+          62.511968912279315
+        ],
+        "KS_MPa": 66.8233428107107,
+        "compliance_Nmm": 1967.8359184057963,
+        "volume_mm3": 1901670.0772138278
+      },
+      {
+        "evaluation": 19,
+        "stage": "fd_minus_m2",
+        "record_sha256": "1937867835827e9f906d443a61c3d597009fe4ba5567e7b3c83b1b224a4c98dc",
+        "source_output_sha256": "7badb4c2706da97c3cb18a6b5df438973e64e944fc71a2db4cb3452dadf3f2bc",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          81.75873588938941,
+          -91.09192519585869,
+          62.50946891227932
+        ],
+        "KS_MPa": 66.82328778379215,
+        "compliance_Nmm": 1967.8348457494924,
+        "volume_mm3": 1901665.2725086242
+      },
+      {
+        "evaluation": 20,
+        "stage": "fd_plus_m2",
+        "record_sha256": "767caff689cf475819f9b7f2f046232a2fc070261297283a8d72496a9fec7b16",
+        "source_output_sha256": "cd7fe9850e9eca392d1aa960777aaacd993bc6510249a4d149a0fc95e3e5af0c",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          81.75873588938941,
+          -91.09192519585869,
+          62.51446891227931
+        ],
+        "KS_MPa": 66.82389247432317,
+        "compliance_Nmm": 1967.8738009989324,
+        "volume_mm3": 1901670.4885723302
+      },
+      {
+        "evaluation": 21,
+        "stage": "optimization",
+        "record_sha256": "2497ff0df9f943690e3650a2c768cd4621250f15b0025e2558a6887ddf3a04f2",
+        "source_output_sha256": "6cc9007eee2c166e3019d3655548ce9cf9c7a9375ebe0e81c0af11ac50de6c62",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          188.60944862793096,
+          11.21937030690628,
+          -185.17702243298265
+        ],
+        "KS_MPa": 54.26586584482093,
+        "compliance_Nmm": 1635.2373535965648,
+        "volume_mm3": 1900629.3905716878
+      },
+      {
+        "evaluation": 22,
+        "stage": "fd_minus_m0",
+        "record_sha256": "bd2636e62c2447704c7752786ce2dbd6ba96a37ce93b2f6db7720594e696a2c9",
+        "source_output_sha256": "ad8520295b321a5dfc340481eb226c6015ac4ee1bc06b2d83120c28737cbc266",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          188.60694862793096,
+          11.21937030690628,
+          -185.17702243298265
+        ],
+        "KS_MPa": 54.26585688925594,
+        "compliance_Nmm": 1635.2393462242871,
+        "volume_mm3": 1900626.528282853
+      },
+      {
+        "evaluation": 23,
+        "stage": "fd_plus_m0",
+        "record_sha256": "af7f6facdd729bfeacc81e2da4a6031fc470efd6d6d512db3f03238aafbf6faf",
+        "source_output_sha256": "e3735208780b60e8548e7ad96820bb5444da703a20c2ef6137aa67ca23dfaa0b",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          188.61194862793096,
+          11.21937030690628,
+          -185.17702243298265
+        ],
+        "KS_MPa": 54.26587480179868,
+        "compliance_Nmm": 1635.2353609859283,
+        "volume_mm3": 1900632.2528637154
+      },
+      {
+        "evaluation": 24,
+        "stage": "fd_minus_m1",
+        "record_sha256": "649dddba24c19d1e92b88f427c8dc9ede2ca4c7c784ae14a5a39184635cd0dd5",
+        "source_output_sha256": "3ac1af9313e7652774a53326879eb253e00bec76b78379d63353fd452a1dcb3c",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          188.60944862793096,
+          11.21687030690628,
+          -185.17702243298265
+        ],
+        "KS_MPa": 54.26573846596052,
+        "compliance_Nmm": 1635.21874527988,
+        "volume_mm3": 1900626.6953853935
+      },
+      {
+        "evaluation": 25,
+        "stage": "fd_plus_m1",
+        "record_sha256": "df3906ba841274af8f7e00078884a92d26e92c5f336398505e7c0f3d77857176",
+        "source_output_sha256": "7ab67bbbf850098deb8bea9c064dab049b36161893785f480e05225591b51c69",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          188.60944862793096,
+          11.221870306906279,
+          -185.17702243298265
+        ],
+        "KS_MPa": 54.26599322863254,
+        "compliance_Nmm": 1635.255962014054,
+        "volume_mm3": 1900632.085760964
+      },
+      {
+        "evaluation": 26,
+        "stage": "fd_minus_m2",
+        "record_sha256": "35ed28a04f0083f10b0d021b3a18e634d21f53aea869eafbb118ec64b81e3d1b",
+        "source_output_sha256": "88f784cf1e00817174f1bf935a7dd0ad29c6589c24574cd482583765e54b01f6",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          188.60944862793096,
+          11.21937030690628,
+          -185.17952243298265
+        ],
+        "KS_MPa": 54.265973283952015,
+        "compliance_Nmm": 1635.2543378966038,
+        "volume_mm3": 1900627.583611893
+      },
+      {
+        "evaluation": 27,
+        "stage": "fd_plus_m2",
+        "record_sha256": "1826ddb6c5b1a957abd3f88b508a7f7dfa8a2020f1b062922af6a1e7750ae7b3",
+        "source_output_sha256": "e05e88cbce6144efe93771db505de7bd5e4bf60b0431d0d4fb3533b39b8ec9d5",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          188.60944862793096,
+          11.21937030690628,
+          -185.17452243298266
+        ],
+        "KS_MPa": 54.26575840821096,
+        "compliance_Nmm": 1635.2203694511898,
+        "volume_mm3": 1900631.1975354808
+      },
+      {
+        "evaluation": 28,
+        "stage": "optimization",
+        "record_sha256": "6fac2fee78723d5150e4a00f7d3ac6f6aa61a9a23e819114755d03393f9c1ea4",
+        "source_output_sha256": "05ac6ca195c9ac54d699f295a25f5fb0c98359eec1b072b9933915ef1f36a1cd",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          186.482105757404,
+          4.860334829127766,
+          -176.0893241559003
+        ],
+        "KS_MPa": 53.598937946758234,
+        "compliance_Nmm": 1530.306859420902,
+        "volume_mm3": 1897965.892915524
+      },
+      {
+        "evaluation": 29,
+        "stage": "fd_minus_m0",
+        "record_sha256": "eed167325dd70d6f2b2b028ced34708356b23c78eb1485fca78f8646a6d48db4",
+        "source_output_sha256": "92da9c9e2b0395749a410701a28a19e75be6e16164f98420930fb615be32aa9f",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          186.47960575740402,
+          4.860334829127766,
+          -176.0893241559003
+        ],
+        "KS_MPa": 53.59891878652231,
+        "compliance_Nmm": 1530.308472220372,
+        "volume_mm3": 1897963.0406348337
+      },
+      {
+        "evaluation": 30,
+        "stage": "fd_plus_m0",
+        "record_sha256": "d7ecb24c235d7f0e23da43dcfe12edb02ab51f2ae308df9a5a2b9a361dddf041",
+        "source_output_sha256": "af90c6a4fbd5d1d1df69c716d5acc50b756feaa8d3dbdaf9cda7a683fe5a38ba",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          186.484605757404,
+          4.860334829127766,
+          -176.0893241559003
+        ],
+        "KS_MPa": 53.598957108260706,
+        "compliance_Nmm": 1530.30524664854,
+        "volume_mm3": 1897968.7451994526
+      },
+      {
+        "evaluation": 31,
+        "stage": "fd_minus_m1",
+        "record_sha256": "f9b09e2b847dd62109dd4eaac30f9c44994c75953bf4c96a38a10b9053c1f8d2",
+        "source_output_sha256": "c277d334b5e302ecfae9e918e254b425ced0f8d18356ed6daa65c4760b2a16ba",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          186.482105757404,
+          4.857834829127766,
+          -176.0893241559003
+        ],
+        "KS_MPa": 53.59883370557528,
+        "compliance_Nmm": 1530.2891231012957,
+        "volume_mm3": 1897963.2121862012
+      },
+      {
+        "evaluation": 32,
+        "stage": "fd_plus_m1",
+        "record_sha256": "cdec29a6e9f896da4c35a029cc36b73887cd1cb9776caa519f30ab610ad97e2b",
+        "source_output_sha256": "02f10568c4712162dbfd0328cffc026a10e8b10623e8d342e1d549dabdc6a5cf",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          186.482105757404,
+          4.862834829127767,
+          -176.0893241559003
+        ],
+        "KS_MPa": 53.59904219274333,
+        "compliance_Nmm": 1530.324595948542,
+        "volume_mm3": 1897968.5736479557
+      },
+      {
+        "evaluation": 33,
+        "stage": "fd_minus_m2",
+        "record_sha256": "b7e74302ac0a16c50f472b5437f8b11816af477c00cf5fd10e96e9d531b551e5",
+        "source_output_sha256": "cf0af39b6598aca22d5f4e065626fafdcdce7413354c44ec11c5bd44ef582404",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          186.482105757404,
+          4.860334829127766,
+          -176.0918241559003
+        ],
+        "KS_MPa": 53.599028743696664,
+        "compliance_Nmm": 1530.3228877623653,
+        "volume_mm3": 1897964.0655295306
+      },
+      {
+        "evaluation": 34,
+        "stage": "fd_plus_m2",
+        "record_sha256": "1f504cba8e9437e64c01930deb955ce04e27a748bcd4982479b6ef0e0785151c",
+        "source_output_sha256": "20a54fb67579f0b0fac15d28405f4e1b004573075ba90d29f4832b15a4489778",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          186.482105757404,
+          4.860334829127766,
+          -176.0868241559003
+        ],
+        "KS_MPa": 53.598847152413676,
+        "compliance_Nmm": 1530.2908312920938,
+        "volume_mm3": 1897967.7203057262
+      },
+      {
+        "evaluation": 35,
+        "stage": "optimization",
+        "record_sha256": "0179fb52c00332e1080191247090ed19fcad90bc2d930087dc0544d9be626272",
+        "source_output_sha256": "bb70885afb6ced8ed1c15fca5ba0fb890ed87b4551560e328c52b1d53426308b",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          171.95749478739947,
+          -34.26309768112928,
+          -119.1618449824854
+        ],
+        "KS_MPa": 51.59726861693312,
+        "compliance_Nmm": 1147.31591807878,
+        "volume_mm3": 1883769.5924877268
+      },
+      {
+        "evaluation": 36,
+        "stage": "fd_minus_m0",
+        "record_sha256": "d6749fa4bf14d309935619afb45997db841752222cbb422b16f3f9358ba50209",
+        "source_output_sha256": "3eab6f3758c5caec7c577b4208d23c83c3d6c1566e3d01ccd218cd005c43f199",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          171.95499478739947,
+          -34.26309768112928,
+          -119.1618449824854
+        ],
+        "KS_MPa": 51.59721402753766,
+        "compliance_Nmm": 1147.3133663163594,
+        "volume_mm3": 1883766.8113619233
+      },
+      {
+        "evaluation": 37,
+        "stage": "fd_plus_m0",
+        "record_sha256": "d50aeb31ca6d39d7d53891c3b393cf9038e1439252bdf91c93f87ff21c9af038",
+        "source_output_sha256": "ee5b8c082dab3d37ecfaa9c1ee0801e1d5a7bf1240cee38cfd4eb8c910098a60",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          171.95999478739947,
+          -34.26309768112928,
+          -119.1618449824854
+        ],
+        "KS_MPa": 51.59732320664868,
+        "compliance_Nmm": 1147.3184698995374,
+        "volume_mm3": 1883772.3736170675
+      },
+      {
+        "evaluation": 38,
+        "stage": "fd_minus_m1",
+        "record_sha256": "cac9b4d598e53873d5b25d815658ecd8ae0756d50d984324498777643b14274e",
+        "source_output_sha256": "1209daefe3f709059b9aed31672d40187eebd9441c6eb9169aed278e9c0131b9",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          171.95749478739947,
+          -34.26559768112928,
+          -119.1618449824854
+        ],
+        "KS_MPa": 51.59726965494912,
+        "compliance_Nmm": 1147.3164363138037,
+        "volume_mm3": 1883767.0234699652
+      },
+      {
+        "evaluation": 39,
+        "stage": "fd_plus_m1",
+        "record_sha256": "1cb4adbd94f4d81da5556cf106a8d2b7a11d62a9c11ce4e38d3569ea09b9f972",
+        "source_output_sha256": "4c25504c0ac98e75b4b522e1d27e8da414d87d3c1e1c757c0ef1322fa5184fe4",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          171.95749478739947,
+          -34.26059768112928,
+          -119.1618449824854
+        ],
+        "KS_MPa": 51.59726758145978,
+        "compliance_Nmm": 1147.3154006496627,
+        "volume_mm3": 1883772.161509468
+      },
+      {
+        "evaluation": 40,
+        "stage": "fd_minus_m2",
+        "record_sha256": "64cbd071749744ece6f13a37df37a596210dfca3307135639b328aec04bd51b7",
+        "source_output_sha256": "b47c6b720487f603c36b0aaa2daf497cd6451250d02f73f3807a8f8699b40073",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          171.95749478739947,
+          -34.26309768112928,
+          -119.1643449824854
+        ],
+        "KS_MPa": 51.597281414163234,
+        "compliance_Nmm": 1147.3180515740685,
+        "volume_mm3": 1883767.6081178815
+      },
+      {
+        "evaluation": 41,
+        "stage": "fd_plus_m2",
+        "record_sha256": "b76fa70f859c13e91400a426823f44adc639e1b9140eaac47f51f4293667466d",
+        "source_output_sha256": "4389faff3a408a8e682c1102677baf2af859b99588a4ce329c3cbc1c2cb12691",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          171.95749478739947,
+          -34.26309768112928,
+          -119.15934498248541
+        ],
+        "KS_MPa": 51.597255820727376,
+        "compliance_Nmm": 1147.3137849048755,
+        "volume_mm3": 1883771.5768632088
+      },
+      {
+        "evaluation": 42,
+        "stage": "optimization",
+        "record_sha256": "054192212704de869be0f5d5a6228bd4e2491df0fdc357c6f33f2ef0711895cb",
+        "source_output_sha256": "cfd060ffa18f45c7675117a6d15977ebc88ac7153810844033708ee846947632",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          162.41171243872623,
+          -53.57951517226515,
+          -90.49140469691851
+        ],
+        "KS_MPa": 51.52590638225685,
+        "compliance_Nmm": 1179.873460155122,
+        "volume_mm3": 1876964.3023019754
+      },
+      {
+        "evaluation": 43,
+        "stage": "fd_minus_m0",
+        "record_sha256": "0eac3a1a7336fd1e58e7961f837b9476ca5ea833eb3442864bb3e9e5e126c928",
+        "source_output_sha256": "02ffc779f660583b0b0d75f5b1cd5b54b4931d72156856d8e05be6e5fbf0304c",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          162.40921243872623,
+          -53.57951517226515,
+          -90.49140469691851
+        ],
+        "KS_MPa": 51.52585748495396,
+        "compliance_Nmm": 1179.8697839317915,
+        "volume_mm3": 1876961.5648202589
+      },
+      {
+        "evaluation": 44,
+        "stage": "fd_plus_m0",
+        "record_sha256": "ea1c28e23522845ab60397a7b8707ff8e69505aa1a1032f1f7d9276e1744ebd2",
+        "source_output_sha256": "1b87885badddb5481f683ce7e29502ee2affd0869b40c615c9e4e76a6e9172dc",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          162.41421243872622,
+          -53.57951517226515,
+          -90.49140469691851
+        ],
+        "KS_MPa": 51.52595527964971,
+        "compliance_Nmm": 1179.8771364074344,
+        "volume_mm3": 1876967.0397873947
+      },
+      {
+        "evaluation": 45,
+        "stage": "fd_minus_m1",
+        "record_sha256": "4dcb7122dc3c658f6376908e0b1ba5ecc28f5d0b6366ccd7b7ec8a9d38f03ab4",
+        "source_output_sha256": "19fef40f45737958c65c21ea7daf4d9123e4484f27f56473925137e4e2ab4e00",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          162.41171243872623,
+          -53.582015172265145,
+          -90.49140469691851
+        ],
+        "KS_MPa": 51.525948378832496,
+        "compliance_Nmm": 1179.8814927774347,
+        "volume_mm3": 1876961.803809567
+      },
+      {
+        "evaluation": 46,
+        "stage": "fd_plus_m1",
+        "record_sha256": "836a05f306c1f464c26bda639e6132ae42aec51cca91587c0380813a8c2066c6",
+        "source_output_sha256": "3343fa71079b6f478ef3f87269f54510d57b84b8ab5a198f5d233855fc28053c",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          162.41171243872623,
+          -53.57701517226515,
+          -90.49140469691851
+        ],
+        "KS_MPa": 51.52586438969083,
+        "compliance_Nmm": 1179.8654278231763,
+        "volume_mm3": 1876966.8007987374
+      },
+      {
+        "evaluation": 47,
+        "stage": "fd_minus_m2",
+        "record_sha256": "c214f3922f3bca215732921200813f9c18d8fd27ad4861ad23bde6dc5b90bf61",
+        "source_output_sha256": "4a94c5e2a2bb038d02ab60fb7f4def1f4d6a935eee73fda921cec3b372a734fc",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          162.41171243872623,
+          -53.57951517226515,
+          -90.4939046969185
+        ],
+        "KS_MPa": 51.52589758174834,
+        "compliance_Nmm": 1179.8709797927092,
+        "volume_mm3": 1876962.2188637757
+      },
+      {
+        "evaluation": 48,
+        "stage": "fd_plus_m2",
+        "record_sha256": "0bc08838e15b74cc39baa68cd691a68d244cee7500aa3046019e4d63547b278e",
+        "source_output_sha256": "185653022e1e11140b3be159211d69cabd8b33416422fa8bec3a39d4642daf85",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          162.41171243872623,
+          -53.57951517226515,
+          -90.48890469691851
+        ],
+        "KS_MPa": 51.52591518359134,
+        "compliance_Nmm": 1179.875940621232,
+        "volume_mm3": 1876966.385746453
+      },
+      {
+        "evaluation": 49,
+        "stage": "optimization",
+        "record_sha256": "c4b5fe058e38adb13ce82a1ebd44c74d142e02630824ffd9d8534d2976c8d2a8",
+        "source_output_sha256": "de259c768cf2f17aa25de258a755a1b1792c98c98344720753b1796e20da28f7",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          165.04043107666098,
+          -44.11218818751447,
+          -104.12154506352005
+        ],
+        "KS_MPa": 51.444543622886016,
+        "compliance_Nmm": 1147.9644050819177,
+        "volume_mm3": 1878150.7886725473
+      },
+      {
+        "evaluation": 50,
+        "stage": "fd_minus_m0",
+        "record_sha256": "f625cfb0bf76e41d45f8dd33fa93e4f11883937cc3cd134ab1a5de47b633c186",
+        "source_output_sha256": "9401341ae885c1aeb10dfb16ae0fc3ac15b4bd0b0f8a320b6723c080efe463c2",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          165.03793107666098,
+          -44.11218818751447,
+          -104.12154506352005
+        ],
+        "KS_MPa": 51.44449004710525,
+        "compliance_Nmm": 1147.9610452215322,
+        "volume_mm3": 1878148.0327024448
+      },
+      {
+        "evaluation": 51,
+        "stage": "fd_plus_m0",
+        "record_sha256": "f66001d91197d2b62bc011f50d46a49a8aef0379015465dfb469c3c19c14fdae",
+        "source_output_sha256": "c358d41bb770bedb5ee2af70e040309e5af2c05ac56f863930c488c82d679c72",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          165.04293107666098,
+          -44.11218818751447,
+          -104.12154506352005
+        ],
+        "KS_MPa": 51.444597198815245,
+        "compliance_Nmm": 1147.9677649838145,
+        "volume_mm3": 1878153.5446462915
+      },
+      {
+        "evaluation": 52,
+        "stage": "fd_minus_m1",
+        "record_sha256": "af2c9b6ed516a5edda1865f2ef8ff7258236c8cbd59830c50fbb2a8a9db03747",
+        "source_output_sha256": "8e37c32625ae33302454f9a6eef5175d51f466fd52bffe84b3f60df53fc00ae2",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          165.04043107666098,
+          -44.11468818751447,
+          -104.12154506352005
+        ],
+        "KS_MPa": 51.44456396745656,
+        "compliance_Nmm": 1147.9697454567643,
+        "volume_mm3": 1878148.255895489
+      },
+      {
+        "evaluation": 53,
+        "stage": "fd_plus_m1",
+        "record_sha256": "1509e60e6fa2a188228f918c9778d8f1f5f53cd57f52f3cec911070355277554",
+        "source_output_sha256": "0aa72b37d16b3abe5bf9e34172a580732b6dfc2d05703d4dc6433d6b75c41546",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          165.04043107666098,
+          -44.10968818751447,
+          -104.12154506352005
+        ],
+        "KS_MPa": 51.44452328132985,
+        "compliance_Nmm": 1147.9590652829763,
+        "volume_mm3": 1878153.3214537986
+      },
+      {
+        "evaluation": 54,
+        "stage": "fd_minus_m2",
+        "record_sha256": "abc3299dfa7d632f49fcd56ffd8a21c257fcd3a0dd9ad2c8f88e56f2891286e3",
+        "source_output_sha256": "25470edf8a9a429e1a43ed54e321f38c2ecf8d1a675cf6ffca2a3f0c37f89ace",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          165.04043107666098,
+          -44.11218818751447,
+          -104.12404506352004
+        ],
+        "KS_MPa": 51.44454524981622,
+        "compliance_Nmm": 1147.9635423901684,
+        "volume_mm3": 1878148.7526224477
+      },
+      {
+        "evaluation": 55,
+        "stage": "fd_plus_m2",
+        "record_sha256": "565aa2bfa738891305b0126918075ff9ff82e6e059bb1db339dbe1943d1f1f4d",
+        "source_output_sha256": "f37416cb0919f9bb044209563be3f6d84dc1ea7c23cb904714431deb9aff867f",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          165.04043107666098,
+          -44.11218818751447,
+          -104.11904506352005
+        ],
+        "KS_MPa": 51.44454199680866,
+        "compliance_Nmm": 1147.9652679796206,
+        "volume_mm3": 1878152.8247286458
+      },
+      {
+        "evaluation": 56,
+        "stage": "optimization",
+        "record_sha256": "109f8e1407fbcfea2caeb071c45e88126e4b2bd1914bb88e9d7a1d9eaca39280",
+        "source_output_sha256": "16dff520e0b11e3a160829d319a4db306c89f0edfa9536409bfe84ed49ee81fb",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          162.4800421938201,
+          -43.11256986796351,
+          -104.96001742689268
+        ],
+        "KS_MPa": 51.38244526104023,
+        "compliance_Nmm": 1142.281711017791,
+        "volume_mm3": 1875660.0152911176
+      },
+      {
+        "evaluation": 57,
+        "stage": "fd_minus_m0",
+        "record_sha256": "e348ec2d3d6ad1d3b4db58480dfa7c3c5f95ee107bfc5a5b5c0e301008c15e22",
+        "source_output_sha256": "7c1bd532f97467cf35543a6f9bc47aa5fdf4743d845c8fdd09e02bdc9717fa7b",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          162.4775421938201,
+          -43.11256986796351,
+          -104.96001742689268
+        ],
+        "KS_MPa": 51.382391660912305,
+        "compliance_Nmm": 1142.2784536453148,
+        "volume_mm3": 1875657.2620111674
+      },
+      {
+        "evaluation": 58,
+        "stage": "fd_plus_m0",
+        "record_sha256": "61927983a0b33bc15627b99ccd461a708c181ab3ca7a010d0fea679a28b8d362",
+        "source_output_sha256": "67808244d38ee7be290d05ab7cd6bff6efb4f9efd4ba268f916340d7ef2cf792",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          162.4825421938201,
+          -43.11256986796351,
+          -104.96001742689268
+        ],
+        "KS_MPa": 51.38249886134437,
+        "compliance_Nmm": 1142.2849684341918,
+        "volume_mm3": 1875662.7685747289
+      },
+      {
+        "evaluation": 59,
+        "stage": "fd_minus_m1",
+        "record_sha256": "f580ac3406cf8188c19720588096210886530ca387b44a356a91ffb81014a81c",
+        "source_output_sha256": "d1735f677c85062fd62a251f866418686b336bf5f20e600ff68170022c2652fd",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          162.4800421938201,
+          -43.115069867963506,
+          -104.96001742689268
+        ],
+        "KS_MPa": 51.382464232162874,
+        "compliance_Nmm": 1142.286593626533,
+        "volume_mm3": 1875657.4808496071
+      },
+      {
+        "evaluation": 60,
+        "stage": "fd_plus_m1",
+        "record_sha256": "1533c02aaac8e034993871ab1fa198798da3db130f85fdfedb6e19346352955f",
+        "source_output_sha256": "0f522859a79cee97ec83e31eedb0e0da850e68b51bff26fc2397e310a8584f52",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          162.4800421938201,
+          -43.11006986796351,
+          -104.96001742689268
+        ],
+        "KS_MPa": 51.38242629296348,
+        "compliance_Nmm": 1142.2768290212314,
+        "volume_mm3": 1875662.5497368118
+      },
+      {
+        "evaluation": 61,
+        "stage": "fd_minus_m2",
+        "record_sha256": "f1cd17cdf4b54248be87187d08d217848e9706a4221cbc8ad234c6d748526c43",
+        "source_output_sha256": "c1474691a17df9cd3d718123c8e0bc8d5ff55f792e28b3e64acfbf36e7243ad7",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          162.4800421938201,
+          -43.11256986796351,
+          -104.96251742689267
+        ],
+        "KS_MPa": 51.38244754722053,
+        "compliance_Nmm": 1142.2810947947128,
+        "volume_mm3": 1875657.9804704015
+      },
+      {
+        "evaluation": 62,
+        "stage": "fd_plus_m2",
+        "record_sha256": "fd9b078b0c44455efe781030e7d227903b2ca0bf4b027b349093e82c79ac50b1",
+        "source_output_sha256": "656473fa5975000b64b6b4593e9bcbd1a9db24727061fe4675bfd0ee89a38e88",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          162.4800421938201,
+          -43.11256986796351,
+          -104.95751742689268
+        ],
+        "KS_MPa": 51.38244297576026,
+        "compliance_Nmm": 1142.2823274619739,
+        "volume_mm3": 1875662.050117821
+      },
+      {
+        "evaluation": 63,
+        "stage": "optimization",
+        "record_sha256": "d65ad8d3d2e454e977bccada398ee3a851a75f580b966e9373883c3b70e32f90",
+        "source_output_sha256": "a17f3b58078e8353eab0f2360e88be63fd70c320c45e123cd3e62f57835da6bf",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          148.11516064856312,
+          -41.16125078331584,
+          -104.50807651555061
+        ],
+        "KS_MPa": 51.062737192667214,
+        "compliance_Nmm": 1121.2623711209571,
+        "volume_mm3": 1862245.4422151134
+      },
+      {
+        "evaluation": 64,
+        "stage": "fd_minus_m0",
+        "record_sha256": "8b0a3d94949a2cb116beb3be84ed0ca09d2c0ece3d88c3826683b1a96606c0b9",
+        "source_output_sha256": "1d9f3faff54515744e375d42717f503cf1ac28e5a921f9c30fa942513a48ad5d",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          148.11266064856312,
+          -41.16125078331584,
+          -104.50807651555061
+        ],
+        "KS_MPa": 51.062684807397616,
+        "compliance_Nmm": 1121.2594714940915,
+        "volume_mm3": 1862242.7098996232
+      },
+      {
+        "evaluation": 65,
+        "stage": "fd_plus_m0",
+        "record_sha256": "b4846f49188ec3b37ac5936c12e6052d3301752b5dca538eef4714a536a3f981",
+        "source_output_sha256": "69dd1dc42063d1b377ee4e10c759e72bdc23d92bcf0b44dd8433f59550d56541",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          148.11766064856312,
+          -41.16125078331584,
+          -104.50807651555061
+        ],
+        "KS_MPa": 51.06278957822521,
+        "compliance_Nmm": 1121.2652707979923,
+        "volume_mm3": 1862248.1745343895
+      },
+      {
+        "evaluation": 66,
+        "stage": "fd_minus_m1",
+        "record_sha256": "b1b1ccd1e786fbcec0635da9301965e9998a2276b155bf7de3c13df188ce2618",
+        "source_output_sha256": "2e143db83bccf078900f4a83b86243f6ea17d288e8d966852a05fdd961bd5532",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          148.11516064856312,
+          -41.16375078331584,
+          -104.50807651555061
+        ],
+        "KS_MPa": 51.062754851317635,
+        "compliance_Nmm": 1121.2660920307183,
+        "volume_mm3": 1862242.9108254707
+      },
+      {
+        "evaluation": 67,
+        "stage": "fd_plus_m1",
+        "record_sha256": "d165708f87112b538f2a9c888d36ec9c12c114f0dfa4d759625211597bfeba63",
+        "source_output_sha256": "59c0cb323b75c34f4511dd74cd7f4a679c5eecb2aa99f254855fd98724c8c921",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          148.11516064856312,
+          -41.158750783315845,
+          -104.50807651555061
+        ],
+        "KS_MPa": 51.06271953753429,
+        "compliance_Nmm": 1121.2586509063283,
+        "volume_mm3": 1862247.9736089574
+      },
+      {
+        "evaluation": 68,
+        "stage": "fd_minus_m2",
+        "record_sha256": "6528bb9e513eef24ed914d4c6f2b3a0a7caec4a7de10ea9a11342366101f0d92",
+        "source_output_sha256": "4d0f824e5aa4f2a5ba3f733fe12468e2d118aaefe08da175c4af4a75aaf582dd",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          148.11516064856312,
+          -41.16125078331584,
+          -104.51057651555061
+        ],
+        "KS_MPa": 51.06273991661324,
+        "compliance_Nmm": 1121.2623154819576,
+        "volume_mm3": 1862243.3974382933
+      },
+      {
+        "evaluation": 69,
+        "stage": "fd_plus_m2",
+        "record_sha256": "33afc092eb65e16c006552279ba3b162d7eba504a2c1d37dd760eccab4a63164",
+        "source_output_sha256": "69d19f2cd1cfd51cb33f9315ab05cbf39806bc7c5ab7e8bf278c1ec19ae67ac8",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          148.11516064856312,
+          -41.16125078331584,
+          -104.50557651555062
+        ],
+        "KS_MPa": 51.062734469853545,
+        "compliance_Nmm": 1121.2624270197473,
+        "volume_mm3": 1862247.486997968
+      },
+      {
+        "evaluation": 70,
+        "stage": "optimization",
+        "record_sha256": "f3e515b05cdd96f9e82d2e2d0f2eb1966eff6f2d97b00e3a73559024e397578b",
+        "source_output_sha256": "8f03409840f5bf53a3ff940fbd9a537aab87e4fd72ac226a65bcaadf2c2d52da",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          70.23735198207947,
+          -36.55714875919389,
+          -93.22215208609111
+        ],
+        "KS_MPa": 49.623426393999644,
+        "compliance_Nmm": 1051.1574913596437,
+        "volume_mm3": 1793237.7319692688
+      },
+      {
+        "evaluation": 71,
+        "stage": "fd_minus_m0",
+        "record_sha256": "c9cc5e368d8f1a7c7c4244b2f473032b973f382ddf763f74c62fd33f6ecb3677",
+        "source_output_sha256": "d84065c83d35841a09bc8f9981f726e6cbb69948906e4ca35188aae501338244",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          70.23485198207948,
+          -36.55714875919389,
+          -93.22215208609111
+        ],
+        "KS_MPa": 49.62339228369539,
+        "compliance_Nmm": 1051.1565082238033,
+        "volume_mm3": 1793235.1350565965
+      },
+      {
+        "evaluation": 72,
+        "stage": "fd_plus_m0",
+        "record_sha256": "34bceab7753e440a9be0d4478e4f6e0670356e87c2c30854f29472734cc2fa17",
+        "source_output_sha256": "564fc74262d50f863b6b6317ff4d8581cbaadd5efae1db33bb3fa69bcd9f15d5",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          70.23985198207947,
+          -36.55714875919389,
+          -93.22215208609111
+        ],
+        "KS_MPa": 49.623460505212705,
+        "compliance_Nmm": 1051.1584745861908,
+        "volume_mm3": 1793240.3288863418
+      },
+      {
+        "evaluation": 73,
+        "stage": "fd_minus_m1",
+        "record_sha256": "09552eea3371528c9ec4cd68fd9baa874fc479972719b0857f7115a2f352a38e",
+        "source_output_sha256": "c97f7ae83c10c126839697199441e4362a8f17ed772b7ec07df39fda8d6c34ca",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          70.23735198207947,
+          -36.55964875919389,
+          -93.22215208609111
+        ],
+        "KS_MPa": 49.6234292368803,
+        "compliance_Nmm": 1051.1563909744605,
+        "volume_mm3": 1793235.2397911376
+      },
+      {
+        "evaluation": 74,
+        "stage": "fd_plus_m1",
+        "record_sha256": "f45a65cc1165f6cb1c846e72966f97cbe51110af232c92d070c4e6faec5e1924",
+        "source_output_sha256": "3a328ce55209f42ae484b3f7f6ae4297e0a882d02f7187ef1b23ee2b55342f88",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          70.23735198207947,
+          -36.554648759193896,
+          -93.22215208609111
+        ],
+        "KS_MPa": 49.62342356079191,
+        "compliance_Nmm": 1051.1585926644366,
+        "volume_mm3": 1793240.2241517843
+      },
+      {
+        "evaluation": 75,
+        "stage": "fd_minus_m2",
+        "record_sha256": "fc90736b5276c3c4d862cb7b015fb6e7bc4d6fc9a054815b2699540e2398cfa6",
+        "source_output_sha256": "614bda39943f4f6f51762a9ad9367e231845363aa05cc746fe6154a2d24d3c09",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          70.23735198207947,
+          -36.55714875919389,
+          -93.22465208609111
+        ],
+        "KS_MPa": 49.623434919216116,
+        "compliance_Nmm": 1051.1596993926773,
+        "volume_mm3": 1793235.6006961474
+      },
+      {
+        "evaluation": 76,
+        "stage": "fd_plus_m2",
+        "record_sha256": "f2e981fc6eda1658db1378d9962498c97a268f982c46ae5f6b563fe19c361f21",
+        "source_output_sha256": "0579bc3fcf37b98baf85ef8b246a7e34829d14910f31f50455343d964f6b5b9d",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          70.23735198207947,
+          -36.55714875919389,
+          -93.21965208609112
+        ],
+        "KS_MPa": 49.62341787183258,
+        "compliance_Nmm": 1051.1552836791943,
+        "volume_mm3": 1793239.863248831
+      },
+      {
+        "evaluation": 77,
+        "stage": "optimization",
+        "record_sha256": "878e9e01fb648a5c1e9c2bfe21770b16c23bc32256df105406f50f7c1066f1f1",
+        "source_output_sha256": "a13431aee454b6fd6b4aa7e7d3abf66b99b2722ad08aa061284b0eb216ca7157",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -214.40576275996972,
+          -33.65753581793145,
+          4.703231734782008
+        ],
+        "KS_MPa": 52.192644211429766,
+        "compliance_Nmm": 1109.3109414354035,
+        "volume_mm3": 1627888.9389703714
+      },
+      {
+        "evaluation": 78,
+        "stage": "optimization",
+        "record_sha256": "2e311ef088c93802cb218cfd1f8c01cc1fd6de945924bab9c9eda9a88f9dcb81",
+        "source_output_sha256": "4fc0359926e1adb49e03b6ae2af229168c5f56c0b0d968b645a7f2ab66c79aaa",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -20.130224710008566,
+          -39.06550443374027,
+          -68.73983654827781
+        ],
+        "KS_MPa": 49.49349858597183,
+        "compliance_Nmm": 1028.474479340698,
+        "volume_mm3": 1721878.8000156924
+      },
+      {
+        "evaluation": 79,
+        "stage": "fd_minus_m0",
+        "record_sha256": "cca301d461cabc47bc90af1aa990771193ee565c864e168beca0251471dfc80b",
+        "source_output_sha256": "a2a3f62db8d4bf046616343ba9a41618336ae653721f7547b16f4cfca3d81ae7",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -20.132724710008567,
+          -39.06550443374027,
+          -68.73983654827781
+        ],
+        "KS_MPa": 49.49358668653031,
+        "compliance_Nmm": 1028.476583362099,
+        "volume_mm3": 1721876.3917283316
+      },
+      {
+        "evaluation": 80,
+        "stage": "fd_plus_m0",
+        "record_sha256": "99b77a1b0b9cf70ed957a5aaceedb2eac99e0b6c02ac8a44db8adb6282f1587e",
+        "source_output_sha256": "a807da67676dc668d30cca3e367d772153851ef44560f03585c97c743b678617",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -20.127724710008565,
+          -39.06550443374027,
+          -68.73983654827781
+        ],
+        "KS_MPa": 49.49341049226534,
+        "compliance_Nmm": 1028.472375471425,
+        "volume_mm3": 1721881.208307692
+      },
+      {
+        "evaluation": 81,
+        "stage": "fd_minus_m1",
+        "record_sha256": "8520c2555aaa2aa0c88fca02f62bf415582e63a0488fa79d302b506e950f941c",
+        "source_output_sha256": "b7eea25426cbb50f90d31760ada6bb60f3a1e629edd46f11a2e9aa28776f7a6a",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -20.130224710008566,
+          -39.06800443374027,
+          -68.73983654827781
+        ],
+        "KS_MPa": 49.49321710698518,
+        "compliance_Nmm": 1028.4629588682328,
+        "volume_mm3": 1721876.38622589
+      },
+      {
+        "evaluation": 82,
+        "stage": "fd_plus_m1",
+        "record_sha256": "bab1943d524bff360ac19a24e7ece34cd22c85d77b187c46063adceffa08031b",
+        "source_output_sha256": "00e90f8b2e4f38cddbbd25cf70d90f7f62fea90a8a5c3762027e5e8cfe5c4855",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -20.130224710008566,
+          -39.063004433740275,
+          -68.73983654827781
+        ],
+        "KS_MPa": 49.49378017678093,
+        "compliance_Nmm": 1028.486004347096,
+        "volume_mm3": 1721881.2138101093
+      },
+      {
+        "evaluation": 83,
+        "stage": "fd_minus_m2",
+        "record_sha256": "a18ac97ca2dc2acd0fd627734d811152da7452a25ce04b5e33e6547368807e91",
+        "source_output_sha256": "fc385fd5563b43da7cb6d8d032c72b481171b6091f2f74d399eb1f15e8d7333b",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -20.130224710008566,
+          -39.06550443374027,
+          -68.7423365482778
+        ],
+        "KS_MPa": 49.493666609761,
+        "compliance_Nmm": 1028.4822468296118,
+        "volume_mm3": 1721876.5189346413
+      },
+      {
+        "evaluation": 84,
+        "stage": "fd_plus_m2",
+        "record_sha256": "53da36a8e2c1bef875eedc66d3d4372fad1933204b77a27417cd4c4abd95c6ef",
+        "source_output_sha256": "d69ed5b6534e49fb74bb47ea4c6da8eda8022531defced18826606ae5ae2bce2",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -20.130224710008566,
+          -39.06550443374027,
+          -68.73733654827781
+        ],
+        "KS_MPa": 49.49333060020136,
+        "compliance_Nmm": 1028.466713565603,
+        "volume_mm3": 1721881.081103661
+      },
+      {
+        "evaluation": 85,
+        "stage": "optimization",
+        "record_sha256": "005cc540cfe0c8ad5bb60e525e85d5c16d262d4a94b08b0104c8bd44e7744c91",
+        "source_output_sha256": "aea98d0cac43bd1ef586ae7c072daba20415b73c211502fafd88774d604e7a25",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -262.7251317523183,
+          -61.652641033536185,
+          90.59660640646032
+        ],
+        "KS_MPa": 54.89977560537463,
+        "compliance_Nmm": 1456.3391002361166,
+        "volume_mm3": 1661723.8485494521
+      },
+      {
+        "evaluation": 86,
+        "stage": "optimization",
+        "record_sha256": "a74a6e84fdcd42641129edcdffa5ff2b1574182c9aa91db5f54cc81a02d3964f",
+        "source_output_sha256": "b041775b99bf3d03ee20209fef5b6cd1a6e12f50ae9078f50b67a76acc55d599",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -96.85912976758637,
+          -49.55791457942007,
+          -25.723527264958392
+        ],
+        "KS_MPa": 50.09442626021194,
+        "compliance_Nmm": 1055.210255584644,
+        "volume_mm3": 1681938.0555002268
+      },
+      {
+        "evaluation": 87,
+        "stage": "optimization",
+        "record_sha256": "189e5b0dc1a92b0b36e75c535e8d2137e379794e8abeabe96c5dc371983ac926",
+        "source_output_sha256": "f4a65742e7e8a76e6bd6a6072ac9cbd87e574a8c2430c93bc2a228ae5eeb8785",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -46.80126962937115,
+          -43.765514143961994,
+          -56.1075469963144
+        ],
+        "KS_MPa": 49.25716793387557,
+        "compliance_Nmm": 1011.7374618863314,
+        "volume_mm3": 1703715.625496293
+      },
+      {
+        "evaluation": 88,
+        "stage": "fd_minus_m0",
+        "record_sha256": "cdbc5f7b8ad1844a0c70838dfe0e389f593e7ee88080fba92b0ce72711e0add9",
+        "source_output_sha256": "b4bf6097aa10f66dc972b771b6cbcb3c5e92a137e16c0db01e7041c0aa8fe42d",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -46.803769629371146,
+          -43.765514143961994,
+          -56.1075469963144
+        ],
+        "KS_MPa": 49.257206494568884,
+        "compliance_Nmm": 1011.7375483626187,
+        "volume_mm3": 1703713.2802970367
+      },
+      {
+        "evaluation": 89,
+        "stage": "fd_plus_m0",
+        "record_sha256": "5172199b7089ca6fc530fdac4c5243a3be8c96aa0737ff4798ac63526dad70e1",
+        "source_output_sha256": "6c1dc3b074335538f137832587573b827cfe370b65570bdb16f850c6288896da",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -46.79876962937115,
+          -43.765514143961994,
+          -56.1075469963144
+        ],
+        "KS_MPa": 49.257129381653264,
+        "compliance_Nmm": 1011.7373756293019,
+        "volume_mm3": 1703717.9707001145
+      },
+      {
+        "evaluation": 90,
+        "stage": "fd_minus_m1",
+        "record_sha256": "e8fc523fe6c4761e157999c1697fad039319989d7c8b8aed9a5327093ba2c9a5",
+        "source_output_sha256": "5ca27e065927dd23cfb8b15bac567795e9b4c114208387b1c482e6b8d07668c3",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -46.80126962937115,
+          -43.76801414396199,
+          -56.1075469963144
+        ],
+        "KS_MPa": 49.25707843221469,
+        "compliance_Nmm": 1011.7382694684002,
+        "volume_mm3": 1703713.2503581408
+      },
+      {
+        "evaluation": 91,
+        "stage": "fd_plus_m1",
+        "record_sha256": "ffd3d4000a13fce823e274850a1a609f6099f35ebc30a5b331e5b9415366cdb5",
+        "source_output_sha256": "43de313c574e0a2068be45286200076e931650e5487dfef3a5ab6a0b458534c8",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -46.80126962937115,
+          -43.763014143961996,
+          -56.1075469963144
+        ],
+        "KS_MPa": 49.257257523214285,
+        "compliance_Nmm": 1011.7366582758689,
+        "volume_mm3": 1703718.0006391073
+      },
+      {
+        "evaluation": 92,
+        "stage": "fd_minus_m2",
+        "record_sha256": "33f0a1d79b9af683339c59a16b6854ce5a02b09050a5be92a421cdc039b92410",
+        "source_output_sha256": "0d7674e74e09481b7b3668e2d0d134a145d270c294181a8a51dcf69baa2397c8",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -46.80126962937115,
+          -43.765514143961994,
+          -56.110046996314395
+        ],
+        "KS_MPa": 49.25722374215854,
+        "compliance_Nmm": 1011.7374702356035,
+        "volume_mm3": 1703713.277807897
+      },
+      {
+        "evaluation": 93,
+        "stage": "fd_plus_m2",
+        "record_sha256": "c4063c3b1e47314e5ea3290c4897121359fa7a76d74d9f67141a682cf708fd52",
+        "source_output_sha256": "8ce09e3f996d01bb36367d7f69b40c49aef66669b6160e21422cce9dd8bfc21b",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -46.80126962937115,
+          -43.765514143961994,
+          -56.1050469963144
+        ],
+        "KS_MPa": 49.257112155461705,
+        "compliance_Nmm": 1011.7374549594952,
+        "volume_mm3": 1703717.9731917025
+      },
+      {
+        "evaluation": 94,
+        "stage": "optimization",
+        "record_sha256": "1f3e05a911e2a5c267708c98f26fb201993219e72e529e97d282821f5567bbe2",
+        "source_output_sha256": "2e91f19f52f8238102338c9043f76c2bd200d3263b096888135beb248438df31",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -0.9506479274345827,
+          -40.84222646577922,
+          -70.63645409079174
+        ],
+        "KS_MPa": 49.076397207432976,
+        "compliance_Nmm": 1017.521919474854,
+        "volume_mm3": 1737053.9474747237
+      },
+      {
+        "evaluation": 95,
+        "stage": "fd_minus_m0",
+        "record_sha256": "57510768a3e73738d6ab3ee989bf6c7168950c90cb0b32133037aeccab271522",
+        "source_output_sha256": "8cb9c72a7516330cb2d8eb1625b4d7fd197f19da4a512bec414e5eacb376d96b",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -0.9531479274345827,
+          -40.84222646577922,
+          -70.63645409079174
+        ],
+        "KS_MPa": 49.0764031828569,
+        "compliance_Nmm": 1017.5222179449011,
+        "volume_mm3": 1737051.5025937979
+      },
+      {
+        "evaluation": 96,
+        "stage": "fd_plus_m0",
+        "record_sha256": "6cd0dbdc3992d585d2bae39f4dc84d6f8f7a4c8b9dfbdab1e75d2a4946f7525e",
+        "source_output_sha256": "ce3d94d5300579210945e6eff00112e320a9eeb421abf228671afba1d8b41768",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -0.9481479274345828,
+          -40.84222646577922,
+          -70.63645409079174
+        ],
+        "KS_MPa": 49.07639124218626,
+        "compliance_Nmm": 1017.5216212368803,
+        "volume_mm3": 1737056.392360304
+      },
+      {
+        "evaluation": 97,
+        "stage": "fd_minus_m1",
+        "record_sha256": "fbc92015c665ea07c9650f93ce271a2606a7d2926411aa4557c7885b3bf37392",
+        "source_output_sha256": "30e1f6ce170dea74325088d2bc92bd08b29c902dfad24ac4a9460da2d2a9b784",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -0.9506479274345827,
+          -40.84472646577922,
+          -70.63645409079174
+        ],
+        "KS_MPa": 49.076408891059536,
+        "compliance_Nmm": 1017.5188367444883,
+        "volume_mm3": 1737051.5254661322
+      },
+      {
+        "evaluation": 98,
+        "stage": "fd_plus_m1",
+        "record_sha256": "dfef690b2a2026ac5fbec136b275edf79d14a048968d5f740f663da460aaf3a7",
+        "source_output_sha256": "3cb1a4bfad6e1383453c6772cdbe6eedde671a96b4866c6f318e50f4827d663f",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -0.9506479274345827,
+          -40.83972646577922,
+          -70.63645409079174
+        ],
+        "KS_MPa": 49.07638562858769,
+        "compliance_Nmm": 1017.525006613132,
+        "volume_mm3": 1737056.3694879175
+      },
+      {
+        "evaluation": 99,
+        "stage": "fd_minus_m2",
+        "record_sha256": "aa8ee3d661350e7e977beebd6aeac4d42a645b9b8b0d7a76a928a4953a059f9a",
+        "source_output_sha256": "679ad158e825ba7d99a3d7cbeec643a2b33fa06c37db966ed8b324b24a4ac863",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -0.9506479274345827,
+          -40.84222646577922,
+          -70.63895409079174
+        ],
+        "KS_MPa": 49.07639395986731,
+        "compliance_Nmm": 1017.5246726791473,
+        "volume_mm3": 1737051.6868387868
+      },
+      {
+        "evaluation": 100,
+        "stage": "fd_plus_m2",
+        "record_sha256": "cfd4ee40c441871e764082dbc23b1b35ab21ae65c7f7248f50f03eac7788a92e",
+        "source_output_sha256": "c3bd4a0920984299156e73ab00b351870363bc036361d102fc215f1584bd5786",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          -0.9506479274345827,
+          -40.84222646577922,
+          -70.63395409079175
+        ],
+        "KS_MPa": 49.07640048918236,
+        "compliance_Nmm": 1017.5191678587557,
+        "volume_mm3": 1737056.2081175412
+      },
+      {
+        "evaluation": 101,
+        "stage": "optimization",
+        "record_sha256": "1b0377af32cfc7bdc495d6328202480e518b83839f9be0c2ee33fd30ac8868d4",
+        "source_output_sha256": "a0244e5c77eee0b6b4908ae0c52dee432f94875581f696bfe8290da516281cf5",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          67.95006817390899,
+          -34.82360492045854,
+          -94.58941510422983
+        ],
+        "KS_MPa": 49.60159633716852,
+        "compliance_Nmm": 1052.9556104809144,
+        "volume_mm3": 1791427.5901578937
+      },
+      {
+        "evaluation": 102,
+        "stage": "optimization",
+        "record_sha256": "9957267e90bbb835f34120152bb68c70593a4365a780dc05a00e98168f31d6b1",
+        "source_output_sha256": "f78a64a3cb850e4dc768c4a93da455d5e27e02e798099e0e2e0ccc50b6e4abd2",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          10.675252255038178,
+          -39.82667978816474,
+          -74.6781353616699
+        ],
+        "KS_MPa": 49.05207375728564,
+        "compliance_Nmm": 1022.2191388471571,
+        "volume_mm3": 1745833.9617855928
+      },
+      {
+        "evaluation": 103,
+        "stage": "fd_minus_m0",
+        "record_sha256": "bbc0dae99353e8bd64da71e569b9888cdd211fe058cbaf6669a4fc6baa38ec15",
+        "source_output_sha256": "7cdab5048093a7c33cbf63d04aeadeb7cc4c8f3b53857f99c11ca101a9b03e63",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          10.672752255038178,
+          -39.82667978816474,
+          -74.6781353616699
+        ],
+        "KS_MPa": 49.05207034469027,
+        "compliance_Nmm": 1022.219587394536,
+        "volume_mm3": 1745831.4911169137
+      },
+      {
+        "evaluation": 104,
+        "stage": "fd_plus_m0",
+        "record_sha256": "2c0bbead5eaf3ba40b23112abe6eb4669f8a1049de9569ad4377cdac6435d6a7",
+        "source_output_sha256": "c2440f50734220bcffbb915e05d89a828cd7c892d998ede6d9404fca6bb42045",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          10.677752255038177,
+          -39.82667978816474,
+          -74.6781353616699
+        ],
+        "KS_MPa": 49.05207717907416,
+        "compliance_Nmm": 1022.2186905702799,
+        "volume_mm3": 1745836.4324589162
+      },
+      {
+        "evaluation": 105,
+        "stage": "fd_minus_m1",
+        "record_sha256": "307d5e53f70faf7ba480dbbec4a7ef8c8a1cb07ba27b749877d9ce34993405c6",
+        "source_output_sha256": "c4d7fb5963c3149d8021db7fb56b016f319678be44c901d91834193ab482544c",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          10.675252255038178,
+          -39.82917978816474,
+          -74.6781353616699
+        ],
+        "KS_MPa": 49.0520924713231,
+        "compliance_Nmm": 1022.2152325557428,
+        "volume_mm3": 1745831.5270049323
+      },
+      {
+        "evaluation": 106,
+        "stage": "fd_plus_m1",
+        "record_sha256": "a39c46014f8a62ab7847b776cff4f1f602a1fdb37ea29cacb0d63abf7f6a3d7b",
+        "source_output_sha256": "1670239b4d73405c2e8dc8dec6c26c9241d7f2ac30c563b5e00e8123edb852ca",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          10.675252255038178,
+          -39.82417978816474,
+          -74.6781353616699
+        ],
+        "KS_MPa": 49.05205512086158,
+        "compliance_Nmm": 1022.2230485296944,
+        "volume_mm3": 1745836.3965708269
+      },
+      {
+        "evaluation": 107,
+        "stage": "fd_minus_m2",
+        "record_sha256": "20174cc1714fd898e832ba88c44595db97aa4144e318edf3668343d297ca30b1",
+        "source_output_sha256": "e8eb09e3ad102bad77a083f2b145767806cfbf02aed71a3230f8d8cfc5de03a8",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          10.675252255038178,
+          -39.82667978816474,
+          -74.6806353616699
+        ],
+        "KS_MPa": 49.05206752630329,
+        "compliance_Nmm": 1022.2224631966203,
+        "volume_mm3": 1745831.7242319696
+      },
+      {
+        "evaluation": 108,
+        "stage": "fd_plus_m2",
+        "record_sha256": "20025478fc535063192238f2705b20750eba3e889c06984c07cb5432f5843876",
+        "source_output_sha256": "4a3e129b82cb97000ee9a59f7c2965941c8d3ce1923265f7df58614c3f4354df",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          10.675252255038178,
+          -39.82667978816474,
+          -74.6756353616699
+        ],
+        "KS_MPa": 49.0520800136227,
+        "compliance_Nmm": 1022.2158156801431,
+        "volume_mm3": 1745836.1993460383
+      },
+      {
+        "evaluation": 109,
+        "stage": "optimization",
+        "record_sha256": "b54fbc2d798b9458720cdd1a21f04b77e1b58cf627da8850e85de5e3fc496567",
+        "source_output_sha256": "b4a937595932481ea5ea698ec222afc627364b3b1b0ff5a6334946b97fbec250",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          11.432426659877958,
+          -39.5551325001088,
+          -75.01520878478675
+        ],
+        "KS_MPa": 49.050730594070885,
+        "compliance_Nmm": 1022.9725924138974,
+        "volume_mm3": 1746545.510945103
+      },
+      {
+        "evaluation": 110,
+        "stage": "fd_minus_m0",
+        "record_sha256": "5f79626398709c0d654051e26cfa318557ef1e930a6b14022236fbf14b146c48",
+        "source_output_sha256": "ab2a422c764f3619b549220b32d3970b1ba6680301b89d348ddd886474a672c2",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          11.429926659877959,
+          -39.5551325001088,
+          -75.01520878478675
+        ],
+        "KS_MPa": 49.05072849771438,
+        "compliance_Nmm": 1022.9731396106033,
+        "volume_mm3": 1746543.0384381856
+      },
+      {
+        "evaluation": 111,
+        "stage": "fd_plus_m0",
+        "record_sha256": "9f96ae202a03507ae5c57bbfb755e878f16f19219fddb773cfd2f89135841fc7",
+        "source_output_sha256": "5f83f0e5caed52f31dcdfe68b449e1373c7e732eab8a125dcc6b1420ead49112",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          11.434926659877958,
+          -39.5551325001088,
+          -75.01520878478675
+        ],
+        "KS_MPa": 49.050732699885515,
+        "compliance_Nmm": 1022.9720454989753,
+        "volume_mm3": 1746547.9834566638
+      },
+      {
+        "evaluation": 112,
+        "stage": "fd_minus_m1",
+        "record_sha256": "2ef655662d81751057214a898ca0c6e9c17504567ffcf34dc2734194c155bd9c",
+        "source_output_sha256": "00793ccb0072a2aa091c045fecc4d2a6feb4793d115db3176de7c315a881785a",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          11.432426659877958,
+          -39.557632500108795,
+          -75.01520878478675
+        ],
+        "KS_MPa": 49.050741961848196,
+        "compliance_Nmm": 1022.9683571466237,
+        "volume_mm3": 1746543.074859685
+      },
+      {
+        "evaluation": 113,
+        "stage": "fd_plus_m1",
+        "record_sha256": "7a64218ff7a5b93ffdd82a2e53fcc57d630cc6842d616858f86268fbaf3c279c",
+        "source_output_sha256": "da469aeb847e5fed4030891a903f7c895a0cd5a7b1f3a3ccd358a5b095d149e2",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          11.432426659877958,
+          -39.5526325001088,
+          -75.01520878478675
+        ],
+        "KS_MPa": 49.05071930183698,
+        "compliance_Nmm": 1022.9768309771962,
+        "volume_mm3": 1746547.9470350917
+      },
+      {
+        "evaluation": 114,
+        "stage": "fd_minus_m2",
+        "record_sha256": "cdf25c0f1a4fe7c42a462c5ab77666f6468e1ff3ad3192c44cb1fbc563d905e8",
+        "source_output_sha256": "030732316f987f336e38ad31efc3bcafdbf2d61b9e6dd8f4fc97bd5dc9cffff9",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          11.432426659877958,
+          -39.5551325001088,
+          -75.01770878478675
+        ],
+        "KS_MPa": 49.05072865514144,
+        "compliance_Nmm": 1022.976114591861,
+        "volume_mm3": 1746543.2753682528
+      },
+      {
+        "evaluation": 115,
+        "stage": "fd_plus_m2",
+        "record_sha256": "42735e6baad78ee6b52ddfd4ab5da2e41921fbc04ae02d775f324014c204bbd2",
+        "source_output_sha256": "2ace740bd8b39d1732e5cebd9a0ee543a9c458320afc6a85a58a1a4be8eb4584",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          11.432426659877958,
+          -39.5551325001088,
+          -75.01270878478675
+        ],
+        "KS_MPa": 49.05073255753146,
+        "compliance_Nmm": 1022.9690713803121,
+        "volume_mm3": 1746547.7465287696
+      },
+      {
+        "evaluation": 116,
+        "stage": "optimization",
+        "record_sha256": "4ff4dfd76d3942c5c89cb63a1e23c98488184664c41b7fc65a95768c2b40869d",
+        "source_output_sha256": "9000ad4a6a9317b8b35f441e1bf451447097910b04254dd16820e73fa9f9d11c",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          10.861866432045762,
+          -39.24394722550067,
+          -74.80599996706653
+        ],
+        "KS_MPa": 49.04989570091802,
+        "compliance_Nmm": 1023.3646933507487,
+        "volume_mm3": 1746471.6912613125
+      },
+      {
+        "evaluation": 117,
+        "stage": "fd_minus_m0",
+        "record_sha256": "b76b5d6865cd241d6bca1c03a0267b3adb4a08f33bbea4f625f61ec8e52e6304",
+        "source_output_sha256": "5190fa41f4f0dafb31a7d17e402ad31de17d5d8d5dfc176d5afd93508fac1dfb",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          10.859366432045762,
+          -39.24394722550067,
+          -74.80599996706653
+        ],
+        "KS_MPa": 49.049897676731746,
+        "compliance_Nmm": 1023.3653832626113,
+        "volume_mm3": 1746469.2198605915
+      },
+      {
+        "evaluation": 118,
+        "stage": "fd_plus_m0",
+        "record_sha256": "bc4be987a26db28e0fe8218515a8835397c4a6a1fe5aaf37e5688e04e6c92b13",
+        "source_output_sha256": "b62362da66452fceb71b5848fa567c3e120bd418bbc0b26899b19badc02390c8",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          10.864366432045761,
+          -39.24394722550067,
+          -74.80599996706653
+        ],
+        "KS_MPa": 49.04989373534987,
+        "compliance_Nmm": 1023.364003731578,
+        "volume_mm3": 1746474.1626666777
+      },
+      {
+        "evaluation": 119,
+        "stage": "fd_minus_m1",
+        "record_sha256": "5ea35de2c66001d346bc9de3dda8da992d39713c841e4cf2997d3718f5e39150",
+        "source_output_sha256": "210b48762e57dc78c6cb63f6c65fefd9dc04bf63137d5b060a9e0c1c1ec1a947",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          10.861866432045762,
+          -39.24644722550067,
+          -74.80599996706653
+        ],
+        "KS_MPa": 49.04989584813254,
+        "compliance_Nmm": 1023.3599757620576,
+        "volume_mm3": 1746469.2551547484
+      },
+      {
+        "evaluation": 120,
+        "stage": "fd_plus_m1",
+        "record_sha256": "42b1ba2ee651c0caf274d94e402d1eb0fd803ae3ae91344df8b8eb69bdfe5e04",
+        "source_output_sha256": "b5eac8f90c01badee1f7a93bff6b647593e05a0b43ca8a265433913fd811c0e8",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          10.861866432045762,
+          -39.24144722550067,
+          -74.80599996706653
+        ],
+        "KS_MPa": 49.04989563106315,
+        "compliance_Nmm": 1023.3694142880648,
+        "volume_mm3": 1746474.1273724476
+      },
+      {
+        "evaluation": 121,
+        "stage": "fd_minus_m2",
+        "record_sha256": "8ce57d0fc27eac9aa6f529d14af415acee3932be7e7bd0622fcacefdb2778140",
+        "source_output_sha256": "51e4457962e8435aa1c1dfa44741e1e1751e0260eeb60f8ae8b7cd3b62235e86",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          10.861866432045762,
+          -39.24394722550067,
+          -74.80849996706652
+        ],
+        "KS_MPa": 49.04990002300981,
+        "compliance_Nmm": 1023.3684915156916,
+        "volume_mm3": 1746469.4550185916
+      },
+      {
+        "evaluation": 122,
+        "stage": "fd_plus_m2",
+        "record_sha256": "de807a0f9efa1fc093c5135b929165559e7e21087cb3a409737030a10ab79d2f",
+        "source_output_sha256": "6a0aa18bb3526555dfca086453ae520f2e5a4f90949fb5afd3f5dad389e211b1",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          10.861866432045762,
+          -39.24394722550067,
+          -74.80349996706653
+        ],
+        "KS_MPa": 49.04989140372735,
+        "compliance_Nmm": 1023.3608963435504,
+        "volume_mm3": 1746473.9275108513
+      },
+      {
+        "evaluation": 123,
+        "stage": "optimization",
+        "record_sha256": "2d0e8629a979541bf7acc34ec33c1320e414e2105dfa4eac080843dfafddcf63",
+        "source_output_sha256": "e73d75171580560d8f49878981c83be64ce46d617802df48ca2617ba452a61d7",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          11.338260681528853,
+          -39.091764458413266,
+          -74.8129201516582
+        ],
+        "KS_MPa": 49.04957562530854,
+        "compliance_Nmm": 1023.5306279110324,
+        "volume_mm3": 1747084.8475337166
+      },
+      {
+        "evaluation": 124,
+        "stage": "fd_minus_m0",
+        "record_sha256": "202673a039a1457cea4175d34e5e36b9dc30f3a8a86b6352a379b68a2f88c709",
+        "source_output_sha256": "22b85a8aea6a6605286277f8b8fb5efdb05fa18d6da0ab44aacd4b3e993c2d75",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          11.335760681528853,
+          -39.091764458413266,
+          -74.8129201516582
+        ],
+        "KS_MPa": 49.04957714844158,
+        "compliance_Nmm": 1023.5313260407822,
+        "volume_mm3": 1747082.3751715021
+      },
+      {
+        "evaluation": 125,
+        "stage": "fd_plus_m0",
+        "record_sha256": "bc7a484b8232587e35f52f9824fefb85e1fb8ae2f8a602ab5f26217e8b5554f5",
+        "source_output_sha256": "52810275824ec960393c07aa3c39475dc81eb08c93b6dab9c98826dab998d960",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          11.340760681528852,
+          -39.091764458413266,
+          -74.8129201516582
+        ],
+        "KS_MPa": 49.0495741123515,
+        "compliance_Nmm": 1023.5299300765001,
+        "volume_mm3": 1747087.3199005749
+      },
+      {
+        "evaluation": 126,
+        "stage": "fd_minus_m1",
+        "record_sha256": "d77a207b2c4d0cdd85e6e0b988bf7df1d71bc689aaeb7f7d3b5486675e8d7b0d",
+        "source_output_sha256": "c2917a203c87e81e1749fadafe1613b96334345fb8bf94cf2f40f2107f05cae6",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          11.338260681528853,
+          -39.094264458413264,
+          -74.8129201516582
+        ],
+        "KS_MPa": 49.04957554302649,
+        "compliance_Nmm": 1023.5258987487858,
+        "volume_mm3": 1747082.4109195499
+      },
+      {
+        "evaluation": 127,
+        "stage": "fd_plus_m1",
+        "record_sha256": "90d6ff2c0c3c069f585912adcba4aa62acbe49d28e319f095f3b3838df9156aa",
+        "source_output_sha256": "fd73fe8d1a0e0f6d2f060e514b55843f5615abb334063c167f3f99a9e3723059",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          11.338260681528853,
+          -39.08926445841327,
+          -74.8129201516582
+        ],
+        "KS_MPa": 49.049575783622736,
+        "compliance_Nmm": 1023.5353603670885,
+        "volume_mm3": 1747087.2841524538
+      },
+      {
+        "evaluation": 128,
+        "stage": "fd_minus_m2",
+        "record_sha256": "78391a2a7c42a22c6d9f13a2192833b90ad7d71433f21ae7a880f29383b4df06",
+        "source_output_sha256": "b725456b9b7dfff15fc292c036fbadf396919f352e588e25f434fb196006125e",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          11.338260681528853,
+          -39.091764458413266,
+          -74.8154201516582
+        ],
+        "KS_MPa": 49.049580130207055,
+        "compliance_Nmm": 1023.5344341330357,
+        "volume_mm3": 1747082.6119494878
+      },
+      {
+        "evaluation": 129,
+        "stage": "fd_plus_m2",
+        "record_sha256": "c142e8a9c544f92c5d6403b317469f1a58e330123eb0b1515ac839eaea639c76",
+        "source_output_sha256": "d63a9c88ed8116bc02496a02b8327f5c13c27acb6f17dcb729cc2594d769b4ff",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          11.338260681528853,
+          -39.091764458413266,
+          -74.8104201516582
+        ],
+        "KS_MPa": 49.0495711448731,
+        "compliance_Nmm": 1023.5268228273644,
+        "volume_mm3": 1747087.0831247615
+      },
+      {
+        "evaluation": 130,
+        "stage": "optimization",
+        "record_sha256": "66dd05bff265d7a3cbd88f2b58886ad2825608e5cfa3a404ddc564c074373434",
+        "source_output_sha256": "6474b4a5c4118a4cd831a88d0dc78157d885d6a68f99ef2b423cd1b49c5060b0",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          12.681740777667581,
+          -38.302618386738125,
+          -74.20160805316806
+        ],
+        "KS_MPa": 49.04808485753163,
+        "compliance_Nmm": 1023.7143991566049,
+        "volume_mm3": 1749730.0089206065
+      },
+      {
+        "evaluation": 131,
+        "stage": "fd_minus_m0",
+        "record_sha256": "fa120eee52efbccd63e773334e504031f06a957f49dc9fdd18b6f6d3ebdd5817",
+        "source_output_sha256": "2791d49bf61cc8337a08b1c03d3f0286215de14c274c2efebd79c5c34cd46924",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          12.679240777667582,
+          -38.302618386738125,
+          -74.20160805316806
+        ],
+        "KS_MPa": 49.04808514560839,
+        "compliance_Nmm": 1023.7151167724948,
+        "volume_mm3": 1749727.5342541113
+      },
+      {
+        "evaluation": 132,
+        "stage": "fd_plus_m0",
+        "record_sha256": "2f5870dd028a6636c18c65a18f6790d5df3030149540d59d6432bcaa56381219",
+        "source_output_sha256": "be22ee152ab689a04aed6a996120da47ef1e465afcc9196fa05dfa37b8155b72",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          12.684240777667581,
+          -38.302618386738125,
+          -74.20160805316806
+        ],
+        "KS_MPa": 49.04808457942776,
+        "compliance_Nmm": 1023.7136818425172,
+        "volume_mm3": 1749732.4835917442
+      },
+      {
+        "evaluation": 133,
+        "stage": "fd_minus_m1",
+        "record_sha256": "943c264600fe8d16fddbf89f1904c4e4f38082e91eeffc7eca69d3867d31f778",
+        "source_output_sha256": "abc5cf00a53215c0a0d56616d6e6bd9f23dfa3dcc8fb4b42cf0c272d23fd90c1",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          12.681740777667581,
+          -38.30511838673812,
+          -74.20160805316806
+        ],
+        "KS_MPa": 49.048084000818925,
+        "compliance_Nmm": 1023.7096608439055,
+        "volume_mm3": 1749727.571074162
+      },
+      {
+        "evaluation": 134,
+        "stage": "fd_plus_m1",
+        "record_sha256": "672b055cf1cff0b6a23cf1323cae35c29b302b315c5fe3e138208e3d1423b995",
+        "source_output_sha256": "ae174482508f6f7b2d4bff3e3de8f366ca5441baf20e2a5cae65e12b1f1c7ac6",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          12.681740777667581,
+          -38.30011838673813,
+          -74.20160805316806
+        ],
+        "KS_MPa": 49.048085786807434,
+        "compliance_Nmm": 1023.7191406126581,
+        "volume_mm3": 1749732.4467716205
+      },
+      {
+        "evaluation": 135,
+        "stage": "fd_minus_m2",
+        "record_sha256": "48539d0cd72eb0d014a24a82c06b065665f5553601eed8a0138eac92115251a0",
+        "source_output_sha256": "53833b8efce080589b61c4b95353bf92c17579b3e437fe797374d031f90935e5",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          12.681740777667581,
+          -38.302618386738125,
+          -74.20410805316806
+        ],
+        "KS_MPa": 49.04808988283404,
+        "compliance_Nmm": 1023.7182071495282,
+        "volume_mm3": 1749727.7739622032
+      },
+      {
+        "evaluation": 136,
+        "stage": "fd_plus_m2",
+        "record_sha256": "d8ac919a8f1c556b841f58244a0e90a467b94f055589c2056588ea03dba668c7",
+        "source_output_sha256": "acc3727631802ddb705d13106d44140039f24cb4329e392538b4e9b145c40f7d",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          12.681740777667581,
+          -38.302618386738125,
+          -74.19910805316806
+        ],
+        "KS_MPa": 49.04807985554176,
+        "compliance_Nmm": 1023.710592250469,
+        "volume_mm3": 1749732.2438858238
+      },
+      {
+        "evaluation": 137,
+        "stage": "optimization",
+        "record_sha256": "57a53d3471d91819d339a2be59766b2cc7e225cf101ef5c75af9951abae096b3",
+        "source_output_sha256": "34d838151ca0051ff2e1bafa66c830d80285e048411e7d4a0c37f87f61c5fec3",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          14.722045866619801,
+          -36.24958137270865,
+          -71.75588685764544
+        ],
+        "KS_MPa": 49.04461907465968,
+        "compliance_Nmm": 1023.2939699179365,
+        "volume_mm3": 1755940.656121734
+      },
+      {
+        "evaluation": 138,
+        "stage": "fd_minus_m0",
+        "record_sha256": "48126bbddea301dae7a4de1b011f1ed39f2a720d3e1f3708859f5a3763a69df3",
+        "source_output_sha256": "0332ead1e66cdfe055ce9c02aa9d620a11cb9e9781498c7effe1714ee220fe3c",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          14.719545866619802,
+          -36.24958137270865,
+          -71.75588685764544
+        ],
+        "KS_MPa": 49.04461749066936,
+        "compliance_Nmm": 1023.2947033659018,
+        "volume_mm3": 1755938.1789404317
+      },
+      {
+        "evaluation": 139,
+        "stage": "fd_plus_m0",
+        "record_sha256": "49b02174862cd22505639ce72ba12a121263f7039725b5621017086e4bc3a39b",
+        "source_output_sha256": "4340819477c2da86c647f11d9a6fc79da24ef35da404f30cf7694a3c0a247886",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          14.7245458666198,
+          -36.24958137270865,
+          -71.75588685764544
+        ],
+        "KS_MPa": 49.044620668267896,
+        "compliance_Nmm": 1023.293236780103,
+        "volume_mm3": 1755943.1333076786
+      },
+      {
+        "evaluation": 140,
+        "stage": "fd_minus_m1",
+        "record_sha256": "f1d022c75e41c01178aa42bc3dd695f1da1b836f9c928fa20f88e3747d44de41",
+        "source_output_sha256": "b8e6feb5bb104094bfd58e2e429d8b3d7e82e9d76ef46064e031716356d1e67e",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          14.722045866619801,
+          -36.252081372708645,
+          -71.75588685764544
+        ],
+        "KS_MPa": 49.044616978504045,
+        "compliance_Nmm": 1023.2892902333749,
+        "volume_mm3": 1755938.2169023023
+      },
+      {
+        "evaluation": 141,
+        "stage": "fd_plus_m1",
+        "record_sha256": "eb4a4170d5642f1d0a62edbd37efdd229399331f85058cc80428cfe8e0f753e6",
+        "source_output_sha256": "4347a93b02e20ff20115c967cd7e096835ff43c1d4d5e624b31769a15665f492",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          14.722045866619801,
+          -36.24708137270865,
+          -71.75588685764544
+        ],
+        "KS_MPa": 49.0446212386408,
+        "compliance_Nmm": 1023.2986525210933,
+        "volume_mm3": 1755943.0953457379
+      },
+      {
+        "evaluation": 142,
+        "stage": "fd_minus_m2",
+        "record_sha256": "3d9440de434eb39136af5d8fc0e439f8cfef8c03421c220289e03bf2f75e03cd",
+        "source_output_sha256": "65ddb5deb5cc149545ada482c270ebe94fab757f891d2be675083e9700666730",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          14.722045866619801,
+          -36.24958137270865,
+          -71.75838685764543
+        ],
+        "KS_MPa": 49.04462474896581,
+        "compliance_Nmm": 1023.2977216309313,
+        "volume_mm3": 1755938.4191380031
+      },
+      {
+        "evaluation": 143,
+        "stage": "fd_plus_m2",
+        "record_sha256": "f5f40eb46ee28721bd5c285c612ed7bd7329af5d56f25cf26f0f638c3c4bfc1e",
+        "source_output_sha256": "ed8dc11027c225fc6a9e2232761ee91c3c18f84be75a7f3e4bd6a3f7a284b27f",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          14.722045866619801,
+          -36.24958137270865,
+          -71.75338685764544
+        ],
+        "KS_MPa": 49.0446134220843,
+        "compliance_Nmm": 1023.2902192197693,
+        "volume_mm3": 1755942.893112283
+      },
+      {
+        "evaluation": 144,
+        "stage": "optimization",
+        "record_sha256": "108574b2ec0a2aaa6675830749aaeba625cf27963d52e6c69d3326bfe6f22da8",
+        "source_output_sha256": "f329803f971789911f0c4f174062ef933ee71edd8695e4c2774af81bba3f2c5e",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          17.618796884927256,
+          -31.227615205313068,
+          -64.5290835046612
+        ],
+        "KS_MPa": 49.03699717393587,
+        "compliance_Nmm": 1021.0726555552479,
+        "volume_mm3": 1770193.540672045
+      },
+      {
+        "evaluation": 145,
+        "stage": "fd_minus_m0",
+        "record_sha256": "4f5501a9bf0ec523aff02c437d6ce6c38ec8ac60d697e3f8073de96fb8c71004",
+        "source_output_sha256": "bc6d53fe70c44e8e6900f99c2bd00b7922d1929a338b8d82301d5f5a43576ba3",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          17.616296884927255,
+          -31.227615205313068,
+          -64.5290835046612
+        ],
+        "KS_MPa": 49.03699296581069,
+        "compliance_Nmm": 1021.0733773102717,
+        "volume_mm3": 1770191.0623698577
+      },
+      {
+        "evaluation": 146,
+        "stage": "fd_plus_m0",
+        "record_sha256": "9db5307a084213576fca36c0466a38807b2463d3816407c02a50acf5f0aa9d0a",
+        "source_output_sha256": "be3fb759f91ee14e8318b0385254f23ca2a8e0f03b8c3f9ff42b051d9ba80b40",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          17.621296884927258,
+          -31.227615205313068,
+          -64.5290835046612
+        ],
+        "KS_MPa": 49.03700139105191,
+        "compliance_Nmm": 1021.0719341184537,
+        "volume_mm3": 1770196.018978876
+      },
+      {
+        "evaluation": 147,
+        "stage": "fd_minus_m1",
+        "record_sha256": "f3d7ea3b73b8d42efd0d91928e63635c608e65dd70f6369eda2a8f0b8ff3d08a",
+        "source_output_sha256": "cf3728a358cdc4fe75a6849fe18eae004dacfe8d640773cf517647a862bb5cfc",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          17.618796884927256,
+          -31.23011520531307,
+          -64.5290835046612
+        ],
+        "KS_MPa": 49.03699297471903,
+        "compliance_Nmm": 1021.0682377206523,
+        "volume_mm3": 1770191.1007542992
+      },
+      {
+        "evaluation": 148,
+        "stage": "fd_plus_m1",
+        "record_sha256": "491b52465b072b987dc178667f86fb35508e991d7dea9740c1e8641ebfa6fa45",
+        "source_output_sha256": "319200b856a0c1269bdc845598a5183945d16e9c7e5067f67bacca394aae8d6b",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          17.618796884927256,
+          -31.225115205313067,
+          -64.5290835046612
+        ],
+        "KS_MPa": 49.037001435018524,
+        "compliance_Nmm": 1021.077075972896,
+        "volume_mm3": 1770195.980594377
+      },
+      {
+        "evaluation": 149,
+        "stage": "fd_minus_m2",
+        "record_sha256": "5e44e9b3d3024fcf4732956ab90809c78d1d88aee12e1976d50738e5b804c946",
+        "source_output_sha256": "bc45503686b5679a59e48f7977462592c1d1a9c6780337107a0188c523c8aeb6",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          17.618796884927256,
+          -31.227615205313068,
+          -64.5315835046612
+        ],
+        "KS_MPa": 49.037003474493304,
+        "compliance_Nmm": 1021.0761843044428,
+        "volume_mm3": 1770191.2934185872
+      },
+      {
+        "evaluation": 150,
+        "stage": "fd_plus_m2",
+        "record_sha256": "1c4b52bb87b575bc39c11d1013e63975c4096c70c441a234742fbca7685c446e",
+        "source_output_sha256": "13e98ef446ae9329742bfa4e4f212a2a01b045ba160b466847957eeb9d0c98ba",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          17.618796884927256,
+          -31.227615205313068,
+          -64.5265835046612
+        ],
+        "KS_MPa": 49.03699089309846,
+        "compliance_Nmm": 1021.0691277278917,
+        "volume_mm3": 1770195.787932345
+      },
+      {
+        "evaluation": 151,
+        "stage": "optimization",
+        "record_sha256": "f73f6324cf15b3b6e23910f5ee03fa3b63b2c5e85897f4b0c3cac1431d5a22c8",
+        "source_output_sha256": "9ed44f22cd3b3b6b66d52d3a9f6e6eb692e3c85f78c8f5a0ab07e36e1d43a89e",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          19.841673630207307,
+          -22.349730599804413,
+          -49.979221719004215
+        ],
+        "KS_MPa": 49.025104485725905,
+        "compliance_Nmm": 1016.0089952156362,
+        "volume_mm3": 1794208.7259233012
+      },
+      {
+        "evaluation": 152,
+        "stage": "fd_minus_m0",
+        "record_sha256": "cd31115f74623529fbe4db9fff518c3b855423d83db8e264781dc3c47b4e729e",
+        "source_output_sha256": "afeddc561189ee1f0508f62614098ffda0119a1fdba8d4adc9fa82585c3af426",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          19.839173630207306,
+          -22.349730599804413,
+          -49.979221719004215
+        ],
+        "KS_MPa": 49.02509813810323,
+        "compliance_Nmm": 1016.0096204386232,
+        "volume_mm3": 1794206.252704177
+      },
+      {
+        "evaluation": 153,
+        "stage": "fd_plus_m0",
+        "record_sha256": "cc6f0b2a90c8131868558e9d393f8a56afaaf5b16b3dc25cbd96f39040d31a33",
+        "source_output_sha256": "d7065899fc9aa828b7aa805d85a108e541698941ce73a8e5b85ec4811a3113c7",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          19.844173630207308,
+          -22.349730599804413,
+          -49.979221719004215
+        ],
+        "KS_MPa": 49.025110841530555,
+        "compliance_Nmm": 1016.008370309514,
+        "volume_mm3": 1794211.1991470756
+      },
+      {
+        "evaluation": 154,
+        "stage": "fd_minus_m1",
+        "record_sha256": "195847775c09d695f7b4dfb186d1a9d404456cc40b206a29d508f5c6262becf4",
+        "source_output_sha256": "7e980aa4b72c701d71d084bd425c0acd45538e16a870e35d9494c7bc366c6a4b",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          19.841673630207307,
+          -22.352230599804415,
+          -49.979221719004215
+        ],
+        "KS_MPa": 49.025098272827215,
+        "compliance_Nmm": 1016.0052486988836,
+        "volume_mm3": 1794206.2885707202
+      },
+      {
+        "evaluation": 155,
+        "stage": "fd_plus_m1",
+        "record_sha256": "474f807b08e7b5b2070735287292448c8eed841603f8b587e12c98647711e48e",
+        "source_output_sha256": "1acd7591a595b7c2d0a97b10bd39cea2f9cb1914a66e37d307b2f9666ff275ba",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          19.841673630207307,
+          -22.347230599804412,
+          -49.979221719004215
+        ],
+        "KS_MPa": 49.02511075601004,
+        "compliance_Nmm": 1016.0127439537346,
+        "volume_mm3": 1794211.1632804994
+      },
+      {
+        "evaluation": 156,
+        "stage": "fd_minus_m2",
+        "record_sha256": "7c9dc949916c3480c736baa98303532fafbfb4e15423322cdf0d151945a6167c",
+        "source_output_sha256": "34634eba9b79c96407de8979424ea067060fcbc60ee2a32b85acb39edee9015e",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          19.841673630207307,
+          -22.349730599804413,
+          -49.98172171900421
+        ],
+        "KS_MPa": 49.02511016538576,
+        "compliance_Nmm": 1016.0119880168346,
+        "volume_mm3": 1794206.4528816864
+      },
+      {
+        "evaluation": 157,
+        "stage": "fd_plus_m2",
+        "record_sha256": "1106f4dd61f9f73a1ebbcde3a69777c905f86d9d1401ae88bbd54114e76e2bfa",
+        "source_output_sha256": "09f2196104a3a9c8323e06068ce7dc677b38af1eaf4fdb7a689ff864a37701a5",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          19.841673630207307,
+          -22.349730599804413,
+          -49.97672171900422
+        ],
+        "KS_MPa": 49.02509882434119,
+        "compliance_Nmm": 1016.0060032716051,
+        "volume_mm3": 1794210.9989718145
+      },
+      {
+        "evaluation": 158,
+        "stage": "optimization",
+        "record_sha256": "42f85beb06df28c13bb46ae76993628f82c85cbae8612b4a9ab48c2507c0fcf3",
+        "source_output_sha256": "36b8e22fb862f8d2d669b97371640e55c2d5d71d4b227f20603cd8060c1b2311",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          17.876052475227407,
+          -15.227367144684443,
+          -35.96551805176054
+        ],
+        "KS_MPa": 49.01303943345643,
+        "compliance_Nmm": 1010.9723026412075,
+        "volume_mm3": 1812030.9096342705
+      },
+      {
+        "evaluation": 159,
+        "stage": "fd_minus_m0",
+        "record_sha256": "d10bdd9102424bf946eb5a0ef09507eac293b8b2d7645f4ccfb81286d6f20a30",
+        "source_output_sha256": "d0e64b4f312e210aa76d42a4cc12c14577b99ea32aa655ab7d21b325cd67a2ca",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          17.873552475227406,
+          -15.227367144684443,
+          -35.96551805176054
+        ],
+        "KS_MPa": 49.01303424488179,
+        "compliance_Nmm": 1010.9727757279392,
+        "volume_mm3": 1812028.4497082205
+      },
+      {
+        "evaluation": 160,
+        "stage": "fd_plus_m0",
+        "record_sha256": "4fb0b7b667fa537a13b38136069a0f00ffa9860bb570734c8910570db006daff",
+        "source_output_sha256": "1f1c27e535b81b94fef23aae7275ec1425c531ca7629239cea092d2a88529b33",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          17.87855247522741,
+          -15.227367144684443,
+          -35.96551805176054
+        ],
+        "KS_MPa": 49.01304463059927,
+        "compliance_Nmm": 1010.9718298576166,
+        "volume_mm3": 1812033.3695649828
+      },
+      {
+        "evaluation": 161,
+        "stage": "fd_minus_m1",
+        "record_sha256": "6d842db772bfd99c70381215063336166af175e816e99b27720868d888f13b63",
+        "source_output_sha256": "07773e1de4e1f35f7c3a32bb0a1766350360b898f2a271cba80951957a0b2389",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          17.876052475227407,
+          -15.229867144684443,
+          -35.96551805176054
+        ],
+        "KS_MPa": 49.01303773744084,
+        "compliance_Nmm": 1010.9693132811085,
+        "volume_mm3": 1812028.4793761717
+      },
+      {
+        "evaluation": 162,
+        "stage": "fd_plus_m1",
+        "record_sha256": "694a0d7b6ec3cc120e60c75b072068eb780ac5bc6c9c0cd6d22ea620960c543b",
+        "source_output_sha256": "a9bcaa239e1ba61bdcc16aef37f3798f7dc78ec38cce6c4d4f14c594b870cf6a",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          17.876052475227407,
+          -15.224867144684444,
+          -35.96551805176054
+        ],
+        "KS_MPa": 49.0130411932965,
+        "compliance_Nmm": 1010.975294348658,
+        "volume_mm3": 1812033.3398970165
+      },
+      {
+        "evaluation": 163,
+        "stage": "fd_minus_m2",
+        "record_sha256": "4230e0a00cadbd76d39a38896c9874853d40dced8484e66304991910daf2e114",
+        "source_output_sha256": "115314763457d876e6375831fd80fc1ad54690adaf90345daf57634c3d9c2886",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          17.876052475227407,
+          -15.227367144684443,
+          -35.96801805176054
+        ],
+        "KS_MPa": 49.01304047064809,
+        "compliance_Nmm": 1010.9746828553381,
+        "volume_mm3": 1812028.605793229
+      },
+      {
+        "evaluation": 164,
+        "stage": "fd_plus_m2",
+        "record_sha256": "93e12963d5d02d4e60b1dda4bc308809f141e422f2677ef0e986561a3e7782c2",
+        "source_output_sha256": "cf0b310869ec532ca8fb24d83ded7e4bea5f68f828e76f1bae16c10bd5e049a0",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          17.876052475227407,
+          -15.227367144684443,
+          -35.96301805176054
+        ],
+        "KS_MPa": 49.01303841700224,
+        "compliance_Nmm": 1010.9699233839223,
+        "volume_mm3": 1812033.2134822663
+      },
+      {
+        "evaluation": 165,
+        "stage": "optimization",
+        "record_sha256": "a25d74af7b8997de872859bbf3dd428a2059c7aff70b591622120410d2ea8884",
+        "source_output_sha256": "0a7fc1148810e839b981bd8f2c3bc383ca14f71ce2c74b3d5f924a2db17740ac",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.365025041147845,
+          -15.848998305577535,
+          -34.53366536143738
+        ],
+        "KS_MPa": 49.00869600180278,
+        "compliance_Nmm": 1009.6914611455969,
+        "volume_mm3": 1808319.6988124666
+      },
+      {
+        "evaluation": 166,
+        "stage": "fd_minus_m0",
+        "record_sha256": "f0a12e71898868e7adac5502d70972dfa0009f437d15eefa9c3d04dfc03e2126",
+        "source_output_sha256": "c786032b2e7fd662696ca51c80f25a6a036c97d255bb7c29c621c6db73c3bf43",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.362525041147846,
+          -15.848998305577535,
+          -34.53366536143738
+        ],
+        "KS_MPa": 49.008696137335996,
+        "compliance_Nmm": 1009.6919060659664,
+        "volume_mm3": 1808317.248925501
+      },
+      {
+        "evaluation": 167,
+        "stage": "fd_plus_m0",
+        "record_sha256": "7264b53a8dd512e0c1364d7f1812a148d68ae00220ed1355058f253216f2d03d",
+        "source_output_sha256": "580732462df7661d20256e4d3f6df2f4567e63ed14a91432121f68740fdddde3",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.367525041147845,
+          -15.848998305577535,
+          -34.53366536143738
+        ],
+        "KS_MPa": 49.00869587685353,
+        "compliance_Nmm": 1009.6910165092684,
+        "volume_mm3": 1808322.1487041025
+      },
+      {
+        "evaluation": 168,
+        "stage": "fd_minus_m1",
+        "record_sha256": "bc06dbff22bf724c4cc2fbd92bcca399fd0cd60ec03d5b7ea97bda643b4b8339",
+        "source_output_sha256": "3f8fa1f54c331098ded0e3a8c91a6de07ea8e105bd8bd13cea63cc3aafa5ce4c",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.365025041147845,
+          -15.851498305577534,
+          -34.53366536143738
+        ],
+        "KS_MPa": 49.00869853384132,
+        "compliance_Nmm": 1009.6883900339383,
+        "volume_mm3": 1808317.2738049503
+      },
+      {
+        "evaluation": 169,
+        "stage": "fd_plus_m1",
+        "record_sha256": "c023d56731f7f33c793bad852968585d1846a5a2dc0e5257fb1384dbb7711efd",
+        "source_output_sha256": "57451e0fe5f665b3bd203ab22dc8323ba25eba3b44a55bc947d9921089b5478f",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.365025041147845,
+          -15.846498305577535,
+          -34.53366536143738
+        ],
+        "KS_MPa": 49.00869355402839,
+        "compliance_Nmm": 1009.6945353991238,
+        "volume_mm3": 1808322.1238246376
+      },
+      {
+        "evaluation": 170,
+        "stage": "fd_minus_m2",
+        "record_sha256": "a7a37d2dec5682251a35a822d9a3720378e2c4bbaccf8cb77efe94fccfcf15cd",
+        "source_output_sha256": "8fcb49f919647c273692ae55bd51cd09e861bf5549b2c7ad5e312983937c5643",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.365025041147845,
+          -15.848998305577535,
+          -34.53616536143738
+        ],
+        "KS_MPa": 49.00869469247603,
+        "compliance_Nmm": 1009.6938205469506,
+        "volume_mm3": 1808317.385932739
+      },
+      {
+        "evaluation": 171,
+        "stage": "fd_plus_m2",
+        "record_sha256": "51153114f3b6ce492f9803ea4993835035c246277f2bcfcd20450dfa8df1481c",
+        "source_output_sha256": "e847d855eaebbcd430e8560a364c74086489f04beec8fc9060133e3a475792fb",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.365025041147845,
+          -15.848998305577535,
+          -34.53116536143738
+        ],
+        "KS_MPa": 49.00869733837087,
+        "compliance_Nmm": 1009.6891029552862,
+        "volume_mm3": 1808322.0116991634
+      },
+      {
+        "evaluation": 172,
+        "stage": "optimization",
+        "record_sha256": "1b171551f6fc64a4b327f55aea5574a2918697a5774dc88fa8fde14c2fdaf9ac",
+        "source_output_sha256": "926bc6cd716021d1682f2355962cebb2a91dc1fb889e9020e1c334f96134c05f",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.920023727907754,
+          -15.419445785250254,
+          -34.224845943101606
+        ],
+        "KS_MPa": 49.00855454824898,
+        "compliance_Nmm": 1009.8284431262506,
+        "volume_mm3": 1809566.0897564813
+      },
+      {
+        "evaluation": 173,
+        "stage": "fd_minus_m0",
+        "record_sha256": "0c02194d61be839a34763f4d586a11df88aebe5d47d9ad99f70078f60015348a",
+        "source_output_sha256": "acfd942cd5c8079812f11e175e2d48443d59e56e9b4392affc531b4f96a18f14",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.917523727907755,
+          -15.419445785250254,
+          -34.224845943101606
+        ],
+        "KS_MPa": 49.008554777121,
+        "compliance_Nmm": 1009.8289243834934,
+        "volume_mm3": 1809563.6389193146
+      },
+      {
+        "evaluation": 174,
+        "stage": "fd_plus_m0",
+        "record_sha256": "4c0febeacbc2450e6f5f4b3d6987cfe86933a106bd368658883a1eded435850e",
+        "source_output_sha256": "1a1b42a659b562a98c0d48600b194b102552a2b41614a4a22eca06e6dcbcaa20",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.922523727907754,
+          -15.419445785250254,
+          -34.224845943101606
+        ],
+        "KS_MPa": 49.0085543299848,
+        "compliance_Nmm": 1009.8279621612828,
+        "volume_mm3": 1809568.5405983175
+      },
+      {
+        "evaluation": 175,
+        "stage": "fd_minus_m1",
+        "record_sha256": "d3844e4c043880a2548e039422a3750359a137c2f892df7bb6c48f6625e5e238",
+        "source_output_sha256": "d3e94741087166944d2583ef58af109c1df9869c062624ed1eac087bd2055117",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.920023727907754,
+          -15.421945785250253,
+          -34.224845943101606
+        ],
+        "KS_MPa": 49.00855400185457,
+        "compliance_Nmm": 1009.8253019300525,
+        "volume_mm3": 1809563.6641202674
+      },
+      {
+        "evaluation": 176,
+        "stage": "fd_plus_m1",
+        "record_sha256": "e635c82d9571b3c20d79f0c439f7905f3a833c96399476f5f81b687089724216",
+        "source_output_sha256": "3541fe5142330a89006cae859222dc2df85b09fc6dbb0942aaa0270b79141971",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.920023727907754,
+          -15.416945785250254,
+          -34.224845943101606
+        ],
+        "KS_MPa": 49.00855517574872,
+        "compliance_Nmm": 1009.8315873263075,
+        "volume_mm3": 1809568.5153973498
+      },
+      {
+        "evaluation": 177,
+        "stage": "fd_minus_m2",
+        "record_sha256": "96e133563634b741baed0f355aa14289ac82d5e020bd856a525c245af3565084",
+        "source_output_sha256": "1a203680ee9d569cecdcf585a96c2564a87e84df5c96700ea5e18c1bc6913b4f",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.920023727907754,
+          -15.419445785250254,
+          -34.227345943101604
+        ],
+        "KS_MPa": 49.0085548953588,
+        "compliance_Nmm": 1009.8308498404554,
+        "volume_mm3": 1809563.7771295824
+      },
+      {
+        "evaluation": 178,
+        "stage": "fd_plus_m2",
+        "record_sha256": "4fa1eec930d41244879fee0d24cfa8cd98b2c46b93f993adab6b7f3dcb6eb9d1",
+        "source_output_sha256": "c1d905fa9b4e103226f1fd1f5c4ac56caed3e5984bd46fd46a106d6b49e0149a",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.920023727907754,
+          -15.419445785250254,
+          -34.22234594310161
+        ],
+        "KS_MPa": 49.00855422741103,
+        "compliance_Nmm": 1009.8260375831806,
+        "volume_mm3": 1809568.4023903487
+      },
+      {
+        "evaluation": 179,
+        "stage": "optimization",
+        "record_sha256": "a0bcd3553b6b99d48fca84e765fce8cb1a58c9a30230ce48fb68d5a73639d2b4",
+        "source_output_sha256": "10471499a28057744a6f0fd263f56033fa220d6b83c29e0a156140ce6efe3c46",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.97103049037366,
+          -15.416269130094875,
+          -34.20679167975697
+        ],
+        "KS_MPa": 49.00855223956096,
+        "compliance_Nmm": 1009.8053816513157,
+        "volume_mm3": 1809635.8776273231
+      },
+      {
+        "evaluation": 180,
+        "stage": "fd_minus_m0",
+        "record_sha256": "6aee514e7449247f5fce0b8d12a474fa9eadd21ae34d166562b3460850eb6933",
+        "source_output_sha256": "bd680aca1ed91f61d25ab07b300862ef71d3cb2dd928384244580616b6aface4",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.968530490373661,
+          -15.416269130094875,
+          -34.20679167975697
+        ],
+        "KS_MPa": 49.00855218488014,
+        "compliance_Nmm": 1009.8058539725229,
+        "volume_mm3": 1809633.4267101747
+      },
+      {
+        "evaluation": 181,
+        "stage": "fd_plus_m0",
+        "record_sha256": "60d1765f6fba3f04291f0978bee3ce151aff60b463760eada5db4a8a50410bdc",
+        "source_output_sha256": "dfe6d45a08a1b376c6323770bb64670dfe4e8d8ff63241977226bde421e75830",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.97353049037366,
+          -15.416269130094875,
+          -34.20679167975697
+        ],
+        "KS_MPa": 49.008552304771854,
+        "compliance_Nmm": 1009.8049096215132,
+        "volume_mm3": 1809638.328549141
+      },
+      {
+        "evaluation": 182,
+        "stage": "fd_minus_m1",
+        "record_sha256": "b337d90a91aa7b12e1882324d5440687f65db3fdee0aceefac20a40e94dc45a2",
+        "source_output_sha256": "981f57be279eec3f4ad04c50d29a26c5008540c377dc2a08defd524d15484e5d",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.97103049037366,
+          -15.418769130094875,
+          -34.20679167975697
+        ],
+        "KS_MPa": 49.00855240551736,
+        "compliance_Nmm": 1009.8022705763215,
+        "volume_mm3": 1809633.4519865373
+      },
+      {
+        "evaluation": 183,
+        "stage": "fd_plus_m1",
+        "record_sha256": "42169a3777867e06fc826f4bd344d6d1235df1c41e4b2762411925c636289081",
+        "source_output_sha256": "9860dbe868f6d7c1f8760118155133ad253d28ad9783ba3a2ec0176ba8a64955",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.97103049037366,
+          -15.413769130094876,
+          -34.20679167975697
+        ],
+        "KS_MPa": 49.00855215458822,
+        "compliance_Nmm": 1009.8084957263404,
+        "volume_mm3": 1809638.3032727635
+      },
+      {
+        "evaluation": 184,
+        "stage": "fd_minus_m2",
+        "record_sha256": "c35e1fcbcf6ce7aea7394875d6afca4bce8af0e230521c59a894b31cae2e9de4",
+        "source_output_sha256": "28bcf101038ae8ddf5caab8313ed55743d097b4210b5d7513612063bf89d9962",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.97103049037366,
+          -15.416269130094875,
+          -34.209291679756966
+        ],
+        "KS_MPa": 49.00855217818799,
+        "compliance_Nmm": 1009.8077702376736,
+        "volume_mm3": 1809633.565001908
+      },
+      {
+        "evaluation": 185,
+        "stage": "fd_plus_m2",
+        "record_sha256": "136836c5753d5facffb2b29e45d2bcaeb3980facee871e4edb363f456db59d05",
+        "source_output_sha256": "009e4644f4b5d379f9dc5b4622d2f4b850478265e1df2eb1f86e72b3bbec20c9",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.97103049037366,
+          -15.416269130094875,
+          -34.20429167975697
+        ],
+        "KS_MPa": 49.00855232716587,
+        "compliance_Nmm": 1009.8029942347764,
+        "volume_mm3": 1809638.1902597065
+      },
+      {
+        "evaluation": 186,
+        "stage": "optimization",
+        "record_sha256": "cfa0ca0b5b9df36779b4fbe2d5e47f76bc27cebf983e677e58b85a454c378ec5",
+        "source_output_sha256": "ee91ea48c80b5f095a1e1d7b0f70b7b31b7d055474f2d4dc165f78d52d3d3b87",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.955734249342008,
+          -15.42785111405475,
+          -34.226179929491174
+        ],
+        "KS_MPa": 49.00855205867433,
+        "compliance_Nmm": 1009.8123760234263,
+        "volume_mm3": 1809591.7091954637
+      },
+      {
+        "evaluation": 187,
+        "stage": "fd_minus_m0",
+        "record_sha256": "4d54361ae15dea0d0414e0bc88f434136014ed17de34515c47628eec16bbbe4e",
+        "source_output_sha256": "a83c60c8d08f5822097a8024202aab2d92c31099474a01c50156c78e407c1d10",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.953234249342009,
+          -15.42785111405475,
+          -34.226179929491174
+        ],
+        "KS_MPa": 49.00855206374022,
+        "compliance_Nmm": 1009.8128500419261,
+        "volume_mm3": 1809589.2582942767
+      },
+      {
+        "evaluation": 188,
+        "stage": "fd_plus_m0",
+        "record_sha256": "f65706a6d88fa3cd5c2fe9fdc2a91516cbe03b84a64dab3d299400a3a104c66b",
+        "source_output_sha256": "f8ff85c2a150a518a79d8cb23fbb112ce664629c61e6c4f37c1283d6273eba6a",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.958234249342008,
+          -15.42785111405475,
+          -34.226179929491174
+        ],
+        "KS_MPa": 49.00855206415483,
+        "compliance_Nmm": 1009.8119022964423,
+        "volume_mm3": 1809594.1601013204
+      },
+      {
+        "evaluation": 189,
+        "stage": "fd_minus_m1",
+        "record_sha256": "ba93c0c0227844bac10cf42ec218b1fab568386de592e59a52dba4cd545c65e4",
+        "source_output_sha256": "0179c1d34f54e370fb3ce281aeab67ba9401f1a6a0bfab4b62827095539d2596",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.955734249342008,
+          -15.43035111405475,
+          -34.226179929491174
+        ],
+        "KS_MPa": 49.00855210001644,
+        "compliance_Nmm": 1009.8092583075903,
+        "volume_mm3": 1809589.2835563843
+      },
+      {
+        "evaluation": 190,
+        "stage": "fd_plus_m1",
+        "record_sha256": "83c962a5efdeced11c10023601d7062a6480e3b79ef8891559ce31f4596d2cfb",
+        "source_output_sha256": "8de98f084a9907ca7219494c0f139665f41ac0c713fd0c31d6edbff570b79ed3",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.955734249342008,
+          -15.42535111405475,
+          -34.226179929491174
+        ],
+        "KS_MPa": 49.00855209837004,
+        "compliance_Nmm": 1009.8154967414494,
+        "volume_mm3": 1809594.1348391976
+      },
+      {
+        "evaluation": 191,
+        "stage": "fd_minus_m2",
+        "record_sha256": "f91baac7cbc4e363224580ce2998dc14da3c3720d598840b6662cac06559f2f7",
+        "source_output_sha256": "b15bfff4d56412c6d585c6b95c01b9b3a5980916dfc6e59d0dcada911d2115d5",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.955734249342008,
+          -15.42785111405475,
+          -34.22867992949117
+        ],
+        "KS_MPa": 49.00855207166766,
+        "compliance_Nmm": 1009.8147686877161,
+        "volume_mm3": 1809589.3965937567
+      },
+      {
+        "evaluation": 192,
+        "stage": "fd_plus_m2",
+        "record_sha256": "298ea15c78c47910d9cbfb42db08aec8606e4e0cf57f54f0ccea2edeaa347513",
+        "source_output_sha256": "aa11820c469c8429746ee68f87bcecc4ffff9e9bd9a63d4b92f425b91d6d609e",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.955734249342008,
+          -15.42785111405475,
+          -34.223679929491176
+        ],
+        "KS_MPa": 49.00855207192946,
+        "compliance_Nmm": 1009.8099845295609,
+        "volume_mm3": 1809594.021804139
+      },
+      {
+        "evaluation": 193,
+        "stage": "optimization",
+        "record_sha256": "aa4bd264781ce5841ff0abb8423d69b87fa2fde74790749fabdf1561f1e4c86f",
+        "source_output_sha256": "1391b83160ce1c5324060415c8667e48a7bb8220ef66e5981e64ceb02a6745e2",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.95562770482806,
+          -15.426420164951946,
+          -34.223644376915644
+        ],
+        "KS_MPa": 49.008552058527684,
+        "compliance_Nmm": 1009.8117555132059,
+        "volume_mm3": 1809595.3386263135
+      },
+      {
+        "evaluation": 194,
+        "stage": "fd_minus_m0",
+        "record_sha256": "5d678371d9eaafbe8336d814e8f544561764880ad4895f740cbcb8233913627b",
+        "source_output_sha256": "a945802997173d440d3955bf17dcff0321e9fe3025286da812c55bae3fe2cdc7",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.953127704828061,
+          -15.426420164951946,
+          -34.223644376915644
+        ],
+        "KS_MPa": 49.008552063869445,
+        "compliance_Nmm": 1009.812229521751,
+        "volume_mm3": 1809592.8877270136
+      },
+      {
+        "evaluation": 195,
+        "stage": "fd_plus_m0",
+        "record_sha256": "cb0976fc8dc7f4087425e67a571d0d2badb3621970a0922b9270dae481c03f22",
+        "source_output_sha256": "de291864e877fb450cc88d1fd710f392d81f294cdff5575abaefe590d9ee36e2",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.95812770482806,
+          -15.426420164951946,
+          -34.223644376915644
+        ],
+        "KS_MPa": 49.00855206373241,
+        "compliance_Nmm": 1009.8112817961787,
+        "volume_mm3": 1809597.789530283
+      },
+      {
+        "evaluation": 196,
+        "stage": "fd_minus_m1",
+        "record_sha256": "3ed40b27844fa723a0a3382c0f8c63fbab3f435c02434de5d6088548ee0738fa",
+        "source_output_sha256": "6d604417bf0c425bc18af0abdd2887bf1732de40516263e8de93df77d21a89b5",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.95562770482806,
+          -15.428920164951945,
+          -34.223644376915644
+        ],
+        "KS_MPa": 49.00855209890766,
+        "compliance_Nmm": 1009.8086379197091,
+        "volume_mm3": 1809592.9129881496
+      },
+      {
+        "evaluation": 197,
+        "stage": "fd_plus_m1",
+        "record_sha256": "27998b671e03773ae4b23fd7dafef7e8c6d7af7e1871d6b42317092c1f915228",
+        "source_output_sha256": "d5ba9878770a1565b6551268335ba818dbbc4056ef049c036fdfb50bc885cabb",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.95562770482806,
+          -15.423920164951946,
+          -34.223644376915644
+        ],
+        "KS_MPa": 49.00855209918545,
+        "compliance_Nmm": 1009.8148761088609,
+        "volume_mm3": 1809597.764269132
+      },
+      {
+        "evaluation": 198,
+        "stage": "fd_minus_m2",
+        "record_sha256": "a0be9a10066bc684ab19ccf0b7bea90166969f4033a4b5beafef8f0ffdf0e433",
+        "source_output_sha256": "b1afbbea09b2805c88c126217fcc64747660a15ec84a8d9d9ea073586f63b49a",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.95562770482806,
+          -15.426420164951946,
+          -34.22614437691564
+        ],
+        "KS_MPa": 49.008552071681834,
+        "compliance_Nmm": 1009.814148078541,
+        "volume_mm3": 1809593.0260194323
+      },
+      {
+        "evaluation": 199,
+        "stage": "fd_plus_m2",
+        "record_sha256": "38f67abf878dda524f0c1b7db46f99bce9a9003316564279394ab9827c0d5e25",
+        "source_output_sha256": "14fae6b18fa111c706534c49e7bd86410fecb42fbbacc80a4fa135a5d1f2a9c1",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 0,
+          "compliance_adjoint": 0,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.95562770482806,
+          -15.426420164951946,
+          -34.221144376915646
+        ],
+        "KS_MPa": 49.00855207162205,
+        "compliance_Nmm": 1009.8093641182986,
+        "volume_mm3": 1809597.6512401632
+      },
+      {
+        "evaluation": 200,
+        "stage": "independent_final_fast",
+        "record_sha256": "f0d5b81e6f5a276c7170f87a27a3a6d17e52368bae53d8424040b73531b10528",
+        "source_output_sha256": "1648792c21e38b34c0c58342a5140ec49686ce2eeb06a5b2c04d73f1ee7d817d",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 0,
+          "direct_checks": 0
+        },
+        "beta_mm": [
+          13.95562770482806,
+          -15.426420164951946,
+          -34.223644376915644
+        ],
+        "KS_MPa": 49.008552058527684,
+        "compliance_Nmm": 1009.8117555132059,
+        "volume_mm3": 1809595.3386263135,
+        "ks_gradient": [
+          -2.7215384890144634e-08,
+          5.649255813405113e-08,
+          -1.2104362670170565e-08
+        ],
+        "compliance_gradient": [
+          -0.18954511280567812,
+          1.2476378778945398,
+          -0.9567920555625518
+        ],
+        "volume_gradient": [
+          980.3606538996981,
+          970.2561965085549,
+          925.0441462037627
+        ]
+      },
+      {
+        "evaluation": 201,
+        "stage": "independent_final_reference",
+        "record_sha256": "df635fba004cdd0594a6ccbf6156cdf7b5ab0dda7589400708d89db899e26f74",
+        "source_output_sha256": "d484359603301c6e9a1bbd19dd81b6cbac6d7e2104f117e2deaf0182783c13ce",
+        "linear_systems": {
+          "equilibrium": 1,
+          "KS_adjoint": 1,
+          "compliance_adjoint": 1,
+          "auxiliary_KS_adjoint": 1,
+          "direct_checks": 3
+        },
+        "beta_mm": [
+          13.95562770482806,
+          -15.426420164951946,
+          -34.223644376915644
+        ],
+        "KS_MPa": 49.008552058527684,
+        "compliance_Nmm": 1009.8117555132059,
+        "volume_mm3": 1809595.3386263135,
+        "ks_gradient": [
+          -2.7215384890144634e-08,
+          5.649255813405113e-08,
+          -1.2104362670170565e-08
+        ],
+        "compliance_gradient": [
+          -0.18954511280567812,
+          1.2476378778945398,
+          -0.9567920555625518
+        ],
+        "volume_gradient": [
+          980.3606538996981,
+          970.2561965085549,
+          925.0441462037627
+        ]
+      }
+    ]
+  }
+}

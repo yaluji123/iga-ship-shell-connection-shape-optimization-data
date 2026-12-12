@@ -1,0 +1,107 @@
+{
+  "initial": {
+    "KS_original_MPa": 66.81114127876874,
+    "orig_coam_MPa": 63.04305593175594,
+    "releq": 5.647469599932781e-15,
+    "free": 7195,
+    "extended": {
+      "peak_MPa": 63.04305593175594,
+      "q": 0.975,
+      "mm_from_tangent_on_straight": null
+    },
+    "arc": {
+      "peak_MPa": 63.04305593175594,
+      "q": 0.975,
+      "mm_from_tangent_on_straight": null
+    },
+    "straight_beyond": {
+      "peak_MPa": 59.91535106227927,
+      "q": 1.0025,
+      "mm_from_tangent_on_straight": 5.007546446049673
+    }
+  },
+  "axis_100": {
+    "KS_original_MPa": 65.63935906918078,
+    "orig_coam_MPa": 61.62087352789468,
+    "releq": 1.2365962251807698e-14,
+    "free": 7195,
+    "extended": {
+      "peak_MPa": 61.62087352789468,
+      "q": 0.975,
+      "mm_from_tangent_on_straight": null
+    },
+    "arc": {
+      "peak_MPa": 61.62087352789468,
+      "q": 0.975,
+      "mm_from_tangent_on_straight": null
+    },
+    "straight_beyond": {
+      "peak_MPa": 59.15353607244923,
+      "q": 1.0025,
+      "mm_from_tangent_on_straight": 5.404650572778337
+    }
+  },
+  "local_100": {
+    "KS_original_MPa": 63.47306288008992,
+    "orig_coam_MPa": 61.924858370434265,
+    "releq": 8.386655656515436e-15,
+    "free": 7195,
+    "extended": {
+      "peak_MPa": 62.103012580524705,
+      "q": 0.995,
+      "mm_from_tangent_on_straight": null
+    },
+    "arc": {
+      "peak_MPa": 62.103012580524705,
+      "q": 0.995,
+      "mm_from_tangent_on_straight": null
+    },
+    "straight_beyond": {
+      "peak_MPa": 59.95202358975437,
+      "q": 1.0025,
+      "mm_from_tangent_on_straight": 5.404650572779246
+    }
+  },
+  "axis_200": {
+    "KS_original_MPa": 64.29321969107107,
+    "orig_coam_MPa": 60.1892800487351,
+    "releq": 1.0918463446377705e-14,
+    "free": 7195,
+    "extended": {
+      "peak_MPa": 60.1892800487351,
+      "q": 0.975,
+      "mm_from_tangent_on_straight": null
+    },
+    "arc": {
+      "peak_MPa": 60.1892800487351,
+      "q": 0.975,
+      "mm_from_tangent_on_straight": null
+    },
+    "straight_beyond": {
+      "peak_MPa": 58.18264959094067,
+      "q": 1.0025,
+      "mm_from_tangent_on_straight": 5.80175469950882
+    }
+  },
+  "local_200": {
+    "KS_original_MPa": 62.433435296662154,
+    "orig_coam_MPa": 60.6677614857475,
+    "releq": 1.64233525236783e-14,
+    "free": 7195,
+    "extended": {
+      "peak_MPa": 60.99187903299094,
+      "q": 0.995,
+      "mm_from_tangent_on_straight": null
+    },
+    "arc": {
+      "peak_MPa": 60.99187903299094,
+      "q": 0.995,
+      "mm_from_tangent_on_straight": null
+    },
+    "straight_beyond": {
+      "peak_MPa": 59.218701468710094,
+      "q": 1.0025,
+      "mm_from_tangent_on_straight": 5.80175469950882
+    }
+  }
+}
