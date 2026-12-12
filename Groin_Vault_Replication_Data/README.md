@@ -6,10 +6,10 @@ This linear elastic reconstruction follows the geometry, supports and quadrant p
 
 Use Python 3 with NumPy, SciPy, Matplotlib and OpenSeesPy 3.8, with Times New Roman for the figure. The reported runs used one BLAS thread. On Windows the optional OPENSEES_PYTHON_DIR points to the directory containing openseespywin. Leave VAULT_CALIBRATION_CUTOFF unset. Run the commands in this directory. The example uses new output folders. The files already in results/ can also be read by the summary, verification, export and plotting scripts without repeating the optimizations.
 
-    python epigraph.py 4 --rule segment --out replay
-    python epigraph.py 4 --rule mean --out replay
-    python epigraph.py 6 --rule segment --out replay
-    python epigraph.py 6 --rule mean --out replay
+    python split_search.py 4 --rule segment --out replay
+    python split_search.py 4 --rule mean --out replay
+    python split_search.py 6 --rule segment --out replay
+    python split_search.py 6 --rule mean --out replay
     python endpoint_diagnostics.py 4 published 4x3 mean_4x3 6x4 mean_6x4 --out replay
     python endpoint_diagnostics.py 6 published 4x3 mean_4x3 6x4 mean_6x4 --out replay
     python endpoint_diagnostics.py 8 published 4x3 mean_4x3 6x4 mean_6x4 --out replay
@@ -25,28 +25,53 @@ Use Python 3 with NumPy, SciPy, Matplotlib and OpenSeesPy 3.8, with Times New Ro
     python orientation.py --inputs replay --out replay_checks
     python summarize_support.py --inputs replay --out replay_checks
 
-Use the archived outputs for a quick numerical check from a working copy.
+    python split_search.py 6 --mode stress --out aux_replay
+    python split_search.py 6 --mode energy --out aux_replay
+    python adjustable_checks.py stress --out aux_replay --main replay
+    python adjustable_checks.py energy --out aux_replay --main replay
+    python plot_vault.py --results replay --out replay_figure
+
+The supplied directories results, checks and adjustable correspond to replay, replay_checks and aux_replay above. Run calculations in a separate working copy. Numerical libraries may select different equivalent critical stations. Compare responses and constraint tolerances.
+
+## Mechanics
+
+Both active models use a 210 GPa tie modulus. The four 62.5 mm bearings can rotate in plan. A derivative at fixed physical transverse coordinate constrains tilt. Only the rotation penalty on the sloping groins uses the quadratic projection onto the first derivative space of the cubic trace. The skew work uses the original jump and the calibration is unchanged. Both line and endpoint weights enter the projection. This operation is separate from membrane strain projection.
+
+The four fixed-prestrain searches start at (0.385, 0.326, 0.56 mm/m). A common upper bound on the normalized peak stress covers eight patches and sixteen loads. The energy limit equals 99% of the largest reference whole-vault energy on the same mesh with the same rule. These are local searches. The 6x4 design with segment weights was selected for detailed comparisons by search resolution, independently of the relative performance of the candidates in the FE evaluations.
+
+## Check the supplied results
 
     python summarize.py
-    python plot_vault.py --out figure
+    python summarize_support.py
+    python verify_loads.py
 
-The support scripts exercise the bearing map and its derivatives, separately re-evaluate all 16 physical load patterns under four choices of position constraints and test a reversed edge parameter. Numerical roundoff affects the ordering of symmetry-related maxima and the final iterations. Compare physical quantities and tolerances rather than individual pivots or active multipliers.
+The scripts reconstruct profile comparisons, feasibility, stationarity, reactions, orientation, load rotations and the individual load results. In diagnostics/paired_loads.csv a positive change denotes an increase, whereas the reduction columns in results and Figure 7 use the opposite sign. The isolated support variation check combines 16 loads in the Frobenius norm for displacement and Euclidean norms for energy and fixed-site stress. These are not per-component bounds.
 
-## Matched search and geometry
+## Fixed profiles and matched sampling
 
-All four searches start independently from the same reference geometry. For the cubic Bézier half-profile the in-plane control coordinates are 62.5, 312.5, 1000(1−b), 1000 mm, with elevations 0, 200a, 200, 200 mm. A scalar inversion maps a fixed plan distance 62.5+937.5(0.12ξ+0.88ξ²) to the curve parameter. Shell displacements use tensor-product cubic splines with 4 × 3, 6 × 4 or 8 × 6 spans per patch, 4 × 4 Gauss points per cell and five Gauss points per combined interface interval. The frame follows the first parametric tangent. Element loads use projected plan area.
+Run in a working copy to recompute diagnostic tables from the supplied searches.
 
-The endpoint rule is either the actual integrated length of the segment or the average length of all segments on its edge. Both rules include signed endpoint forces, the corresponding endpoint terms of the squared traction measure and the jump penalty. The numerical positive-energy subspace uses a relative eigenvalue cutoff of 1e-13 after diagonal equilibration. In the cutoff check the published shape and the 6 × 4 segment design were each evaluated on three meshes. Halving and doubling the cutoff preserved the numerical ranks and responses. At 1e-12 the published 8 × 6 case discarded an additional mode and the maximum whole-vault bending energy changed by about 2.19e-6 in relative terms. The reported ranks count numerical modes, not exact reproduction of all six patch rigid motions.
+    python iga_probe.py
+    python penalty_controls.py
+    python fine_grid.py
+    python common_plan.py
+    python fe_probe.py --input results --out diagnostics/current --compare-prestrain
+    python verify_loads.py
 
-The bearing map permits rotation about the vertical axis. It constrains tilt using the derivative at fixed physical transverse coordinate. This compensates for motion along the bearing edge when the parameter coordinate changes. Three horizontal constraints remove global translation and rotation in plan. The corrected support map is reassembled at every design perturbation, together with stiffness, stresses, endpoint terms and penalty calibration.
+The comparator in diagnostics/previous_search_6x4.json is the full-jump solution, marked prior in iga_probe.csv and previous_6x4 in penalty_controls.csv. The separate FE controls in diagnostics/previous use 6x4 for this comparison shape. See FE_README.md there. In diagnostics/current, 6x4 denotes the projected-penalty search in results/search_6x4.json. The original and quadratic labels in iga_probe.csv apply to the rotation penalty. In iga_modes.csv and fe_modes.csv the 0101 response is separated into uniform and alternating parts, including the signed cross term. Only the uniform part includes prestrain. Distances are measured in plan from the nearest inner bearing corner. Bending energy uses surface area. The regional means use projected area with a radial taper.
 
-The normalized epigraph variable bounds each of the 16 pressure-specific peak von Mises stresses divided by the largest reference peak on that mesh and rule. The objective minimizes this upper bound. Each whole-vault bending energy is constrained to at most 0.99 times the largest reference energy for that same discretization. Bounds are 0.15 to 0.85 for a and 0.07 to 0.62 for b. SLSQP uses ftol=2e-8. All four searches met the normalized constraint tolerances, with minimum slack above −2.88e-9. Local stationarity is assessed separately using nonnegative least-squares multipliers fitted to rows within 1e-6 of activity. The largest residual in the normalized epigraph coordinates was 1.34e-5 or less. These local checks are not evidence of global optimality.
+The 12x8 grid is reserved for fixed-profile checks. The rank changes by one for some spectral cutoffs. See fine_cutoff.csv. The common_plan.csv fields evaluate IGA stresses at the 32,768 plan locations of the flexible Gauss points on the finest FE mesh. The curved and faceted surfaces differ in elevation. Neither discretization establishes a converged pointwise stress at a bearing corner.
+
+## Adjustable tie prestrain
+
+The stress and energy minimizations are separate 6x4 segment searches. Only the former meets its FE constraint on all three grids. The energy-minimizing profile exceeds the peak ratio limit of 0.995 on each FE grid and is excluded from feasible alternatives. The checks retain fixed spatial tags for central differences. Both outcomes are included.
+
 
 ## Results index
 
 In filenames, 4x3 and 6x4 denote the two searches using individual segment lengths. mean_4x3 and mean_6x4 denote the paired mean-length searches. The same profile is called published in the IGA checks and reference in the independent FE files. All load vectors use lexicographic masks from 0000 through 1111, with bits for southeast, northeast, northwest and southwest. A one indicates 10.31 kN/m² and a zero indicates 3.75 kN/m².
 
-* search_*.json contains the four search histories and stationarity checks. The 32 inequality rows are energy by load, then stress by load. Fixed-state perturbations of 1e-4 in a and b supply operator derivatives. Transposed solves use the same factorization as equilibrium. Five load basis vectors span all 16 pressure patterns.
+* search_*.json contains the four search histories and stationarity checks. Rows 0–15 constrain energy by load. Rows 16–143 constrain stress by patch and then by load. Fixed-state perturbations of 1e-4 in a and b supply operator derivatives. Transposed solves use the same factorization as equilibrium. Five load basis vectors span all 16 pressure patterns.
 * checks_{rule}_{mesh}.json compares the five fixed geometries on each of three grids under both endpoint rules. iga_comparison.csv gives all 30 combinations. design_contrasts.csv gives maximum absolute elevation differences at 301 matched plan stations.
 * branch_check_*.json compares the adjoint gradients with fresh equilibrium solutions at steps 2e-4 and 1e-4 along a, b and the unit vector (1,1)/√2. A spatial tag lists the load, patch, Gauss point, and face, all indexed from zero. All samples within 1e-6 of each load-specific peak are retained in sites. The subset near the overall peak is near_global_sites. The diagonal-direction error is scaled by the gradient norm. sensitivity_comparison.csv and finite_step_slopes.csv distinguish near-active predictions from the actual one-sided secants. They do not assert exact equality of the critical values or differentiability of the maximum.
 * cutoff_check.json records spectral cutoff perturbations. The checks/ directory holds per-load bearing, derivative and orientation checks.
@@ -59,21 +84,57 @@ Eight curved half-panels and four rigid square plates form the FE mesh. The n ×
 
 For each corner and load, take the larger von Mises stress over the two shell faces at each Gauss station. The weight is the projected plan area weight times max(0,1−r²/R²)², with r the plan distance to the inner corner of that bearing and R equal to 100 or 200 mm. Divide the weighted sum by the sum of the weights on flexible cells only. Report the largest mean over four corners and 16 load cases. The 100 mm regional mean decreases for the refined segment profile. The 200 mm mean increases. Pointwise maxima depend on mesh resolution, and integrating the pointwise energy envelope can produce a different ranking from the constrained maximum of whole-vault energies.
 
-## Kinematic, orientation and sensitivity tests
 
-Use python summarize_support.py to regenerate the tables in checks/ from the archived per-case data. The two in-plane translations are 1 mm each and the rotation about the vertical is 0.001 rad. The rotation is tested before horizontal gauge constraints. The code evaluates the two translations and yaw at each of the 30 geometry, grid and weighting combinations. In support_motion, the last four unknowns equal the pad width times the individual yaw angles. The horizontal displacement derivative along the skew parameter line includes a component along the bearing edge. At fixed physical transverse coordinate, d/dξ must be replaced by ∂ξ − vX′/X ∂v. This gives the additional vertical coefficient in the first interior row, equal to Z_x v_j X′ θ/(3 nξ), where v_j is the Greville abscissa and nξ the span count. The derivative of the factor Z_x = −s 0.8 a with respect to a is −s 0.8. The plan map does not depend on the design. support_audit.py checks the derivative for each gauge, including the ungauged map, against two-sided differences of step 1e−5. The denominator for the scaled map error is max(1, the Frobenius norm of the corresponding derivative).
+### Penalty controls on two fixed profiles
 
-iga_gauge_cases.csv preserves 1,920 case records from five shapes, three grids, two endpoint rules, four gauges and 16 load patterns. Five independent right-hand sides span the 16 IGA loads. Comparisons at fixed load use gauge 0 as the reference. Displacements are compared after removal of the three in-plane rigid motions in control coordinates. The stress norm uses all signed stress components at corresponding quadrature stations and faces. The bearing reaction check uses the four vertical resultants. Rotation permutes the loads, patches and supports and rotates the displacement components. fe_rotations.csv contains 240 evaluations covering all five shapes, three FE grids and 16 loads. The FE reactions are rotated as vectors. The FE gauge is unchanged. All relative field differences and relative equilibrium residuals in the paired checks are below 1e−6.
+Run the following from this directory. The output replaces the diagnostic CSV only.
 
-support_variation.py verifies the contribution of the support map separately. It holds the full shell operators fixed, differentiates both reduction factors, solves the sensitivity equations and compares with fresh states obtained by perturbing only the support map. The largest relative errors at h=1e−4 across the 16-load vectors are below 0.001 for displacement, energy and stress at fixed controlling sample identities. The total derivatives used by the optimizer are verified separately in results/branch_check_*.json. orientation.py reverses a groin chart, permutes coefficients and checks nonzero signed endpoint work and stiffness equivalence.
+    python penalty_controls.py
 
-## Auxiliary optimizations with adjustable tie prestrain
+The second input is the fixed profile in diagnostics/previous_search_6x4.json. It was obtained using a full rotational jump penalty. Both profiles are held fixed in these tests. They differ in the two geometric coefficients, with tie prestrain held at 0.56 mm/m. The 16 load patterns follow the order southeast, northeast, northwest and southwest, with 1 denoting the higher pressure. No search is performed here.
 
-In addition to the paired fixed-prestrain study, two independent searches use the 6 × 4 segment formulation. Each starts at the published design. The prestrain varies between zero and 1.20 mm/m. To reproduce both controls use
+The file diagnostics/penalty_controls.csv compares the full jump penalty with projections of the rotational jump on the four groins onto splines of degrees 1, 2 and 3. The spline spaces use one interval per interface segment, simple interior knots and clamped ends. The degree-two projection uses the first derivative space of the cubic basis. The projection inner product includes the line samples and the two one-sided endpoints of each segment. Only the quadratic penalty term changes. The two skew consistency terms still use the original jump. The line weights, segment endpoint weights, traction calibration, supports and loads are held fixed for each geometry and mesh.
 
-    python adjustable.py stress --out aux_replay
-    python adjustable.py energy --out aux_replay
-    python adjustable_checks.py stress --out aux_replay --main replay
-    python adjustable_checks.py energy --out aux_replay --main replay
+Three additional sensitivity tests on the two finer meshes retain the unprojected jump and reduce only one group of penalties to 1% of its full value. The labels refer to the groin rotation, groin translation or midline rotation between the halves of each panel. The reduced coefficients are used only to locate the source of the discrepancy.
 
-The files in adjustable/ contain the optimizations, derivative checks, gauge comparisons and three-grid independent evaluations. The stress-minimizing case attains the energy constraint within the IGA search tolerance but yields FE energy ratios of 0.990139, 0.990031 and 0.990165, all above the 0.99 limit. It is excluded from the fixed-prestrain comparison and is not recommended as a feasible design. The energy-minimizing case limits peak stress to 0.995 times the IGA reference. It meets the corresponding peak limit on all three FE meshes. No post-search adjustment was made to the prestrain.
+The peak0000_r_mm column gives the plan distance from the controlling low-load integration point to the nearest inner corner of a bearing. The line jump maxima use all line quadrature points and all 16 patterns. The rotational RMS is computed over the four groins, with physical line weights, separately for each pattern, then maximized over patterns. These reported jumps are actual kinematic differences before projection. The force residual compares the Euclidean norm of the free equilibrium residual with the norm of the reduced right-hand side for each pattern. The last two columns compare peak stress and bending energy after cyclic rotation of the load pattern, taking the largest absolute difference over the 16 cases.
+
+The degree-two projection allows larger local rotational differences. For the two fixed profiles the RMS jump decreases over the three meshes. The stress peak and its position remain sensitive to projection degree and to the mesh. The envelope and the results at individual loads must be examined separately.
+### Gradient and one-sided checks
+
+Use the same endpoint rule and mesh as each search. The initial and final configurations are checked separately. For every load, the script stores the index of a maximizing site and all patch, quadrature and face indices within 10⁻⁶ of that load's peak in relative terms. It retains the same indices at both perturbations for central differences of each stress branch. The 16 whole-vault energy derivatives use the corresponding fixed loads. Comparisons designated as near the envelope use a separate 10⁻⁶ relative band about the largest stress or energy over all loads.
+
+The positive and negative secants recompute all maxima after solving at the perturbed designs. Each uses the perturbed maximum minus the central maximum divided by the positive step magnitude. Their comparison uses the largest directional slope over the near-maximum branches, optionally including each branch's initial value gap divided by the step. The discrepancy for the latter prediction is divided by the greatest Euclidean gradient norm in the near-maximum set. Proximity within the stated band does not establish a mathematical tie. Different gradients of almost coincident maxima can coexist with small central-difference errors for each fixed site.
+
+The stationarity check reconstructs the 16 energy inequalities and 128 patch-by-load stress inequalities and tests their normalized slack, the sign of the multipliers, complementarity and the stationarity residual. The active-row tolerance in this check is an absolute 10⁻⁶ in normalized coordinates. No variable bound is active at the fixed-prestrain terminals.
+
+## Common plan stations and the additional optimization
+
+Tables S3 and S4 use common_search/. The original four optimizations in results/ select stresses at the IGA integration points. The new 6x4 search uses the same assembly and energy quadrature but recovers stresses at the fixed plan coordinates of the flexible Gauss points of the 12,288-element FE grid. The 32,768 locations are obtained before the search. Neither FE displacements nor FE stresses enter the IGA objective. The reference peak for normalization is recomputed on the same set of stations. The energy denominator does not change.
+
+Profile codes 4x3 and 6x4 denote the two original searches with segment weights. The prefix mean_ denotes the corresponding mean-weight searches. full_design is the fixed control profile of Table S2, taken from diagnostics/previous_search_6x4.json. matched is the additional search, stored only in common_search/search_6x4.json. In comparison.csv the suffixes 8 and 12 denote evaluation on the 8x6 and 12x8 IGA meshes with segment weights. Native and common denote stress recovery at IGA quadrature points and at the common plan coordinates, respectively. The suffixes 16, 24 and 32 on FE results denote 3,072, 6,912 and 12,288 total elements. Stress and energy are in MPa and N m.
+
+Use a copy of this directory. From the vault root, after the main calculations, run
+
+    python matched_search.py
+    python verify_matched.py
+    python profile_fe.py 6x4 --out common_search
+    python recheck.py
+    python rank_evaluation.py
+    python compare_profiles.py
+
+The underlying shell solve is unchanged. During differentiation, fixed_sites evaluates stress rows only at the selected indices. In fixed_site_checks.json the 16 energy rows are followed by 128 stress rows. Each stress derivative holds its load, patch, face and station fixed while the perturbed equilibrium is solved. The full envelope is reselected for each search evaluation. gauge_native.json checks equilibrium and rotation using native integration points. search_grid.csv independently re-evaluates the two objectives on the original search grid. station_*.csv reports all 16 cases and both forms of sampling on the two finer grids. The penalty column distinguishes the two verification operators, independently of the optimization that produced the profile. Positive changes in matched_by_load.csv indicate an increase relative to the reference under the same load. The extra FE search file records evaluation of a fixed IGA design. It is not an FE optimization.
+
+For checks using the supplied files without solving the structural equations, run python compare_profiles.py. The reference and 6x4 comparisons with unprojected penalties use the same sampling locations. The 16 absolute relative discrepancies in sampling_discrepancy.csv use the corresponding FE peak in each denominator and equal load weights. The assembly uses a projected rotational penalty in every design search reported in Table S3 except the historical full_design control.
+
+## Sampling sensitivity for fixed vault profiles (Table S5)
+
+Run in a working copy of this directory with the dependencies listed above. The first two commands perform structural analyses. The third checks the supplied tables without running a solver.
+
+    python iga_spacing.py
+    python fe_spacing.py
+    python assess_spacing.py
+
+The grading exponents are 1, 1.30 and 1.65. At 32 divisions per half-panel direction, the number of FE elements is 12,288, including 8,192 flexible elements. The FE grid is regenerated at each grading. The two IGA displacement solutions per profile are evaluated at the Gauss points of the corresponding grid in plan. Changing the IGA stress stations does not change the IGA solution or the energy integral. For exponent 1.30, the IGA postprocessing also covers 16 and 24 divisions. The material and bearing properties, the prestress and all 16 load patterns are held fixed. No profile is reoptimized.
+
+sampling/evaluation.csv contains 1,120 IGA load records. sampling/fe_sweep.csv contains 336 FE load records. sampling/grading_comparison.csv gives the envelopes for the seven geometries and 13 evaluation settings. The optional command python spacing_summary.py tabulates the 63 results for 32 divisions in sampling/rankings.csv. The reference has rank zero and is not a candidate. Rank one denotes the smallest stress envelope among the six alternatives. Loads are four-digit binary codes with southeast first. A positive drop_pct denotes a decrease from the reference on the same grid and grading. For the two regional means, Table S5 reports signed changes, the negative of the drops. Projected area weights are calculated from the grid coordinates and used with the same taper as in Figure 7(f).

@@ -298,6 +298,9 @@ class Assembly:
     # In the legacy check, each endpoint is weighted by the average segment length.
     # The default is the actual length of the parent segment (two entries per segment).
     endpoint_rule = "segment"
+    # Only the rotation penalty on folded (v=1) groins uses a projected jump.
+    # Set to None for the unprojected control. The smooth median is unchanged.
+    groin_rotation_degree = 2
     def __init__(self,patches,joints,design,order=5,sample_count=2):
         self.patches = [Patch(spec,design,order,sample_count) for spec in patches]
         self.offsets = np.cumsum([0,*(p.dofs for p in self.patches)])
@@ -365,6 +368,15 @@ class Assembly:
             A = (J*measure).reshape(-1,combined.shape[0])
             B = (V*measure).reshape(-1,combined.shape[0])
             H = A.T@B
+            if group.start==3 and joint.side_a==(1,1) and self.groin_rotation_degree is not None:
+                # Orthogonal projection in the discrete physical line and endpoint norm.
+                # Use the common parameter, including its one-sided endpoint samples.
+                assert np.allclose(breaks,np.linspace(0.,1.,len(breaks)),rtol=0,atol=2.e-12)
+                phi = spline_axis(len(breaks)-1,self.groin_rotation_degree,0)(np.r_[p,endpoint_q])
+                Q, R = np.linalg.qr(np.sqrt(all_weights)[:,None]*phi, mode='reduced')
+                if np.min(abs(np.diag(R))) < 1.e-12*np.max(abs(np.diag(R))):
+                    raise ValueError("Rank-deficient rotation trace")
+                A=Q.T@A
             combined += eta*A.T@A-H+H.T
             calibrations.append(dict(bound=d.tolist(),gamma=gamma.tolist(),
                                      eta=eta,spectral_gap=[r[1] for r in spectral],

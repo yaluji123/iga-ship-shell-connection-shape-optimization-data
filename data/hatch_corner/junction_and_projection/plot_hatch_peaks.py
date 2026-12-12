@@ -37,7 +37,7 @@ def plot_panel(values, metric, limits, y_ticks, output, letter):
             ax.plot(x, y, marker=marker, color=color, markerfacecolor=color if solid else "white",
                     markeredgewidth=.95, markersize=5.1, linestyle="none", zorder=4)
     ax.set(xlim=(-.48, 4.48), ylim=limits, yticks=y_ticks,
-           ylabel="von Mises stress (MPa)", xlabel="Design, seat limit (mm)")
+           ylabel="von Mises stress (MPa)", xlabel="Design, contour deviation limit (mm)")
     ax.xaxis.label.set_fontsize(PEAK_TEXT_SIZE)
     ax.yaxis.label.set_fontsize(PEAK_TEXT_SIZE)
     ax.set_xticks(range(len(CASES)), [spec[1] for spec in CASES], fontsize=PEAK_TEXT_SIZE)
@@ -45,7 +45,7 @@ def plot_panel(values, metric, limits, y_ticks, output, letter):
     ax.grid(axis="y", color="#d9dee3", linewidth=.55)
     ax.tick_params(axis="x", length=0, pad=3)
     ax.tick_params(axis="y", length=2, pad=3, labelsize=PEAK_TEXT_SIZE)
-    save(fig, output, f"Figure_07{letter}_panel")
+    save(fig, output, f"Figure_08{letter}_panel")
 
 
 def draw_key(output):
@@ -58,7 +58,7 @@ def draw_key(output):
               bbox_to_anchor=(.50, .78))
     fig.text(.5, .18, "16.25 mm mesh   lines in (c,d), filled symbols in (e,f)     32.5 mm mesh   open symbols",
              ha="center", va="center", fontsize=7.7)
-    save(fig, output, "Figure_07_key")
+    save(fig, output, "Figure_08_key")
 
 
 def main():
@@ -67,7 +67,7 @@ def main():
     p.add_argument("--output", type=Path, required=True)
     args = p.parse_args()
     args.output.mkdir(exist_ok=True, parents=True)
-    plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 8.8,
+    plt.rcParams.update({"font.family": "Times New Roman", "font.size": 8.8,
                          "axes.labelsize": 8.8, "axes.linewidth": .65, "pdf.fonttype": 42})
     with args.peaks.open(encoding="utf8", newline="") as f:
         values = {(r["shape"], float(r["corner_size_mm"])): r for r in csv.DictReader(f)}

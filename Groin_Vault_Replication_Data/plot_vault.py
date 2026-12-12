@@ -219,8 +219,8 @@ def draw(fig,slot,i):
             mean=key.startswith('mean')
             a.plot(station,relative[key],c=co,lw=1.25,ls='--' if mean else '-',
                    marker=m,ms=4,mfc=fc,mec=co,mew=.92,markevery=(10 if mean else 26,32),label=labels[key])
-        a.set(xlim=(0,1350),ylim=(-3.5,7.4),xlabel='Plan distance along groin (mm)',ylabel='Elevation change (mm)')
-        a.set_xticks([0,400,800,1200]);a.set_yticks([-2,0,2,4,6])
+        a.set(xlim=(0,1350),ylim=(-5.5,7.4),xlabel='Plan distance along groin (mm)',ylabel='Elevation change (mm)')
+        a.set_xticks([0,400,800,1200]);a.set_yticks([-4,-2,0,2,4,6])
         a.legend(loc='upper center',ncol=2,handlelength=1.55,fontsize=9.5)
     elif i==3:
         a=axes(fig,slot,(.18,.203,.79,.745))
@@ -253,8 +253,8 @@ def draw(fig,slot,i):
                 sl=slice(start,start+3)
                 a.plot(x[sl]+shift,drops[key][sl],c=co,lw=1.02,ls='--' if mean else '-',
                      marker=m,ms=4.15,mfc=fc,mec=co,mew=.92,label=labels[key] if start==0 else None)
-        a.set(xlim=(-.43,5.55),ylim=(-11.5,32.5),ylabel='Peak stress reduction (%)')
-        a.set_yticks([-10,0,10,20,30]);a.set_xticks(x,['4×3','6×4','8×6','3,072','6,912','12,288'],fontsize=8.7)
+        a.set(xlim=(-.43,5.55),ylim=(-.8,29.5),ylabel='Peak stress reduction (%)')
+        a.set_yticks([0,5,10,15,20,25]);a.set_xticks(x,['4×3','6×4','8×6','3,072','6,912','12,288'],fontsize=8.7)
         for x0,txt in [(.242,'IGA spans'),(.767,'FE elements')]:
             a.text(x0,-.165,txt,transform=a.transAxes,ha='center',va='top',fontsize=10.6)
         a.legend(loc='upper center',ncol=2,fontsize=9.4,handlelength=1.45)

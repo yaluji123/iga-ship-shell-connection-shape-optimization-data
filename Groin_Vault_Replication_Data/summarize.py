@@ -1,6 +1,57 @@
 from pathlib import Path
 import csv, argparse
 from profile_search import np,read,save,lib
+from verify_branches import verify_search, NEAR
+
+def verify_perturbations(block, check):
+    """Audit all selected derivatives from stored positive and negative states."""
+    s=block['sites']
+    u=block['centre']
+    assert block['rotation_projection_degree']==2 and block['rho_near']==NEAR
+    idx=np.array(block['representative_site_indices'])
+    assert len(idx)==16 and all(s['tags'][j]==[i,*u['tags'][i]] for i,j in enumerate(idx))
+    assert np.allclose(np.asarray(s['values'])[idx],u['values'][16:],rtol=1.e-10,atol=1.e-9)
+    val=np.asarray(u['values']); sites=np.asarray(s['values'])
+    near=np.array(block['near_load_rows']); si=np.array(block['near_global_sites'])
+    assert np.array_equal(near,np.r_[np.where(val[:16]>=val[:16].max()*(1.-NEAR))[0],
+                        16+np.where(val[16:]>=val[16:].max()*(1.-NEAR))[0]])
+    assert np.array_equal(si,np.where(sites>=val[16:].max()*(1.-NEAR))[0])
+    a=near[near<16]
+    g=np.asarray(u['gradient'])
+    gs=np.asarray(s['gradient'])
+    h=check['h'];dirs=np.array(check['directions'])
+    assert len(dirs)==3 and np.allclose(dirs[:2],np.eye(2))
+    def collect(arm,key):
+        return np.asarray([row[key] for row in check[arm]]).T
+    p,m=[collect(arm,'values') for arm in ('plus','minus')]
+    ps,ms=[collect(arm,'site_values') for arm in ('plus','minus')]
+    # The tags for finite differences are exactly those of the centre.
+    dsite=(ps-ms)/(2*h)
+    dif=np.vstack(((p[:16]-m[:16])/(2*h),dsite[idx]))
+    def error(x,y):
+        return np.linalg.norm(x[:,:2]-y,axis=1)/np.maximum(1.e-10,np.linalg.norm(x[:,:2],axis=1))
+    def close(x,y):
+        assert np.allclose(x,y,rtol=1.e-8,atol=1.e-10)
+    close(dif,check['central_slopes_by_branch'])
+    close(error(dif,g),check['relative_by_branch'])
+    close(error(dsite,gs),check['relative_by_site'])
+    close(max(error(dif,g)[a]),check['active_energy_max_relative_error'])
+    close(max(error(dif,g)[near]),check['active_row_max_relative_error'])
+    close(max(error(dsite,gs)[si]),check['active_site_max_relative_error'])
+    close(max(error(dsite,gs)),check['max_all_site_relative_error'])
+    for response,grad,initial in [(0,g[a],val[a]),(1,gs[si],sites[si])]:
+        face=slice(16*response,16*(response+1))
+        for sign,arm in enumerate([p,m]):
+            field='positive_step_slope' if not sign else 'negative_step_slope'
+            fd=(arm[face].max(axis=0)-val[face].max())/h
+            slopes=(-1)**sign*grad@dirs.T
+            linear=(slopes+(initial-initial.max())[:,None]/h).max(axis=0)
+            scale=max(1.e-10,np.linalg.norm(grad,axis=1).max())
+            close(fd,check[field][response])
+            close(slopes.max(axis=0),check['near_active_prediction'][response][sign])
+            close(linear,check['linearized_step_slope'][response][sign])
+            close(abs(fd-linear)/scale,check['scaled_step_discrepancy'][response][sign])
+
 
 grids=('4x3','6x4','8x6')
 designs=('4x3','mean_4x3','6x4','mean_6x4')
@@ -27,18 +78,8 @@ def summarize(folder):
         assert s['configuration']['tolerance']==2.e-8
         assert s['rule']==('mean' if 'mean' in key else 'segment')
         X[key]=s['final']['x']
-        fn=s['final']['state']
-        g=np.array(fn['gradient'])
-        E,S=s['reference']['bending_Nm'],s['reference']['vm_MPa']
-        jac=np.column_stack([np.vstack((-g[:16]/E,-g[16:]/S)),np.r_[np.zeros(16),np.ones(16)]])
-        y=np.array(fn['values'])
-        slack=np.r_[.99-y[:16]/E,s['final']['epigraph']-y[16:]/S]
-        active=np.where(slack<=1.e-6)[0]
-        assert active.tolist()==s['active_rows']
-        lam=np.asarray(s['multipliers'])
-        stat=float(np.linalg.norm(np.array([0.,0.,1.])-jac[active].T@lam))
-        comp=float(np.max(abs(lam*slack[active])))
-        assert min(lam)>=0 and abs(stat-s['stationarity_residual'])<1.e-12 and stat<2.e-5 and comp<2.e-8
+        verify_search(s)
+        assert all(len(row['patch_maxima'])==128 for row in s['history'])
         assert all(k==(126 if key.endswith('4x3') else 189)-4 for h in s['history'] for k in h['patch_ranks'])
         assert min(r['min_gap'] for r in s['history'])>1.e-6
         rec={k:s[k] for k in ['iterations','success','energy_cap_Nm','minimum_slack','stationarity_residual','max_complementarity']}
@@ -86,21 +127,35 @@ def summarize(folder):
             near=y['near_load_rows']
             k=[i-16 for i in near if i>=16]
             mx=np.array(y['centre']['values'])[16:][k]
+            assert [r['h'] for r in y['checks']]==[2.e-4,1.e-4]
+            secants=[np.max(r['scaled_step_discrepancy']) for r in y['checks']]
+            # Require a decreasing worst scaled discrepancy on halving h.
+            assert secants[1] < secants[0] < .01
             for r in y['checks']:
+                verify_perturbations(y,r)
                 record=dict(grid=mesh,rule=rule,point=point,step=r['h'],active_energies=len(near)-len(k),
                    near_peak_loads=len(k),near_peak_sites=len(y['near_global_sites']),
                    load_peak_spread_MPa=float(np.ptp(mx)),max_active_gradient_relative_error=r['active_row_max_relative_error'],
                    max_peak_site_gradient_relative_error=r['active_site_max_relative_error'],
                    max_scaled_combined_direction_error=r['max_scaled_combined_direction_error'],
-                   max_same_case_relative_gradient_spread=y['sites']['max_active_load_relative_gradient_spread'])
+                   max_same_case_relative_gradient_spread=y['sites']['max_active_load_relative_gradient_spread'],
+                   max_near_maximum_energy_gradient_relative_error=r['active_energy_max_relative_error'],
+                   max_per_load_site_gradient_relative_error=r['max_all_site_relative_error'],
+                   max_scaled_one_sided_discrepancy=np.max(r['scaled_step_discrepancy']))
                 checks.append(record)
-                assert max(record[k] for k in list(record)[-4:])<1.e-4
+                # A spread of gradients at nearby maxima is evidence of branch
+                # switching. It is not a central-difference error.
+                assert max(r['active_row_max_relative_error'],r['active_site_max_relative_error'],
+                           r['max_scaled_combined_direction_error'],r['max_all_site_relative_error'])<1.e-4
+                assert np.all(np.isfinite(r['scaled_step_discrepancy']))
                 for i,j in enumerate(('energy','stress')):
                     for d,label in enumerate(('a','b','diagonal')):
-                        for sign,fd in enumerate(['right_derivative','left_step_slope']):
+                        for sign,fd in enumerate(['positive_step_slope','negative_step_slope']):
                             sens.append(dict(grid=mesh,rule=rule,point=point,step=r['h'],response=j,
                                 direction=('+' if sign==0 else '-')+label,
-                                near_active_slope=r['near_active_prediction'][i][sign][d],finite_step_slope=r[fd][i][d]))
+                                near_active_slope=r['near_active_prediction'][i][sign][d],finite_step_slope=r[fd][i][d],
+                                linearized_step_slope=r['linearized_step_slope'][i][sign][d],
+                                scaled_step_discrepancy=r['scaled_step_discrepancy'][i][sign][d]))
     for n in (16,24,32):
         for label,key in [('reference','published')]+[(k,k) for k in designs]:
             data=get('fe_'+label)
@@ -126,7 +181,7 @@ def summarize(folder):
     assert len(iga)==30 and len(fe)==15 and len(checks)==16
     for fn,items in [('iga_comparison',iga),('fe_comparison',fe),('load_cases_fe',eql),('sensitivity_comparison',checks),('finite_step_slopes',sens),('design_contrasts',curves)]:
         write(fn+'.csv',items)
-    answer=dict(cutoff=1.e-13,searches=summary,profile_comparisons=curves,iga=iga,fe=fe,branch_checks=checks)
+    answer=dict(cutoff=1.e-13,rotation_projection_degree=2,searches=summary,profile_comparisons=curves,iga=iga,fe=fe,branch_checks=checks)
     save(folder/'summary.json',answer)
     print('Searches',summary)
     print('Shape comparisons',curves)

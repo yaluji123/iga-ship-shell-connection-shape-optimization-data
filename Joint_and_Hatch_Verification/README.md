@@ -5,7 +5,7 @@ These tables support the T- and L-joint benchmarks and the ship hatch example. T
     python verify.py tables_recomputed
     python joint_verification/check_model.py
 
-The first command rebuilds the six joint and corner verification tables (excluding the separate extended-path table) from recorded responses and the supplied geometry map. The second checks the T-joint geometry, restraint indices and volumes. Neither command solves the structural problem. The underlying shell, joint and hatch replication archive is https://doi.org/10.5281/zenodo.24770547. Its older internal figure and table numbers need not match those in the manuscript. The T-joint evaluation history supplied here supplements that archive.
+The first command rebuilds the six joint and corner verification tables (excluding the separate extended-path table) from recorded responses and the supplied geometry map. The second checks the T-joint geometry, restraint indices and volumes. Neither command solves the structural problem. The early shell, joint and hatch files originate from https://doi.org/10.5281/zenodo.24770547. The baseline collection cited by the manuscript is https://doi.org/10.5281/zenodo.25115107. The early archive uses its own figure numbers. Use the supplied files for Table S6 and Figure S1.
 
 ## T and L joints
 
@@ -46,3 +46,26 @@ The shell_error_ratios directory contains all 224 manufactured-shell records and
     python plot_shell_error_ratios.py manufactured_shells.csv figure_output
 
 The script writes the plot, individual panels and shell_error_ratios.csv. The 56 states in each arm are matched using the field, thickness and span counts. Table 1 selects the fastest tested mesh per method and group meeting 1% for both errors. Raw timings in seconds are retained as observations and depend on the hardware and solver.
+
+## Dependence of the path stress comparison on the KS parameter
+
+Run the following command from this directory to reproduce hatch_ks_sensitivity.csv.
+
+    python hatch_ks_sensitivity.py
+
+The independent FE contours and stresses remain fixed. The script uses hatch_verification/stress_profiles.csv, with one deck stress and both coaming face stresses at each of 41 stations. It first verifies all ten Table 7 aggregates against hatch_verification/path_responses.csv at 0.5 per MPa. The output hatch_ks_recomputed.csv compares the two design families at the same deviation limit and mesh density. A negative difference favours local reshaping. The row labelled inf gives the maximum of the 123 samples. The final column reports the first sign change found using 151 logarithmically spaced values from 0.01 to 50 per MPa and refining each bracket with Brent's method. A blank field means that no sign change was detected on this grid. No contour is reoptimized. The crossing is specific to the mesh and the stress samples.
+
+## Deck samples at a fixed normal distance
+
+fixed_offset_results.csv contains the independent FE checks at 90 mm from the current deck edge. The corresponding geometry, stress arrays and replay script are in data/hatch_corner/fixed_distance_90mm/ in the full replication archive. These values use a different station definition from the material paths of Table 7.
+
+## Hatch clearance and comparisons of the two candidate contours
+
+Run the following commands from a working copy with NumPy, SciPy, Matplotlib and Times New Roman installed.
+
+    python cargo_geometry.py
+    python plot_comparison.py
+
+For Table S6, cargo_geometry.csv gives the midpoint lower bound, the shortest static plan gap and the closest point in the local coordinates of Fig. 8(b). The cargo rectangle occupies X ≥ 450 mm and Y ≥ 450 mm. We subtract 6 mm from the plan distance to allow for the coaming half thickness. The coordinate transformation has degree at most nine on each subinterval. The program checks all segment ends and stationary points of squared distance and verifies the result by a separate dense scan and bounded minimization. Static gaps exclude structural displacement, tolerances and cargo motion.
+
+In path_comparison.csv the column material_KS_MPa follows the reference material points. The column normal90_KS_MPa keeps the deck path 90 mm from the current edge. The coaming stations are unchanged. Figure S1 shows Local minus Axis. Both contours in each pair were optimized for KS, not for peak nodal stress. The results compare those candidates under longitudinal loading.

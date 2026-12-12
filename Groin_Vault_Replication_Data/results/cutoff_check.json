@@ -38,8 +38,8 @@
       4,
       4
     ],
-    "min_kept_relative": 3.565919114015676e-10,
-    "max_zero_energy_flux_ratio": 1.2246439461712487e-12
+    "min_kept_relative": 1.6886877035514044e-10,
+    "max_zero_energy_flux_ratio": 1.8920061303333846e-12
   },
   {
     "tol": 5e-14,
@@ -80,8 +80,8 @@
       4,
       4
     ],
-    "min_kept_relative": 6.954972550613035e-11,
-    "max_zero_energy_flux_ratio": 1.943455101643863e-12
+    "min_kept_relative": 2.322106837731199e-11,
+    "max_zero_energy_flux_ratio": 2.6541209045810463e-12
   },
   {
     "tol": 5e-14,
@@ -122,8 +122,8 @@
       4,
       4
     ],
-    "min_kept_relative": 1.1248905879801178e-11,
-    "max_zero_energy_flux_ratio": 4.9999062419432e-12
+    "min_kept_relative": 2.998428005911989e-12,
+    "max_zero_energy_flux_ratio": 9.927369657547598e-12
   },
   {
     "tol": 2e-13,
@@ -164,8 +164,8 @@
       4,
       4
     ],
-    "min_kept_relative": 3.565919114015676e-10,
-    "max_zero_energy_flux_ratio": 1.2246439461712487e-12
+    "min_kept_relative": 1.6886877035514044e-10,
+    "max_zero_energy_flux_ratio": 1.8920061303333846e-12
   },
   {
     "tol": 2e-13,
@@ -206,8 +206,8 @@
       4,
       4
     ],
-    "min_kept_relative": 6.954972550613035e-11,
-    "max_zero_energy_flux_ratio": 1.943455101643863e-12
+    "min_kept_relative": 2.322106837731199e-11,
+    "max_zero_energy_flux_ratio": 2.6541209045810463e-12
   },
   {
     "tol": 2e-13,
@@ -248,8 +248,8 @@
       4,
       4
     ],
-    "min_kept_relative": 1.1248905879801178e-11,
-    "max_zero_energy_flux_ratio": 4.9999062419432e-12
+    "min_kept_relative": 2.998428005911989e-12,
+    "max_zero_energy_flux_ratio": 9.927369657547598e-12
   },
   {
     "tol": 1e-12,
@@ -290,8 +290,8 @@
       4,
       4
     ],
-    "min_kept_relative": 3.565919114015676e-10,
-    "max_zero_energy_flux_ratio": 1.2246439461712487e-12
+    "min_kept_relative": 1.6886877035514044e-10,
+    "max_zero_energy_flux_ratio": 1.8920061303333846e-12
   },
   {
     "tol": 1e-12,
@@ -332,16 +332,16 @@
       4,
       4
     ],
-    "min_kept_relative": 6.954972550613035e-11,
-    "max_zero_energy_flux_ratio": 1.943455101643863e-12
+    "min_kept_relative": 2.322106837731199e-11,
+    "max_zero_energy_flux_ratio": 2.6541209045810463e-12
   },
   {
     "tol": 1e-12,
     "mesh": "8x6",
     "design": "published",
     "relative_changes": {
-      "vm_MPa": -2.577420084026727e-07,
-      "bending_Nm": 2.1929558304822905e-06
+      "vm_MPa": 2.8205421456206636e-06,
+      "bending_Nm": 2.4925077122261996e-06
     },
     "numerical_nullity": [
       5,
@@ -374,7 +374,7 @@
       4,
       4
     ],
-    "min_kept_relative": 1.1248905879801178e-11,
-    "max_zero_energy_flux_ratio": 4.9999062419432e-12
+    "min_kept_relative": 2.998428005911989e-12,
+    "max_zero_energy_flux_ratio": 9.927369657547598e-12
   }
 ]

@@ -28,6 +28,6 @@ authors:
 title: Replication data for Isogeometric shape optimization of shell connections using
   a shared spline curve
 message: Please cite the Zenodo record for the release used in your analysis.
-version: 1.7.0
-repository-artifact: https://github.com/yaluji123/iga-ship-shell-connection-shape-optimization-data/releases/tag/v1.7.0
+version: 1.8.0
 url: https://doi.org/10.5281/zenodo.24490793
+repository-artifact: https://github.com/yaluji123/iga-ship-shell-connection-shape-optimization-data/releases/tag/v1.8.0
