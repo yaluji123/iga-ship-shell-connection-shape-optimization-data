@@ -5,7 +5,7 @@ These tables support the T- and L-joint benchmarks and the ship hatch example. T
     python verify.py tables_recomputed
     python joint_verification/check_model.py
 
-The first command rebuilds the six joint and corner verification tables (excluding the separate extended-path table) from recorded responses and the supplied geometry map. The second checks the T-joint geometry, restraint indices and volumes. Neither command solves the structural problem. The early shell, joint and hatch files originate from https://doi.org/10.5281/zenodo.24770547. The baseline collection cited by the manuscript is https://doi.org/10.5281/zenodo.25115107. The early archive uses its own figure numbers. Use the supplied files for Table S6 and Figure S1.
+The first command rebuilds the six joint and corner verification tables (excluding the separate extended-path table) from recorded responses and the supplied geometry map. The second checks the T-joint geometry, restraint indices and volumes. Neither command solves the structural problem. The early shell, joint and hatch files originate from https://doi.org/10.5281/zenodo.24770547. An earlier collection is archived under DOI 10.5281/zenodo.25115107. The preceding dataset is archived at https://doi.org/10.5281/zenodo.25127390. The early archive uses its own figure numbers. Use the supplied files for the clearance and sampling checks.
 
 ## T and L joints
 
@@ -66,6 +66,12 @@ Run the following commands from a working copy with NumPy, SciPy, Matplotlib and
     python cargo_geometry.py
     python plot_comparison.py
 
-For Table S6, cargo_geometry.csv gives the midpoint lower bound, the shortest static plan gap and the closest point in the local coordinates of Fig. 8(b). The cargo rectangle occupies X ≥ 450 mm and Y ≥ 450 mm. We subtract 6 mm from the plan distance to allow for the coaming half thickness. The coordinate transformation has degree at most nine on each subinterval. The program checks all segment ends and stationary points of squared distance and verifies the result by a separate dense scan and bounded minimization. Static gaps exclude structural displacement, tolerances and cargo motion.
+The file cargo_geometry.csv gives the midpoint lower bound, the shortest static plan gap and the closest point in the local coordinates of Fig. 8(b). The cargo rectangle occupies X ≥ 450 mm and Y ≥ 450 mm. We subtract 6 mm from the plan distance to allow for the coaming half thickness. The coordinate transformation has degree at most nine on each subinterval. The program checks all segment ends and stationary points of squared distance and verifies the result by a separate dense scan and bounded minimization. Static gaps exclude structural displacement, tolerances and cargo motion.
 
-In path_comparison.csv the column material_KS_MPa follows the reference material points. The column normal90_KS_MPa keeps the deck path 90 mm from the current edge. The coaming stations are unchanged. Figure S1 shows Local minus Axis. Both contours in each pair were optimized for KS, not for peak nodal stress. The results compare those candidates under longitudinal loading.
+In path_comparison.csv the column material_KS_MPa follows the reference material points. The column normal90_KS_MPa keeps the deck path 90 mm from the current edge. The coaming stations are unchanged. The diagnostic plot Figure_S1.pdf shows Local minus Axis. Both contours in each pair were optimized for KS, not for peak nodal stress. The results compare those candidates under longitudinal loading.
+
+## Constant-area sensitivity check
+
+Run python constant_area/verify.py recomputed.csv from the extracted directory, using NumPy, SciPy and threadpoolctl. The shell model in extended_path uses four dimensions from the separate deck benchmark. The four derivative variants are compared with hatch_verification/projection_derivatives.json. The original two-centre driver is data/hatch_corner/junction_and_projection/check_projection_derivatives.py in the archived collection.
+
+The script differentiates the area constraint at the initial shape and solves six perturbed equilibria. Compare the output with constant_area/results.csv. The longitudinal scale preserves opening area. Derivatives are in MPa per unit dimensionless longitudinal local coefficient. The column freeze_stress omits the projection derivative in deck and coaming stress recovery. The column freeze_traction omits it only in deck traction and its penalty calibration. All variants keep the bulk derivative. This directory extends the archived baseline collection.

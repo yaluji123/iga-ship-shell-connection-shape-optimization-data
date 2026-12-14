@@ -1,4 +1,4 @@
-"""Figure 7. Four fixed-prestrain groin searches, evaluated against the published profile."""
+"""Diagnostic comparison. Four fixed-prestrain groin searches, evaluated against the published profile."""
 from pathlib import Path
 import argparse
 import csv

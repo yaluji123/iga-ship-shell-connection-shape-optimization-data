@@ -1,0 +1,9 @@
+﻿Treatment,Peak for 0000 (MPa) Ref. / Comparison,Energy for 0101 (N·m) Ref. / Comparison
+Full jump,21.696 / 19.222,0.78281 / 0.83024
+Midline rotation factor × 0.01,21.724 / 19.246,0.78145 / 0.83077
+Groin translation factor × 0.01,21.695 / 19.221,0.78284 / 0.83028
+Groin rotation factor × 0.01,34.205 / 41.401,1.02889 / 1.04103
+Linear projection,22.213 / 21.978,1.01463 / 1.02377
+Quadratic projection,24.833 / 30.260,1.01111 / 1.02216
+Cubic projection,22.031 / 19.827,1.02355 / 1.03341
+"FE, 12,288 elements",19.138 / 25.041,1.05305 / 1.06255

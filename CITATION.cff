@@ -25,9 +25,9 @@ authors:
   affiliation: State Key Laboratory of Ocean Engineering, Shanghai Jiao Tong University,
     Shanghai 200240, China; School of Ocean and Civil Engineering, Shanghai Jiao Tong
     University, Shanghai, 200240, China
-title: Replication data for Isogeometric shape optimization of shell connections using
-  a shared spline curve
-message: Please cite the Zenodo record for the release used in your analysis.
-version: 1.8.0
+title: Replication data for Isogeometric shape optimization of coupling interfaces
+  between non-coplanar shells
+message: Cite the authors and the specific archived data used in the analysis.
+version: 1.9.0
 url: https://doi.org/10.5281/zenodo.24490793
-repository-artifact: https://github.com/yaluji123/iga-ship-shell-connection-shape-optimization-data/releases/tag/v1.8.0
+repository-artifact: https://github.com/yaluji123/iga-ship-shell-connection-shape-optimization-data/releases/tag/v1.9.0

@@ -2,7 +2,7 @@
 
 This linear elastic reconstruction follows the geometry, supports and quadrant pressures of Hawkins et al. (2019), Section 3.2, https://doi.org/10.1016/j.istruc.2018.10.006. The 14.1 mm effective tie diameter follows the caption of their Fig. 4. The reference profile has a=0.385 and b=0.326. The paired optimizations keep the tie prestrain at 0.56 mm/m. All stresses are sampled linear elastic responses. They do not establish the strength of a concrete section.
 
-## Reproducing the paired comparison
+## Primary stress optimization and figure\n\nThe stress study in Section 5.2 uses the reference and matched profiles in common_search/comparison.csv. For the fixed-location search see the common plan stations section below. Run python plot_common_edge.py --out current_figure to reconstruct Figure 7. This reads common_search/search_6x4.json and writes the two elevation profiles and their difference. The other search records and plot_vault.py describe additional sampling and endpoint checks.\n\n## Additional comparisons
 
 Use Python 3 with NumPy, SciPy, Matplotlib and OpenSeesPy 3.8, with Times New Roman for the figure. The reported runs used one BLAS thread. On Windows the optional OPENSEES_PYTHON_DIR points to the directory containing openseespywin. Leave VAULT_CALIBRATION_CUTOFF unset. Run the commands in this directory. The example uses new output folders. The files already in results/ can also be read by the summary, verification, export and plotting scripts without repeating the optimizations.
 
@@ -29,7 +29,7 @@ Use Python 3 with NumPy, SciPy, Matplotlib and OpenSeesPy 3.8, with Times New Ro
     python split_search.py 6 --mode energy --out aux_replay
     python adjustable_checks.py stress --out aux_replay --main replay
     python adjustable_checks.py energy --out aux_replay --main replay
-    python plot_vault.py --results replay --out replay_figure
+    python plot_vault.py --results replay --out diagnostic_plots
 
 The supplied directories results, checks and adjustable correspond to replay, replay_checks and aux_replay above. Run calculations in a separate working copy. Numerical libraries may select different equivalent critical stations. Compare responses and constraint tolerances.
 
@@ -45,7 +45,7 @@ The four fixed-prestrain searches start at (0.385, 0.326, 0.56 mm/m). A common u
     python summarize_support.py
     python verify_loads.py
 
-The scripts reconstruct profile comparisons, feasibility, stationarity, reactions, orientation, load rotations and the individual load results. In diagnostics/paired_loads.csv a positive change denotes an increase, whereas the reduction columns in results and Figure 7 use the opposite sign. The isolated support variation check combines 16 loads in the Frobenius norm for displacement and Euclidean norms for energy and fixed-site stress. These are not per-component bounds.
+The scripts reconstruct profile comparisons, feasibility, stationarity, reactions, orientation, load rotations and the individual load results. In diagnostics/paired_loads.csv a positive change denotes an increase, whereas the reduction columns in results use the opposite sign. The isolated support variation check combines 16 loads in the Frobenius norm for displacement and Euclidean norms for energy and fixed-site stress. These are not per-component bounds.
 
 ## Fixed profiles and matched sampling
 
@@ -110,9 +110,9 @@ The stationarity check reconstructs the 16 energy inequalities and 128 patch-by-
 
 ## Common plan stations and the additional optimization
 
-Tables S3 and S4 use common_search/. The original four optimizations in results/ select stresses at the IGA integration points. The new 6x4 search uses the same assembly and energy quadrature but recovers stresses at the fixed plan coordinates of the flexible Gauss points of the 12,288-element FE grid. The 32,768 locations are obtained before the search. Neither FE displacements nor FE stresses enter the IGA objective. The reference peak for normalization is recomputed on the same set of stations. The energy denominator does not change.
+The sampling and fixed-station comparisons use common_search/. The original four optimizations in results/ select stresses at the IGA integration points. The new 6x4 search uses the same assembly and energy quadrature but recovers stresses at the fixed plan coordinates of the flexible Gauss points of the 12,288-element FE grid. The 32,768 locations are obtained before the search. Neither FE displacements nor FE stresses enter the IGA objective. The reference peak for normalization is recomputed on the same set of stations. The energy denominator does not change.
 
-Profile codes 4x3 and 6x4 denote the two original searches with segment weights. The prefix mean_ denotes the corresponding mean-weight searches. full_design is the fixed control profile of Table S2, taken from diagnostics/previous_search_6x4.json. matched is the additional search, stored only in common_search/search_6x4.json. In comparison.csv the suffixes 8 and 12 denote evaluation on the 8x6 and 12x8 IGA meshes with segment weights. Native and common denote stress recovery at IGA quadrature points and at the common plan coordinates, respectively. The suffixes 16, 24 and 32 on FE results denote 3,072, 6,912 and 12,288 total elements. Stress and energy are in MPa and N m.
+Profile codes 4x3 and 6x4 denote the two original searches with segment weights. The prefix mean_ denotes the corresponding mean-weight searches. full_design is the fixed control profile for the full rotation penalty, taken from diagnostics/previous_search_6x4.json. matched is the additional search, stored only in common_search/search_6x4.json. In comparison.csv the suffixes 8 and 12 denote evaluation on the 8x6 and 12x8 IGA meshes with segment weights. Native and common denote stress recovery at IGA quadrature points and at the common plan coordinates, respectively. The suffixes 16, 24 and 32 on FE results denote 3,072, 6,912 and 12,288 total elements. Stress and energy are in MPa and N m.
 
 Use a copy of this directory. From the vault root, after the main calculations, run
 
@@ -125,9 +125,9 @@ Use a copy of this directory. From the vault root, after the main calculations, 
 
 The underlying shell solve is unchanged. During differentiation, fixed_sites evaluates stress rows only at the selected indices. In fixed_site_checks.json the 16 energy rows are followed by 128 stress rows. Each stress derivative holds its load, patch, face and station fixed while the perturbed equilibrium is solved. The full envelope is reselected for each search evaluation. gauge_native.json checks equilibrium and rotation using native integration points. search_grid.csv independently re-evaluates the two objectives on the original search grid. station_*.csv reports all 16 cases and both forms of sampling on the two finer grids. The penalty column distinguishes the two verification operators, independently of the optimization that produced the profile. Positive changes in matched_by_load.csv indicate an increase relative to the reference under the same load. The extra FE search file records evaluation of a fixed IGA design. It is not an FE optimization.
 
-For checks using the supplied files without solving the structural equations, run python compare_profiles.py. The reference and 6x4 comparisons with unprojected penalties use the same sampling locations. The 16 absolute relative discrepancies in sampling_discrepancy.csv use the corresponding FE peak in each denominator and equal load weights. The assembly uses a projected rotational penalty in every design search reported in Table S3 except the historical full_design control.
+For checks using the supplied files without solving the structural equations, run python compare_profiles.py. The reference and 6x4 comparisons with unprojected penalties use the same sampling locations. The 16 absolute relative discrepancies in sampling_discrepancy.csv use the corresponding FE peak in each denominator and equal load weights. The assembly uses a projected rotational penalty in every design search in the native sampling comparison except the historical full_design control.
 
-## Sampling sensitivity for fixed vault profiles (Table S5)
+## Sampling sensitivity for fixed vault profiles
 
 Run in a working copy of this directory with the dependencies listed above. The first two commands perform structural analyses. The third checks the supplied tables without running a solver.
 
@@ -137,4 +137,18 @@ Run in a working copy of this directory with the dependencies listed above. The 
 
 The grading exponents are 1, 1.30 and 1.65. At 32 divisions per half-panel direction, the number of FE elements is 12,288, including 8,192 flexible elements. The FE grid is regenerated at each grading. The two IGA displacement solutions per profile are evaluated at the Gauss points of the corresponding grid in plan. Changing the IGA stress stations does not change the IGA solution or the energy integral. For exponent 1.30, the IGA postprocessing also covers 16 and 24 divisions. The material and bearing properties, the prestress and all 16 load patterns are held fixed. No profile is reoptimized.
 
-sampling/evaluation.csv contains 1,120 IGA load records. sampling/fe_sweep.csv contains 336 FE load records. sampling/grading_comparison.csv gives the envelopes for the seven geometries and 13 evaluation settings. The optional command python spacing_summary.py tabulates the 63 results for 32 divisions in sampling/rankings.csv. The reference has rank zero and is not a candidate. Rank one denotes the smallest stress envelope among the six alternatives. Loads are four-digit binary codes with southeast first. A positive drop_pct denotes a decrease from the reference on the same grid and grading. For the two regional means, Table S5 reports signed changes, the negative of the drops. Projected area weights are calculated from the grid coordinates and used with the same taper as in Figure 7(f).
+sampling/evaluation.csv contains 1,120 IGA load records. sampling/fe_sweep.csv contains 336 FE load records. sampling/grading_comparison.csv gives the envelopes for the seven geometries and 13 evaluation settings. The optional command python spacing_summary.py tabulates the 63 results for 32 divisions in sampling/rankings.csv. The reference has rank zero and is not a candidate. Rank one denotes the smallest stress envelope among the six alternatives. Loads are four-digit binary codes with southeast first. A positive drop_pct denotes a decrease from the reference on the same grid and grading. For the two regional means, bearing_grading.csv reports signed changes, the negative of the drops. Projected area weights are calculated from the grid coordinates and used with the same taper as in the regional averages.
+
+## Energy-only optimization and independent verification
+
+The energy comparison extends the archived base model. The initial cubic profile approximates a parabola. The initial tie prestrain is assumed to be 0.56 mm/m. Both searches optimize three variables without a stress cap. Start in the extracted directory and use a fresh output directory. Independent verification requires OpenSeesPy.
+
+    python energy_only.py 4 case --out energy_new
+    python energy_only.py 4 envelope --out energy_new
+    python energy_verify.py energy_new
+    python validate_design.py energy_new
+    python branch_check.py energy_new
+
+Compare against energy_reference. The case search takes the maximum over whole-vault energies. The envelope search integrates the pointwise maximum. Its continuous endpoint is the starting estimate for the discrete search. When the load governing a local maximum changes, a single branch gradient may differ in sign from the unrestricted central difference. This happens at the continuous estimate. The branch_check script distinguishes these effects. The article uses the discrete design in discrete.json, checked against all 26 immediate neighbours at the parameter precision of the published study. No global optimality is claimed.
+
+Use discrete_profile.csv for 1,001 paired locations. Compare pointwise_envelope_N_m in lattice_fe_16, lattice_fe_24 and lattice_fe_32 with results/fe_reference.json on the corresponding meshes. The file fe_envelope_4 refers only to the continuous estimate. The published percentage improvement was not reproduced. Results in adjustable concern separate searches with additional constraints.

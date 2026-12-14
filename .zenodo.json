@@ -1,5 +1,5 @@
 {
-  "title": "Replication data for Isogeometric shape optimization of shell connections using a shared spline curve",
+  "title": "Replication data for Isogeometric shape optimization of coupling interfaces between non-coplanar shells",
   "upload_type": "dataset",
   "creators": [
     {
@@ -27,7 +27,7 @@
       "affiliation": "State Key Laboratory of Ocean Engineering, Shanghai Jiao Tong University, Shanghai 200240, China; School of Ocean and Civil Engineering, Shanghai Jiao Tong University, Shanghai, 200240, China"
     }
   ],
-  "description": "<p>Replication files for isogeometric shape optimization of shell connections using a shared spline curve. The collection includes shell and joint verification, a non-coplanar shell pair with a fixed attachment, a biaxially loaded plate with a hole, a groin vault and a ship hatch with a continuous coaming.</p><p>The vault study covers 16 load patterns, projected rotational penalties, stress recovery at common plan locations, fixed-station optimization, and sensitivity to mesh grading near the bearings. The hatch study distinguishes a conservative clearance bound from the shortest static plan gap and compares path stress aggregates and junction peaks. The files include the data for Supplementary Tables S1–S6 and Figure S1.</p>",
+  "description": "<p>Model inputs, optimization records and verification data for direct design of coupling interfaces between non-coplanar shells. The collection includes a constrained shell pair, a fixed-area hole, stress optimization of a groin vault and a ship hatch with a continuous coaming.</p><p>Separate calculations document energy definitions, mesh sensitivity, the effects of membrane strain projection and constant-area changes to the hatch corner.</p>",
   "access_right": "open",
   "license": "other-closed",
   "keywords": [
@@ -39,5 +39,5 @@
     "groin vault",
     "hatch corner"
   ],
-  "version": "1.8.0"
+  "version": "1.9.0"
 }

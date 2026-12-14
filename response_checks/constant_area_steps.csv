@@ -1,0 +1,4 @@
+﻿Step,KS at negative step (MPa),KS at positive step (MPa),Central difference (MPa)
+0.0004,67.228273,67.278023,62.187543
+0.0002,67.240700,67.265575,62.187593
+0.0001,67.246916,67.259353,62.187603
