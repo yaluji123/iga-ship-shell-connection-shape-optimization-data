@@ -30,7 +30,7 @@ Run the independent Q2 finite element optimization with the element counts liste
 
 The packaged q2_final_*.json and numerical/verify_*.json contain initial and terminal compliance, shape coefficients and search records. Run python compare_numeric.py to reevaluate both optimized shapes with the independent finite element solver on the same resolution, fitting the mesh to each shape. same_resolution_compliance.csv records axis ratios and the compliance of each contour divided by that of the circle on the same resolution. benchmark_summary.json supplies the rounded values printed in the manuscript.
 
-Table 4 reports horizontal-to-vertical intercept ratios and compliance re-evaluated using an independent finite element mesh of the same resolution for both shapes. The last two columns are normalized by the circular-hole compliance. For Figure 6 use the following command in a working copy.
+Table 4 reports horizontal-to-vertical intercept ratios and compliance re-evaluated using an independent finite element mesh of the same resolution for both shapes. The last two columns are normalized by the circular-hole compliance. For Figure 8 use article_figures/make_plots.py from the archive root as described in ARTICLE_MAP.md. The following optional command replays the earlier hole-only layout.
 
     python figure6.py figure_out figure_vectors.json
 

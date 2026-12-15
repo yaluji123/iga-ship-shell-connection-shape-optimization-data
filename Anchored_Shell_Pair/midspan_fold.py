@@ -1,4 +1,4 @@
-"""Fold angle at fixed level-2 joint profiles for the two extensions in Eqs. (43)-(45)."""
+"""Fold angle at fixed level-2 joint profiles for the two extensions in Eqs. (41)-(43)."""
 import csv
 import json
 import math

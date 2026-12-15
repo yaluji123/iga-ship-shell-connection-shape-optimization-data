@@ -1,4 +1,4 @@
-"""Figure 5. Shell connection with a fixed attachment and alternative geometric extensions."""
+"""Figure 7. Shell connection with a fixed attachment and alternative geometric extensions."""
 from pathlib import Path
 import argparse
 import csv
@@ -201,4 +201,4 @@ def draw(fig,slot,i):
         a.set_xticks(x);a.set_yticks([5,6,7,8,9,10])
         a.legend(loc='upper right',fontsize=9.2,borderaxespad=.25,handlelength=1.5)
 
-export(draw,out,5,2)
+export(draw,out,7,2)

@@ -27,7 +27,7 @@
       "affiliation": "State Key Laboratory of Ocean Engineering, Shanghai Jiao Tong University, Shanghai 200240, China; School of Ocean and Civil Engineering, Shanghai Jiao Tong University, Shanghai, 200240, China"
     }
   ],
-  "description": "<p>Model inputs, optimization records and verification data for direct design of coupling interfaces between non-coplanar shells. The collection includes a constrained shell pair, a fixed-area hole, stress optimization of a groin vault and a ship hatch with a continuous coaming.</p><p>Separate calculations document energy definitions, mesh sensitivity, the effects of membrane strain projection and constant-area changes to the hatch corner.</p>",
+  "description": "<p>Model inputs, optimization records and verification data for direct design of coupling interfaces between non-coplanar shells. The collection includes a constrained shell pair, a fixed-area hole, stress optimization of a groin vault and a ship hatch with a continuous coaming.</p><p>Separate calculations document energy definitions, mesh sensitivity, the effects of membrane strain projection and constant-area changes to the hatch corner.</p><p>The article index links the examples to their inputs and results. Plotting scripts illustrate joint geometry, fixed attachments, the optimization procedure, vault profiles, hatch contours and stress comparisons. Opening areas refer to the coaming midsurface. Cargo clearance accounts for coaming thickness.</p>",
   "access_right": "open",
   "license": "other-closed",
   "keywords": [
@@ -39,5 +39,5 @@
     "groin vault",
     "hatch corner"
   ],
-  "version": "1.9.0"
+  "version": "1.10.0"
 }

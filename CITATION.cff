@@ -28,6 +28,6 @@ authors:
 title: Replication data for Isogeometric shape optimization of coupling interfaces
   between non-coplanar shells
 message: Cite the authors and the specific archived data used in the analysis.
-version: 1.9.0
+version: 1.10.0
 url: https://doi.org/10.5281/zenodo.24490793
-repository-artifact: https://github.com/yaluji123/iga-ship-shell-connection-shape-optimization-data/releases/tag/v1.9.0
+repository-artifact: https://github.com/yaluji123/iga-ship-shell-connection-shape-optimization-data/releases/tag/v1.10.0

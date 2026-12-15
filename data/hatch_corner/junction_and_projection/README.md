@@ -27,4 +27,4 @@ From this directory in a working copy:
 The projection script uses NumPy, SciPy, threadpoolctl and the hatch model
 dependencies specified in the [parent README](../README.md). The first command
 recomputes the derivatives and fresh equilibria. The second uses the stored
-finite element stress values. The third reproduces Fig. 8(e,f).
+finite element stress values. The third reproduces Fig. 11(c,d).

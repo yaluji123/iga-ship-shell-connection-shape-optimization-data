@@ -45,7 +45,7 @@ def plot_panel(values, metric, limits, y_ticks, output, letter):
     ax.grid(axis="y", color="#d9dee3", linewidth=.55)
     ax.tick_params(axis="x", length=0, pad=3)
     ax.tick_params(axis="y", length=2, pad=3, labelsize=PEAK_TEXT_SIZE)
-    save(fig, output, f"Figure_08{letter}_panel")
+    save(fig, output, f"Figure_11{letter}_panel")
 
 
 def draw_key(output):
@@ -56,9 +56,9 @@ def draw_key(output):
     ax.legend(handles=keys, loc="center", ncol=5, frameon=False, handlelength=1.55,
               columnspacing=1.05, handletextpad=.33, borderaxespad=0, fontsize=8.0,
               bbox_to_anchor=(.50, .78))
-    fig.text(.5, .18, "16.25 mm mesh   lines in (c,d), filled symbols in (e,f)     32.5 mm mesh   open symbols",
+    fig.text(.5, .18, "16.25 mm mesh   lines in (a,b), filled symbols in (c,d)     32.5 mm mesh   open symbols",
              ha="center", va="center", fontsize=7.7)
-    save(fig, output, "Figure_08_key")
+    save(fig, output, "Figure_11_key")
 
 
 def main():
@@ -71,8 +71,8 @@ def main():
                          "axes.labelsize": 8.8, "axes.linewidth": .65, "pdf.fonttype": 42})
     with args.peaks.open(encoding="utf8", newline="") as f:
         values = {(r["shape"], float(r["corner_size_mm"])): r for r in csv.DictReader(f)}
-    plot_panel(values, "deck_joint_peak_MPa", (65, 82), (65, 70, 75, 80), args.output, "e")
-    plot_panel(values, "coaming_root_peak_MPa", (125, 164), (130, 140, 150, 160), args.output, "f")
+    plot_panel(values, "deck_joint_peak_MPa", (65, 82), (65, 70, 75, 80), args.output, "c")
+    plot_panel(values, "coaming_root_peak_MPa", (125, 164), (130, 140, 150, 160), args.output, "d")
     draw_key(args.output)
 
 

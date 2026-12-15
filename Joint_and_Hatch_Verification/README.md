@@ -5,7 +5,7 @@ These tables support the T- and L-joint benchmarks and the ship hatch example. T
     python verify.py tables_recomputed
     python joint_verification/check_model.py
 
-The first command rebuilds the six joint and corner verification tables (excluding the separate extended-path table) from recorded responses and the supplied geometry map. The second checks the T-joint geometry, restraint indices and volumes. Neither command solves the structural problem. The early shell, joint and hatch files originate from https://doi.org/10.5281/zenodo.24770547. An earlier collection is archived under DOI 10.5281/zenodo.25115107. The preceding dataset is archived at https://doi.org/10.5281/zenodo.25127390. The early archive uses its own figure numbers. Use the supplied files for the clearance and sampling checks.
+The first command rebuilds the six joint and corner verification tables (excluding the separate extended-path table) from recorded responses and the supplied geometry map. The second checks the T-joint geometry, restraint indices and volumes. Neither command solves the structural problem. The early shell, joint and hatch files originate from https://doi.org/10.5281/zenodo.24770547. An earlier collection is archived under DOI 10.5281/zenodo.25115107. An earlier dataset is archived at https://doi.org/10.5281/zenodo.25127390. The early archive uses its own figure numbers. Use the supplied files for the clearance and sampling checks.
 
 ## T and L joints
 
@@ -39,9 +39,9 @@ To repeat these additional structural analyses, install NumPy, SciPy, gmsh, mesh
 
 The supplied summary tables/hatch_extended_path.csv reports the maximum over both faces, the station, the change from the original coaming sample maximum and the largest sample outside the corner. For a check without equilibrium solves, use the full path CSV files and take the maximum of the two face stresses within each profile.
 
-## Figure 2 and Table 1
+## Figure 4 and Table 1
 
-The shell_error_ratios directory contains all 224 manufactured-shell records and the 112 comparison pairs used in Figure 2. Each ratio divides the comparison error by the present projection error at the same field, thickness and span counts. Install Matplotlib and Times New Roman for the optional plotting step. In that directory, run
+The shell_error_ratios directory contains all 224 manufactured-shell records and the 112 comparison pairs used in Figure 4. Each ratio divides the comparison error by the present projection error at the same field, thickness and span counts. Install Matplotlib and Times New Roman for the optional plotting step. In that directory, run
 
     python plot_shell_error_ratios.py manufactured_shells.csv figure_output
 
@@ -66,7 +66,7 @@ Run the following commands from a working copy with NumPy, SciPy, Matplotlib and
     python cargo_geometry.py
     python plot_comparison.py
 
-The file cargo_geometry.csv gives the midpoint lower bound, the shortest static plan gap and the closest point in the local coordinates of Fig. 8(b). The cargo rectangle occupies X ≥ 450 mm and Y ≥ 450 mm. We subtract 6 mm from the plan distance to allow for the coaming half thickness. The coordinate transformation has degree at most nine on each subinterval. The program checks all segment ends and stationary points of squared distance and verifies the result by a separate dense scan and bounded minimization. Static gaps exclude structural displacement, tolerances and cargo motion.
+The file cargo_geometry.csv gives the midpoint lower bound, the shortest static plan gap and the closest point in the local coordinates of Fig. 10(e). The cargo rectangle occupies X ≥ 450 mm and Y ≥ 450 mm. We subtract 6 mm from the plan distance to allow for the coaming half thickness. The coordinate transformation has degree at most nine on each subinterval. The program checks all segment ends and stationary points of squared distance and verifies the result by a separate dense scan and bounded minimization. Static gaps exclude structural displacement, tolerances and cargo motion.
 
 In path_comparison.csv the column material_KS_MPa follows the reference material points. The column normal90_KS_MPa keeps the deck path 90 mm from the current edge. The coaming stations are unchanged. The diagnostic plot Figure_S1.pdf shows Local minus Axis. Both contours in each pair were optimized for KS, not for peak nodal stress. The results compare those candidates under longitudinal loading.
 

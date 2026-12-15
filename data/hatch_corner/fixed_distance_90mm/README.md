@@ -2,7 +2,7 @@
 
 Supporting research data for Section 5.3.2 of *Stress-driven isogeometric shape optimization at shell connections in ship structures*.
 
-This check uses ten existing shell finite element solutions. The five shapes at each mesh size use the geometry and shell meshes of the published replication dataset. Table 7 and Figure 8 use material-following deck stations. In this check the same 41 curve parameters define deck stations 90 mm along the normal into the deck from the current corner. The two deck-face von Mises values are averaged and interpolated using the deck triangles. The 82 published coaming-face values enter the KS aggregate with the 41 re-evaluated deck values. Each percent reduction uses the initial geometry on the same mesh.
+This check uses ten existing shell finite element solutions. The five shapes at each mesh size use the geometry and shell meshes of the published replication dataset. Table 7 and Figure 11 use material-following deck stations. In this check the same 41 curve parameters define deck stations 90 mm along the normal into the deck from the current corner. The two deck-face von Mises values are averaged and interpolated using the deck triangles. The 82 published coaming-face values enter the KS aggregate with the 41 re-evaluated deck values. Each percent reduction uses the initial geometry on the same mesh.
 
 The script uses the geometry, meshes and registered coaming stresses in the [parent hatch directory](../README.md).
 
@@ -35,4 +35,4 @@ After extracting all ten files, pass their common working directory to --fields.
 
 For the two local reshaping cases with limits of 100 and 200 mm, the 90 mm sample gives KS reductions of 4.62% and 6.33% on the 16.25 mm mesh and 4.76% and 6.41% on the 32.5 mm mesh. The material-following reductions in Table 7 are 5.18% and 6.58% on the finer mesh, and 5.37% and 6.67% on the coarser mesh.
 
-The hatch figure is Figure 8 in the accompanying manuscript. The profile data in the parent directory use the original figure number 13 in the file name.
+The hatch figure is Figure 11 in the accompanying manuscript. The profile data in the parent directory use the original figure number 13 in the file name.

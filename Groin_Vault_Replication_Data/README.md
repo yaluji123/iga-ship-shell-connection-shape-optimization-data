@@ -2,7 +2,11 @@
 
 This linear elastic reconstruction follows the geometry, supports and quadrant pressures of Hawkins et al. (2019), Section 3.2, https://doi.org/10.1016/j.istruc.2018.10.006. The 14.1 mm effective tie diameter follows the caption of their Fig. 4. The reference profile has a=0.385 and b=0.326. The paired optimizations keep the tie prestrain at 0.56 mm/m. All stresses are sampled linear elastic responses. They do not establish the strength of a concrete section.
 
-## Primary stress optimization and figure\n\nThe stress study in Section 5.2 uses the reference and matched profiles in common_search/comparison.csv. For the fixed-location search see the common plan stations section below. Run python plot_common_edge.py --out current_figure to reconstruct Figure 7. This reads common_search/search_6x4.json and writes the two elevation profiles and their difference. The other search records and plot_vault.py describe additional sampling and endpoint checks.\n\n## Additional comparisons
+## Primary stress optimization and figure
+
+The stress study in Section 5.2 uses the reference and matched profiles in common_search/comparison.csv. For the fixed-location search see the common plan stations section below. Use article_figures/make_plots.py from the archive root to reproduce the six panels of Figure 9. For a separate stress-only comparison run python plot_common_edge.py --out stress_only from this directory. This reads common_search/search_6x4.json and writes the two elevation profiles and their difference. The other search records and plot_vault.py describe additional sampling and endpoint checks.
+
+## Additional comparisons
 
 Use Python 3 with NumPy, SciPy, Matplotlib and OpenSeesPy 3.8, with Times New Roman for the figure. The reported runs used one BLAS thread. On Windows the optional OPENSEES_PYTHON_DIR points to the directory containing openseespywin. Leave VAULT_CALIBRATION_CUTOFF unset. Run the commands in this directory. The example uses new output folders. The files already in results/ can also be read by the summary, verification, export and plotting scripts without repeating the optimizations.
 

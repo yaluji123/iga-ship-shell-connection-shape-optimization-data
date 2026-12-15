@@ -125,8 +125,8 @@ def render(source,out):
     for i,letter in enumerate('abcdef'):
         fig=plt.figure(figsize=(A,B))
         panel(fig,(0,0),data,i)
-        save(fig,out,'Figure_02'+letter+'_panel')
-    fig=plt.figure(figsize=(4.58,.5));key(fig);save(fig,out,'Figure_02_key')
+        save(fig,out,'Figure_04'+letter+'_panel')
+    fig=plt.figure(figsize=(4.58,.5));key(fig);save(fig,out,'Figure_04_key')
     spacing=.13
     pitch=B+.31
     fig=plt.figure(figsize=(2*A+spacing,3*pitch+.53))
@@ -137,7 +137,7 @@ def render(source,out):
         panel(fig,(left,bottom+.31),data,j)
         fig.text((left+A/2)/w,(bottom+.156)/h,ttl,va='center',ha='center',fontsize=9.6)
     key(fig)
-    save(fig,out,'Figure_02')
+    save(fig,out,'Figure_04')
 if __name__=='__main__':
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('source',type=Path,nargs='?',default=Path(__file__).with_name('manufactured_shells.csv'))

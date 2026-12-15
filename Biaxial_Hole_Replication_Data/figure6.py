@@ -85,8 +85,8 @@ def main(out,c_iga,c_fe):
         f=plt.figure(figsize=(PANEL*MM,HEIGHT*MM))
         if tag=="a":geometry(f,0,0,1,1)
         else:record=contours(f,0,0,1,1,c_iga,c_fe)
-        save(f,f"Figure_06{tag}")
-    with (out/"Figure_06_contours.csv").open("w",encoding="utf8",newline="") as fp:
+        save(f,f"Hole_benchmark{tag}")
+    with (out/"Hole_benchmark_contours.csv").open("w",encoding="utf8",newline="") as fp:
         w=csv.writer(fp)
         w.writerow(["polar_angle_rad","initial_x_over_D","initial_y_over_D","analytic_x_over_D","analytic_y_over_D",
                     "IGA_x_over_D","IGA_y_over_D","FE_x_over_D","FE_y_over_D"])
@@ -97,7 +97,7 @@ def main(out,c_iga,c_fe):
     contours(fig,(PANEL+GAP)/realw,1-h,PANEL/realw,h,c_iga,c_fe)
     for x,s in [(PANEL/2,"(a) Problem definition"),(1.5*PANEL+GAP,"(b) Optimized hole profiles")]:
         fig.text(x/realw,.036,s,ha="center",va="center")
-    save(fig,"Figure_06")
+    save(fig,"Hole_benchmark")
 
 if __name__=="__main__":
     p=argparse.ArgumentParser()

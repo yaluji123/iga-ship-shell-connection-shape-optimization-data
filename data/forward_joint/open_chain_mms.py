@@ -392,7 +392,7 @@ def run_study():
     auxiliary=[system(4,.2,.3,rc=rc,end_scale=e) for rc,e in ((.05,1.),(.2,1.),(.1,.5),(.1,2.))]
     hashes={n:hashlib.sha256((SOURCE/n).read_bytes()).hexdigest() for n in ("bulk_matrix.py","bulk_stress.py")}
     data=dict(scope=("Independent manufactured Kirchhoff–Love shell check for the skew Nitsche sign, whole-chain endpoint-work rows with "
-                     "h weighting, and two-active-side trace quotient in Eqs. (21)–(29). Two coplanar, nonmatching cubic carriers sample "
+                     "h weighting, and two-active-side trace quotient in Section 4.3 (Eqs. (16)–(19)). Two coplanar, nonmatching cubic carriers sample "
                      "an interior quadratic cut of a flat rectangle. An orthogonal T pair checks the one-sided material-edge/interior rule "
                      "with a separately manufactured receiving line load. These are local manufactured models."),
         material=MATERIAL,reference_displacement="u_x=.001*(.4*x+.3*y); u_y=.001*(.1*x-.2*y); w=.002*(x*y+a*x^4).",

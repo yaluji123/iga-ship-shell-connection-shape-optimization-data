@@ -1,4 +1,4 @@
-"""Figure 7. Common-edge shape before and after stress minimization."""
+"""Stress-only comparison for the groin vault. The complete Figure 9 is in article_figures."""
 from pathlib import Path
 import argparse
 import csv
@@ -43,7 +43,7 @@ def axes(fig, slot, rect=(.177,.202,.795,.746)):
 
 def export(draw,out,number,nrows):
     out.mkdir(exist_ok=True,parents=True)
-    stem='Figure_%02d'%number
+    stem='Groin_stress_comparison'
     for j in range(2*nrows):
         fig=plt.figure(figsize=(WIDTH,HEIGHT))
         draw(fig,(1,0),j)

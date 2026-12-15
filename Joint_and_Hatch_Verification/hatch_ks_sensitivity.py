@@ -1,4 +1,4 @@
-"""Sensitivity of Eq. (34) for the fixed FE contours in Table 7."""
+"""Sensitivity of Eq. (32) for the fixed FE contours in Table 7."""
 import argparse
 import csv
 from pathlib import Path
