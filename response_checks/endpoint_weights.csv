@@ -1,9 +1,0 @@
-﻿Spans,Profile,Weight,Peak stress (MPa),Bending energy (N·m),Translation jump (μm),Rotation jump (mrad)
-4 × 3,Published,Mean,46.034,1.34484,0.1069,0.7544
-4 × 3,Published,Segment,42.305,1.32288,0.1128,0.6076
-4 × 3,Optimized,Mean,40.855,1.33471,0.1134,0.9918
-4 × 3,Optimized,Segment,35.670,1.30965,0.1157,0.7891
-6 × 4,Published,Mean,53.933,1.43067,0.0451,0.6247
-6 × 4,Published,Segment,48.880,1.41390,0.0299,0.4923
-6 × 4,Optimized,Mean,48.329,1.41676,0.0409,0.7882
-6 × 4,Optimized,Segment,41.481,1.39976,0.0286,0.6250

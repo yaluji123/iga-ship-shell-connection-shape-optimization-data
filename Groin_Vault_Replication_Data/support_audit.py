@@ -130,7 +130,7 @@ def main():
     p=argparse.ArgumentParser()
     p.add_argument('--name',nargs='+',required=True)
     p.add_argument('--out',type=Path,default=Path('checks'))
-    p.add_argument('--inputs',type=Path,default=Path('results'))
+    p.add_argument('--inputs',type=Path,default=Path('common_search'))
     p.add_argument('--grids',nargs='+',default=['4x3','6x4','8x6'])
     p.add_argument('--rule',choices=['segment','mean'],default='segment')
     a=p.parse_args()

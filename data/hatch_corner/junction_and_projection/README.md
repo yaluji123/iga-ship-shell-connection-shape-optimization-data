@@ -22,9 +22,10 @@ From this directory in a working copy:
 
     python -B check_projection_derivatives.py --hatch-root .. --output projection_replay.json
     python -B check_junction_peaks.py --hatch-root .. --coaming-root-fields coaming_root_nodal_faces.npz --output peaks_replay.csv
-    python -B plot_hatch_peaks.py --peaks junction_peaks.csv --output artwork
 
 The projection script uses NumPy, SciPy, threadpoolctl and the hatch model
 dependencies specified in the [parent README](../README.md). The first command
 recomputes the derivatives and fresh equilibria. The second uses the stored
-finite element stress values. The third reproduces Fig. 11(c,d).
+finite element stress values. The plotting command for Figure 11 is in the main README.
+
+The search records retain the source checksum at the time of computation. The distributed Fukuda reference script separates the two vertex labels of edge A-I in the citation. The verification script checks the updated checksum for that source and the original checksums for the remaining sources.

@@ -1,1 +1,0 @@
-Baseline shell, joint and hatch records for Sections 4.1 to 4.4 and 5.3. Archived computational filenames are retained for the supplied scripts. See the top-level README.md for current figure numbers.

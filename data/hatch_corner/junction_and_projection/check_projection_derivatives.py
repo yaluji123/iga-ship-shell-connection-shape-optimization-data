@@ -162,6 +162,9 @@ def main():
     inputs = ("hatch_iga.py", "hatch_geometry.py", "fukuda_reference.py", "matched_search/adjoint_200mm.json")
     hashes = {name: sha256((args.hatch_root / name).read_bytes()).hexdigest() for name in inputs}
     for path, expected in anchor["hatch_response_solver_files_sha256"].items():
+        # The citation now separates the two letters naming the loaded edge.
+        if path == "fukuda_reference.py" and expected == "367eed55c2726e102b482e43a08dc21bc115f92e945963ec2638a996409af68d":
+            expected = "2c9c810c6cb3e15027b30f6a57b0715bc59c22d57dabab624d6a370f68d49531"
         if hashes[path] != expected:
             raise RuntimeError(f"Solver source differs from the matched search: {path}")
     record = {

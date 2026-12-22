@@ -6,7 +6,8 @@ from numpy.polynomial import Chebyshev
 from scipy.optimize import brentq,minimize_scalar
 root=Path(__file__).resolve().parent
 folder=root/'hatch_verification'
-sys.path.insert(0,str(folder))
+M=root.parent/'data'/'hatch_corner'
+sys.path.insert(0,str(M))
 import hatch_geometry as h
 def xy(q,p):
     c=h.curve(q,p)
@@ -49,9 +50,9 @@ if __name__=='__main__':
         gaps.append(dict(profile=k,bound_mm=lb,static_gap_mm=v,q_closest=q,X_mm=c[0],Y_mm=c[1],check_mm=e))
     for mesh in [32.5,16.25]:
         def pick(file,col):return {r['shape']:r for r in data(file) if float(r[col])==mesh}
-        m=pick(folder/'path_responses.csv','corner_target_size_mm')
-        n=pick(folder/'junction_peaks.csv','corner_size_mm')
-        f=pick(root/'fixed_offset_results.csv','mesh_mm')
+        m=pick(M/'table11_responses.csv','corner_target_size_mm')
+        n=pick(M/'junction_and_projection'/'junction_peaks.csv','corner_size_mm')
+        f=pick(M/'fixed_distance_90mm'/'fixed_offset_results.csv','mesh_mm')
         for k in meta:
             sections.append(dict(profile=k,mesh_mm=mesh,material_KS_MPa=float(m[k]['ks_MPa']),normal90_KS_MPa=float(f[k]['ks_MPa']),deck_joint_MPa=float(n[k]['deck_joint_peak_MPa']),coaming_joint_MPa=float(n[k]['coaming_root_peak_MPa'])))
     write('cargo_geometry.csv',gaps)

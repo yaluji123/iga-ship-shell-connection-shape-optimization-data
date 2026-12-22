@@ -205,7 +205,7 @@ def plate(f):
  tx(a,49,4,'Traction-free hole  •  Fixed area',RED,10)
 def hole(f):
  a=f.add_axes([.147,.315,.738,.603])
- q=np.loadtxt(root/'Biaxial_Hole_Replication_Data'/'fig6'/'Figure_06_contours.csv',skiprows=1,delimiter=',')
+ q=np.loadtxt(root/'Biaxial_Hole_Replication_Data'/'contours.csv',skiprows=1,delimiter=',')
  assert abs(q[0,5]/q[-1,6]-.5064)<.00005
  for col,c,ls,t in [(1,GRAY,'--','Initial circle'),(3,'#AB710F',':','Infinite-plate ellipse'),(5,BLUE,'-','IGA optimum')]:
   a.plot(q[:,col],q[:,col+1],color=c,ls=ls,lw=1.4,label=t)
@@ -272,7 +272,7 @@ for j,fn in zip('abcdef',[lambda f:view(axes(f,(1,0),(0.,0.,1.,.985))),pressure,
 # Read the numerical model and use the archived piecewise polynomial corner.
 hatch=root/'data/hatch_corner'
 profiles=['initial','axis_100','local_100','axis_200','local_200']
-meta=[read(hatch/'finite_element'/f'{k}_h16p25/input.json') for k in profiles]
+meta=[read(hatch/'finite_element'/f'{k}_h16p25/result.json') for k in profiles]
 shapes=[np.pad(r['shape'],(0,4-len(r['shape']))) for r in meta]
 q=np.linspace(0,1,2001)
 nodes=np.r_[0,.025,np.arange(.1,.99,.1),.975,1.]

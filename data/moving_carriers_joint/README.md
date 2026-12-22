@@ -4,7 +4,7 @@ Run:
 
     python both_carriers_joint.py
 
-The program requires NumPy and SciPy. The reference calculation used Python 3.12, NumPy 1.26.4 and SciPy 1.13.1. Keep both_carriers_joint.py and moving_skew_gradient.py in the same directory. The script assembles and solves the reference configuration and eight real perturbations, evaluates the transpose adjoints at the reference configuration, verifies the reduction and calibration derivatives, and writes both_carriers_joint.json. The JSON stores the real states, reduction weights, branch checks, and all centered differences.
+The program requires NumPy and SciPy. The reference calculation used Python 3.12, NumPy 1.26.4 and SciPy 1.13.1. The shell routines are in ../joint_gradient/moving_skew_gradient.py. The script assembles and solves the reference configuration and eight real perturbations, evaluates the transpose adjoints at the reference configuration, verifies the reduction and calibration derivatives, and writes both_carriers_joint.json. The JSON stores the real states, reduction weights, branch checks, and all centered differences.
 
 ## Geometry and discretization
 

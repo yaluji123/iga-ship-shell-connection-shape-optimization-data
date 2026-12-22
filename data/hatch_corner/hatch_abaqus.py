@@ -11,6 +11,7 @@ import numpy as np
 from scipy.interpolate import BSpline
 
 import hatch_geometry as geometry
+from write_decks import write_input
 
 
 def mesh(shape, h):
@@ -101,39 +102,10 @@ def mesh(shape, h):
         gmsh.finalize()
 
 
-def card(handle,name,labels):
-    handle.write(f"*Nset,nset={name}\n")
-    for j in range(0,len(labels),12):
-        handle.write(", ".join(str(x) for x in labels[j:j+12])+"\n")
-
-
 def prepare(folder,shape,h,seat_shift_limit=geometry.MAX_SETBACK):
     coord, triangles, quads, q, gap = mesh(shape,h)
     folder.mkdir(parents=True,exist_ok=False)
-    with (folder/"case.inp").open("w",encoding="ascii") as f:
-        f.write("*Heading\nCoamed hatch shape\n*Node\n")
-        for n,(x,y,z) in enumerate(coord,start=1):
-            f.write(f"{n},{x:.14g},{y:.14g},{z:.14g}\n")
-        count = 1
-        for label,group,etype in (("Deck",triangles,"S3"),("Coaming",quads,"S4")):
-            f.write(f"*Element,type={etype},elset={label}\n")
-            for element in group:
-                f.write(str(count)+","+",".join(map(str,element+1))+"\n")
-                count += 1
-        f.write("*Material,name=Steel\n*Elastic\n206000.,0.3\n"
-                f"*Shell Section,elset=Deck,material=Steel\n{geometry.DECK_T},3\n"
-                f"*Shell Section,elset=Coaming,material=Steel\n{geometry.COAM_T},3\n")
-        tol=1e-7
-        card(f,"Left",np.flatnonzero(abs(coord[:,0])<tol)+1)
-        card(f,"Bottom",np.flatnonzero(abs(coord[:,1])<tol)+1)
-        card(f,"Right",np.flatnonzero(abs(coord[:,0]-geometry.RIGHT)<tol)+1)
-        anchor=np.flatnonzero(np.linalg.norm(coord,axis=1)<tol)
-        if len(anchor)!=1:
-            raise ValueError("Out-of-plane rigid mode anchor not found")
-        card(f,"Anchor",anchor+1)
-        f.write("*Boundary\nLeft,XSYMM\nBottom,YSYMM\nRight,5,6,0.\nAnchor,3,3,0.\n"
-                "*Step,name=Axial,perturbation\n*Static\n*Boundary\nRight,1,1,2.\n"
-                "*Output,field\n*Node Output\nRF,U\n*Element Output\nS\n*End Step\n")
+    write_input(folder/"case.inp", coord, triangles, quads, geometry.DECK_T, geometry.COAM_T, geometry.RIGHT)
     np.savez_compressed(folder/"mesh.npz",xyz=coord,triangles=triangles,quads=quads,q=q)
     (folder/"input.json").write_text(json.dumps({
         "shape":shape,"near_size_mm":h,"elements_deck":len(triangles),"elements_coaming":len(quads),

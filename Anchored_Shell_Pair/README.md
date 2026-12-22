@@ -8,7 +8,7 @@ Minimum-norm runs have no prefix. The quadratic_ prefix denotes an alternative t
 
 ## Reproduction in a working copy
 
-First inspect the stored responses without a solver run.
+Rebuild the verification tables (shape_solutions, gradient_checks, interface_checks and common_checks) from the archived responses.
 
     python verify_pair.py
 
@@ -29,7 +29,7 @@ To reproduce the complete study, use the following commands in order from an ext
     python verify_pair.py
     python plot_pair.py --out figure
 
-The four independently optimized designs, positive and negative perturbation responses, adjoints and histories are in the four opt_C files. geometry_checks.json and shape_solutions.csv document the geometric consequences. common_checks.csv combines both solvers, all grid levels and the two optimized profiles for each extension. Rows marked cross impose the other extension's level 2 profile on this surface map. fixed_profile_cross.csv isolates the effect of changing the surface away from each prescribed level 2 joint. orientation.json, interface_checks.csv and line_sampling.csv concern reparameterization, work, equilibrium and step sensitivity. The CSV files in figure/ contain the data for Figure 7. The files in this archive retain full numerical precision.
+The four independently optimized designs, positive and negative perturbation responses, adjoints and histories are in the four opt_C files. geometry_checks.json and shape_solutions.csv document the geometric consequences. common_checks.csv combines both solvers, all grid levels and the two optimized profiles for each extension. Rows marked cross impose the other extension's level 2 profile on this surface map. fixed_profile_cross.csv isolates the effect of changing the surface away from each prescribed level 2 joint. orientation.json, interface_checks.csv and line_sampling.csv concern reparameterization, work, equilibrium and step sensitivity. The plotting command exports the Figure 7 coordinates to figure/. The files in this archive retain full numerical precision.
 
 ## Geometry, constraints and orientation
 
@@ -52,5 +52,3 @@ The matching independent FE grids use 2000, 8000 and 18000 ShellMITC4 elements. 
 For the reverse test, shell B is described by the parameter 1−q with its first and mixed derivatives transformed accordingly. The second patch's endpoint twisting-force operator is converted once to the common orientation before multiplication by the common endpoint signs. The interior derivative remains in the local parameter. To compare full matrices and physical fields we permute the B coefficients and swap its face labels. The control labelled omission deliberately disables only this orientation correction during a test assembly. The virtual displacement jump (0.3+q, 0.2−0.6q, 1−0.4q) mm weights the signed endpoint contributions of the original equilibrium state in both parameterizations. Nine checks cover the common initial state and the two level 2 designs on each grid.
 
 Six rigid translation and rotation tests on each shell extract the wrench associated with the complete assembled interface matrix, including consistency work, penalty and endpoint terms. The applied force is (0,0,−270) N and its moment about the origin is (59400,89100,0) N·mm. With interface contributions on the left side of equilibrium, the shell A interface wrench equals the applied wrench and the shell B contribution is opposite. The relative force and moment errors use the larger of the two residual norms divided by the norm of the corresponding applied vector. Separately, the recorded RMS moment per unit length is a weighted consistency flux diagnostic, excluding the penalty.
-
-Run python midspan_fold.py to produce midspan_fold_recomputed.csv. Compare this with midspan_fold.csv. Each comparison keeps a level 2 profile fixed and varies the transverse slope of shell B at the joint.

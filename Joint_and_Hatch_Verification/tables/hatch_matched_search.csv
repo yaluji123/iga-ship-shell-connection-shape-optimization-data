@@ -1,3 +1,0 @@
-method,unperturbed,perturbed,endpoint_check,total_forward,KS_MPa,stationarity
-adjoint,7,0,1,8,61.818516633331974,2.1411406291422994e-07
-difference,7,56,1,64,61.818516633502306,5.247246039006873e-07

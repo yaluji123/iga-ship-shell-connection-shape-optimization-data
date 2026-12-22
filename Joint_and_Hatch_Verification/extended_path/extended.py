@@ -1,6 +1,10 @@
 """Re-evaluate the two faces at z=100 mm using the equilibrium state of each existing profile.
 The extra samples do not enter the original 123-sample objective.
 """
+import sys
+from pathlib import Path
+MODEL=Path(__file__).resolve().parents[2]/'data'/'hatch_corner'
+sys.path.insert(0, str(MODEL))
 import hatch_iga as iga
 import hatch_geometry as geom
 import json, csv, argparse, gc
@@ -44,7 +48,7 @@ def solve_extra(ana,b):
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument('level',type=int);args=p.parse_args()
     ana=iga.Analysis(args.level)
-    record=json.loads(Path('hatch_corner_results.json').read_text(encoding='utf8'))
+    record=json.loads((MODEL/'hatch_corner_results.json').read_text(encoding='utf8'))
     summary={}
     with open(f'extended_L{args.level}.csv','w',newline='') as f:
         w=csv.writer(f);w.writerow(['profile','q','x_mm','y_mm','vm_minus_MPa','vm_plus_MPa'])

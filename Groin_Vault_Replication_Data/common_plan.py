@@ -1,5 +1,13 @@
 """Recover the two IGA face stresses at the plan positions of the FE Gauss points."""
-from iga_probe import *
+from profile_search import *
+from support_audit import gr, kl, patterns
+import csv
+
+def dump(f,records):
+    with open(f,'w',newline='',encoding='utf8') as h:
+        writer=csv.DictWriter(h,fieldnames=records[0].keys())
+        writer.writeheader();writer.writerows(records)
+
 import hawkins_independent as h
 def match(name,design,mesh,n,include_native=False):
     M=Fixed(mesh,4)
@@ -49,7 +57,7 @@ def match(name,design,mesh,n,include_native=False):
     return results
 if __name__=='__main__':
     cli=argparse.ArgumentParser()
-    cli.add_argument('--inputs',type=Path,default=Path('results'))
+    cli.add_argument('--inputs',type=Path,default=Path('common_search'))
     cli.add_argument('--out',type=Path,default=Path('diagnostics'))
     a=cli.parse_args();a.out.mkdir(exist_ok=True,parents=True)
     out=[]

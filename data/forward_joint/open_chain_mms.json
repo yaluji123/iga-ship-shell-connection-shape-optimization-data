@@ -1,5 +1,5 @@
 {
-  "scope": "Independent manufactured Kirchhoff\u2013Love shell check for the skew Nitsche sign, whole-chain endpoint-work rows with h weighting, and two-active-side trace quotient in Eqs. (21)\u2013(29). Two coplanar, nonmatching cubic carriers sample an interior quadratic cut of a flat rectangle. An orthogonal T pair checks the one-sided material-edge/interior rule with a separately manufactured receiving line load. These are local manufactured models.",
+  "scope": "Independent manufactured Kirchhoff\u2013Love shell check for the skew Nitsche sign, whole-chain endpoint-work rows with h weighting, and two-active-side trace quotient in Section 4.3 (Eqs. (16)\u2013(19)). Two coplanar, nonmatching cubic carriers sample an interior quadratic cut of a flat rectangle. An orthogonal T pair checks the one-sided material-edge/interior rule with a separately manufactured receiving line load. These are local manufactured models.",
   "material": [
     210000.0,
     0.3,

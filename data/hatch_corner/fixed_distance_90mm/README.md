@@ -1,6 +1,6 @@
 # Hatch sampling at a fixed distance of 90 mm
 
-Supporting research data for Section 5.3.2 of *Stress-driven isogeometric shape optimization at shell connections in ship structures*.
+The comparison supports Section 6.2.
 
 This check uses ten existing shell finite element solutions. The five shapes at each mesh size use the geometry and shell meshes of the published replication dataset. Table 7 and Figure 11 use material-following deck stations. In this check the same 41 curve parameters define deck stations 90 mm along the normal into the deck from the current corner. The two deck-face von Mises values are averaged and interpolated using the deck triangles. The 82 published coaming-face values enter the KS aggregate with the 41 re-evaluated deck values. Each percent reduction uses the initial geometry on the same mesh.
 

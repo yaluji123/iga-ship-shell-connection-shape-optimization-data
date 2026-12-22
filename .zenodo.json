@@ -1,5 +1,5 @@
 {
-  "title": "Replication data for Isogeometric shape optimization of coupling interfaces between non-coplanar shells",
+  "title": "Replication data for “A shape optimization method for coupling interfaces between non-coplanar shells using a shared spline curve and isogeometric analysis”",
   "upload_type": "dataset",
   "creators": [
     {
@@ -38,6 +38,5 @@
     "fixed attachment",
     "groin vault",
     "hatch corner"
-  ],
-  "version": "1.10.0"
+  ]
 }

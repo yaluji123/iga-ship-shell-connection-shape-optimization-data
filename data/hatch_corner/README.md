@@ -9,7 +9,7 @@ The two plan shift allowances of 100 and 200 mm define numerical design domains.
 - table11_responses.csv gives the ten path response rows and their input SHA-256 hashes. The reported element size is the corner mesh target. Peak station indices start at one.
 - figure13_stress_profiles.csv gives all 410 station records, each with the deck stress, both coaming face stresses and the larger face value plotted in the coaming panel of manuscript Figure 11(b). The figure uses lines for the 16.25 mm data. It plots every fifth station and the relevant peak from the 32.5 mm data using open symbols.
 - hatch_corner_results.json gives refined IGA responses, shape parameters, geometry and forming measures, optimization records and the same finite element samples. At each mesh and shape, the KS uses all 123 values in deck, first coaming face and second coaming face order. Its parameter is 0.5 per MPa.
-- The five geometry identifiers are initial, axis_100, local_100, axis_200 and local_200. Each mesh folder contains the exact Abaqus input, matching sampling mesh, shape metadata and registered results. Units are mm, N and MPa, except where explicitly indicated.
+- The five geometry identifiers are initial, axis_100, local_100, axis_200 and local_200. Each mesh folder contains mesh.npz and result.json with the full-precision geometry, shape parameters, response and input checksums. Units are mm, N and MPa, except where explicitly indicated.
 
 ## Fixed-distance sampling at 90 mm
 
@@ -17,7 +17,11 @@ The [fixed-distance check](fixed_distance_90mm/README.md) uses the same ten fini
 
 ## Reanalysis in a working copy
 
-The independent shell cases used Abaqus/Standard 2024. The meshing, projected shell analysis and stress registration use Gmsh, NumPy, SciPy, scikit-fem, meshio and Matplotlib. From a copy of a single finite_element subfolder, run:
+The independent shell cases used Abaqus/Standard 2024. The meshing, projected shell analysis and stress registration use Gmsh, NumPy, SciPy, scikit-fem, meshio and Matplotlib. Run the following command here to restore the ten case.inp and input.json files in a working copy. It checks each deck against the input checksum in table11_responses.csv.
+
+    python write_decks.py finite_element
+
+From one restored finite_element case directory, run:
 
     abaqus job=case input=case.inp interactive
     abaqus python ../../read_hatch_odb.py case.odb nodal_stress.json
@@ -30,7 +34,7 @@ The 100 mm axis design and the local active constraint refinement can be repeate
 
 For a fixed shape, use hatch_iga.py with --level 2 --evaluate followed by the stored shape coefficients. For the 200 mm searches, use --level 0 and --family axis or --family local. The forming data include geometric bend strain based on a neutral midsurface. Steel grade, equipment setup and springback depend on the fabrication procedure.
 
-The [repository index](../../README.md) links to the shell verification and design benchmark evidence in this dataset. The historical rights notice and release terms are in [LICENSE](../../LICENSE).
+The [repository index](../../README.md) links to the shell verification and design benchmark evidence in this dataset. The rights notice and release terms are in [LICENSE](../../LICENSE).
 
 The exponential sum in the aggregate stress can be partitioned into deck and coaming terms with `python -B analyze_stress_groups.py . stress_group_check.json`. The [matched search](matched_search/README.md) gives the independent state counts on the common level 0 model.
 

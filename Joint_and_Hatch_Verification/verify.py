@@ -6,7 +6,8 @@ import numpy as np
 base=Path(__file__).resolve().parent
 J=base/'joint_verification'
 H=base/'hatch_verification'
-sys.path.insert(0,str(H))
+M=base.parent/'data'/'hatch_corner'
+sys.path.insert(0,str(M))
 import hatch_geometry as G
 
 def load(p):return json.loads(p.read_text(encoding='utf8'))
@@ -67,9 +68,9 @@ def verify(output):
             profiles.append(dict(profile=key,q=q[i],junction_x_mm=x[i],junction_y_mm=y[i],deck_x_mm=xdeck[i],deck_y_mm=ydeck[i],coaming_z_mm=100))
     write(output/'hatch_material_points.csv',profiles)
     # The two coaming faces are both included in the KS value at each parameter.
-    stress=read(H/'stress_profiles.csv')
-    peaks=read(H/'junction_peaks.csv')
-    responses=read(H/'path_responses.csv')
+    stress=read(M/'figure13_stress_profiles.csv')
+    peaks=read(M/'junction_and_projection'/'junction_peaks.csv')
+    responses=read(M/'table11_responses.csv')
     comparison=[]
     for mesh in (32.5,16.25):
         for upper in (100,200):
@@ -89,7 +90,7 @@ def verify(output):
             comparison.append(row)
     write(output/'hatch_design_comparison.csv',comparison)
     derivatives=[]
-    for loc,rec in load(H/'projection_derivatives.json')['centres'].items():
+    for loc,rec in load(M/'junction_and_projection'/'projection_derivatives.json')['centres'].items():
         for h,step in rec['central_differences'].items():
             ref=np.array(step['derivatives'])
             for name,data in rec['variants'].items():
@@ -101,7 +102,7 @@ def verify(output):
     write(output/'hatch_projection_derivatives.csv',derivatives)
     searches=[]
     for key in ('adjoint','difference'):
-        rec=load(H/(key+'_200mm.json'))
+        rec=load(M/'matched_search'/(key+'_200mm.json'))
         end=rec['verified_endpoint']
         counts=rec['search_states']
         total=counts['center']+counts['probe']+end['independent_endpoint_solves']

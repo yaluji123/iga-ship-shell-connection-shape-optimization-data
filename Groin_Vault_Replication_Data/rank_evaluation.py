@@ -2,18 +2,16 @@
 from common_plan import *
 def profile(label):
     if label=='reference':return published
-    if label=='full_design':f='diagnostics/previous_search_6x4.json'
-    elif label=='matched':f='common_search/search_6x4.json'
-    else:f='results/search_'+label+'.json'
-    return np.asarray(read(Path(f))['final']['x'])
-labels=['reference','4x3','mean_4x3','6x4','mean_6x4','full_design','matched']
+    if label != 'matched': raise ValueError(label)
+    return np.asarray(read(Path('common_search/search_6x4.json'))['final']['x'])
+labels=['reference','matched']
 def compare(out,which):
     out.mkdir(exist_ok=True,parents=True)
     for label in which:
         x=profile(label)
         results=[]
-        for mesh in [(8,6),(12,8)]:
-            for order in ([2,None] if label in ('reference','6x4') else [2]):
+        for mesh in [(12,8)]:
+            for order in [2]:
                 lib.CompactAssembly.groin_rotation_degree=order
                 records=match(label,x,mesh,32,True)
                 for row in records:row.update(rotational_penalty='quadratic' if order==2 else 'full')

@@ -4,7 +4,7 @@
     "https://doi.org/10.14856/wjsna.68.0_191"
   ],
   "reference_1985": "Fig. 18 dimensions and elastic properties; Fig. 41 longitudinal section KJ and stress comparison.",
-  "reference_1984": "Fig. 20 displacement applied at AI and Fig. 22 circular-corner edge stress.",
+  "reference_1984": "Fig. 20 prescribed displacement along edge A-I and Fig. 22 circular-corner edge stress.",
   "dimensions_mm": {
     "deck_breadth": 14950.0,
     "hatch_half_breadth": 7800.0,

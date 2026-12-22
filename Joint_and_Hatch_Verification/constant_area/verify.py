@@ -8,7 +8,7 @@ from scipy import linalg
 from scipy.optimize import brentq
 
 ROOT = Path(__file__).resolve().parents[1]
-MODEL = ROOT / 'extended_path'
+MODEL = ROOT.parent / 'data' / 'hatch_corner'
 sys.path.insert(0, str(MODEL))
 # The shell model requires four dimensions from the separate deck benchmark.
 # Read only those literals to avoid loading its external meshing libraries.
@@ -113,7 +113,7 @@ def check():
     np.testing.assert_allclose(dx, (design(1e-5)-design(-1e-5))/2e-5, atol=1e-8, rtol=0)
     model = ig.Analysis(0)
     state = CommonState(ig, model, x0)
-    stored = json.loads((ROOT/'hatch_verification'/'projection_derivatives.json').read_text(encoding='utf8'))
+    stored = json.loads((MODEL/'junction_and_projection'/'projection_derivatives.json').read_text(encoding='utf8'))
     slopes = {}
     for key,flags in VARIANTS.items():
         mat = state.slopes(*flags)
