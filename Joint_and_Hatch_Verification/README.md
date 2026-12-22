@@ -10,6 +10,30 @@ Work in a copy of this directory. The hatch calculations import the model from .
 
 The commands rebuild six verification tables, check the T-joint model, compute cargo clearance, compare stress aggregation parameters and check the derivative along a constant-area change of shape. The extended_path records include 621 locations on each coaming face. From extended_path run python extended.py 1 and python extended.py 2 to regenerate them.
 
+## Independent check of the T-joint gradients
+
+In `joint_verification`, run
+
+    python check_t.py --workers 0
+    python check_t.py --workers 2
+
+The first command uses the original responses in `T_signed_responses.csv`. The second also assembles the shell model and solves all 30 perturbed problems independently using NumPy and SciPy. Use `--output` with a new filename outside the archive to save the comparison. The calculations were checked with Python 3.12, NumPy 1.26 and SciPy 1.13.
+
+The row with sign zero gives the initial coefficients (48, −96, 96) mm, the original responses and the analytical gradients. The columns ending in g1, g2 and g3 correspond to the three coefficients in order. The other rows give a positive or negative change in one coefficient. The KS stress, compliance and volume are in MPa, N·mm and mm³. Their derivatives are per mm. Each difference uses the two equilibrium solutions for that perturbation, with the penalty coefficients recalculated. Errors are Euclidean norms of gradient differences divided by the norm of the analytical gradient. The step is in mm.
+
+The original solver stored the displacement as the sum of two floating-point vectors. It corrected the linear solution using the residual evaluated from the shell and interface operators. The normalized force residual was below 10⁻¹⁰. The independent calculation uses the same analytical gradients for comparison. Only the forward responses are recomputed.
+
+| Calculation | Assembly and equilibrium solution |
+|---|---|
+| original | Original archived responses at five step sizes |
+| binary64 | Double precision throughout |
+| binary64_matrix_decimal_solve | Assemble in double precision, then solve the rounded system in 34-digit arithmetic |
+| decimal_matrix_binary64_solve | Assemble with 34 digits, then use a double-precision factorization and solve |
+| decimal_matrix_refined | Correct the preceding solution once using the residual of the 34-digit system |
+| decimal | Assemble and solve with 34 digits |
+
+The intermediate controls recover stress with 34-digit coefficients and displacement arithmetic. The independent decimal calculation refines double-precision starting values for the quadrature nodes and calibration eigenvectors. At a step of 0.0025 mm the original KS and compliance gradient errors are 5.08 × 10⁻¹⁰ and 3.88 × 10⁻¹⁰. The independent decimal calculation gives 1.78 × 10⁻¹⁰ and 1.16 × 10⁻¹⁰. Pure double precision gives errors of order 10⁻⁶ at that step. Exact double-precision values depend on the linear algebra library. Subtraction of closely spaced responses magnifies round-off errors in both stiffness assembly and equilibrium solution.
+
 ## T and L joints
 
 

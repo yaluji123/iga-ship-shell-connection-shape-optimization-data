@@ -10,7 +10,7 @@ Run the following command from the extracted directory before modifying any file
 
     python verify_data.py
 
-The script verifies SHA-256 checksums and calculates the main differences in compliance, elevation, bending energy and stress from the stored numerical records. It also checks the 16 vault pressure cases, the ten hatch cases, the constant-area comparison and the equilibrium solve counts. For new analyses use a separate working copy. Some scripts overwrite results. The original compiled shell solver and proprietary finite element software are external to this archive.
+The script verifies SHA-256 checksums and calculates the main differences in compliance, elevation, bending energy and stress from the stored numerical records. It also checks the 16 vault pressure cases, the ten hatch cases, the constant-area comparison and the equilibrium solve counts. For new analyses use a separate working copy. Some scripts overwrite results. The T-joint gradient check also has a separate implementation in Python. The original compiled shell solver and proprietary finite element software are external to this archive.
 
 ## Models and records
 
@@ -18,12 +18,13 @@ The script verifies SHA-256 checksums and calculates the main differences in com
 |---|---|
 | Sections 2 and 3 | article_figures/method_figures.py draws the geometry constructions and the optimization procedure. |
 | Section 4.1, Table 1 | [Parabolic shell](data/manufactured_shell/README.md). Use data/manufactured_shells.csv for timings. The reference checks include the stiffness kernel, energy and strain projection. |
-| Sections 4.2–4.4, Table 2 | [T and L joints](Joint_and_Hatch_Verification/README.md). For endpoint work run check_stability.py in data/forward_joint. See [fixed surfaces](data/joint_gradient/README.md) and [moving surfaces](data/moving_carriers_joint/README.md) for the gradient tests. |
+| Sections 4.2–4.4, Table 2 | [T and L joints](Joint_and_Hatch_Verification/README.md). The [T-joint check](Joint_and_Hatch_Verification/joint_verification/check_t.py) compares analytical gradients with independent equilibrium solutions at five step sizes. For endpoint work run check_stability.py in data/forward_joint. See [fixed surfaces](data/joint_gradient/README.md) and [moving surfaces](data/moving_carriers_joint/README.md) for the gradient tests. |
 | Sections 4.5 and 6.1, Table 3 | [Shell pair](Anchored_Shell_Pair/README.md). The four combinations of shell extension and prescribed edge are in fixed_profile_cross.csv. |
 | Section 5.1, Table 4 | [Biaxially loaded plate](Biaxial_Hole_Replication_Data/README.md). Compare optimized contours on equal-resolution finite element meshes. |
 | Sections 5.2 and 6.2, Tables 5 and 6 | [Groin vault](Groin_Vault_Replication_Data/README.md). The energy and stress optimizations start from different shapes. |
 | Sections 5.3 and 6.2–6.3, Table 7 | [Deck opening and coaming](data/hatch_corner/README.md). The ten cases cover five shapes at two mesh sizes. The response and profile files are table11_responses.csv and figure13_stress_profiles.csv. The sector area uses the coaming midsurface. Cargo clearance accounts for half the 12 mm thickness. |
-| Section 5.3.3, Table 8 | [Matched searches](data/hatch_corner/matched_search/README.md) and [projection derivatives](data/hatch_corner/junction_and_projection/README.md). Each count includes one endpoint check. These searches are separate from the Local 200 design in Table 7. |
+| Section 5.3.3 | [Projection derivatives](data/hatch_corner/junction_and_projection/README.md) and the [constant-area check](Joint_and_Hatch_Verification/constant_area/verify.py). |
+| Section 5.3.4, Table 8 | [Matched searches](data/hatch_corner/matched_search/README.md). Each count includes one final equilibrium check. The searches are separate from the Local 200 design in Table 7. |
 
 ## Recover the Abaqus inputs
 

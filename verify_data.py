@@ -52,6 +52,65 @@ def shell_checks():
     print(f"Shell pair verified. Maximum normalized compliance difference for the hole: {gap:.3g}.")
 
 
+
+def t_joint_gradients():
+    """Check five difference steps against the original analytical gradients."""
+    folder = ROOT / "Joint_and_Hatch_Verification/joint_verification"
+    points = rows(folder / "T_signed_responses.csv")
+    require(len(points) == 31, "T joint: expected one centre and 30 perturbations")
+    centre = next(row for row in points if row["sign"] == "0")
+    data = {(float(row["step_mm"]), int(row["component"]), int(row["sign"])): row for row in points}
+    require(len(data) == len(points), "Repeated T-joint perturbation")
+    archived = load(folder / "T_penalty_gradients.json")["responses"]
+    trio = ("ks", "compliance", "volume")
+    for h in (0.04, 0.02, 0.01, 0.005, 0.0025):
+        errors = []
+        for field in trio:
+            g = [float(centre[f"{field}_g{j}"]) for j in (1, 2, 3)]
+            if field in archived:
+                require(g == archived[field]["full_gradient"], "Analytical T-joint gradient")
+            diff = []
+            for j in (1, 2, 3):
+                lo, hi = [data[(h, j, s)] for s in (-1, 1)]
+                for row, sign in ((lo, -1), (hi, 1)):
+                    for i in (1, 2, 3):
+                        key = f"beta{i}_mm"
+                        expected = float(centre[key]) + (sign*h if i == j else 0)
+                        require(float(row[key]) == expected, "Perturbed T-joint geometry")
+                diff.append((float(hi[field])-float(lo[field]))/(2*h))
+            error = hypot(*(x-y for x, y in zip(g, diff)))/hypot(*g)
+            errors.append(error)
+        require(max(errors) < 5e-8, "T-joint difference check")
+    for e, target in zip(errors, (5.08e-10, 3.88e-10, 1.05e-11)):
+        require(isclose(e, target, rel_tol=0.002), "T-joint errors at h = 0.0025 mm")
+    print("T joint, relative errors at 0.0025 mm (KS, compliance, volume):",
+          *[f"{e:.2e}" for e in errors])
+
+
+def midspan_elevation():
+    """Compare the two cubic splines on the plotted section q = 0.5."""
+    pair = ROOT / "Anchored_Shell_Pair"
+    p1, p2 = load(pair / "opt_C_1.json")["final"]["beta_mm"]
+    z = 3*(p1+p2)/8
+    rec = load(pair / "geometry_checks.json")
+    knots = rec["inserted_knots"]
+    delta = [a-b for a, b in zip(rec["recomputed_coefs"], rec["transported_coefs"])]
+
+    def difference(v):
+        active = 3 if v < 0.5 else 4
+        work = delta[active-3:active+1]
+        for r in range(1, 4):
+            for k in range(3, r-1, -1):
+                i = active+k-3
+                a = (v-knots[i])/(knots[i+4-r]-knots[i])
+                work[k] = (1-a)*work[k-1]+a*work[k]
+        return z*abs(work[3])
+
+    peak = max(difference(i/10000) for i in range(10001))
+    require(round(peak, 2) == 3.47, "Figure 7(c) midspan elevation")
+    print(f"Figure 7(c), maximum difference at midspan: {peak:.5f} mm.")
+
+
 def vault_checks():
     vault = ROOT / "Groin_Vault_Replication_Data"
     archive = vault / "energy_reference"
@@ -127,5 +186,7 @@ def hatch_checks():
 if __name__ == "__main__":
     verify_files()
     shell_checks()
+    midspan_elevation()
+    t_joint_gradients()
     vault_checks()
     hatch_checks()
