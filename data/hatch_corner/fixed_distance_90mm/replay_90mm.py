@@ -1,4 +1,4 @@
-"""Reproduce the fixed 90 mm hatch sampling check of Section 5.3.2."""
+"""Reproduce the hatch stress comparison at a fixed distance of 90 mm from the opening edge (Section 6.2)."""
 
 import argparse
 from contextlib import nullcontext

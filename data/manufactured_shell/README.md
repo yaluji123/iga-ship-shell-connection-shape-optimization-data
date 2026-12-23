@@ -1,6 +1,6 @@
 # Manufactured parabolic shell calculations
 
-This folder provides 224 fresh assembly and equilibrium solutions from the same four method executable used for the original sweep. The reference displacement errors, signed stress errors, recovered energies, per face stress integrals and recovered energy to work differences match the original numerical records exactly. Table 1 uses the original matched forward timings in the accompanying manufactured shell table. The fresh reruns tested numerical repeatability.
+The file `fresh_shell_sweep.csv` contains results from 224 repeat analyses. The same program assembled and solved the equilibrium equations for all four formulations. The displacement and stress errors, recovered energies, stress integrals on each face and differences between recovered energy and external work agree with the original records. Table 1 reports the timings of the original runs under matched conditions.
 
 ## Reproducing the checks
 
@@ -26,7 +26,7 @@ The physical basis uses the tangential projection of the Cartesian x direction a
 * **Approximate dual for membrane strains (`dual`).** Use the same physical component trial spaces and use tensor approximate dual splines for testing, with the degree two and three matrices obtained from the one dimensional knot recurrence. For a field F, with Φ its trial basis and Φ̃ its approximate dual, the modified test functions are D_F⁻ᵀΦ̃/J. The material and geometry factors cancel in the coefficient map. Let L be the diagonal of row sums of ∫Φ̃ᵀΦ du dv. Compute Z = L⁻¹∫Φ̃ᵀB_F du dv. All entries of L are positive and agree with one within 10⁻¹⁰. The stiffness contribution is GᵀZ, where Gᵀ = ∫B_FᵀD_FΦ J du dv. Bending remains compatible.
 * **Approximate dual for both fields (`full_dual`).** Apply the preceding procedure to membrane strains and curvatures separately, with the same scalar spaces and physical frame and their respective material blocks. Sum the two condensed contributions. Keep the resulting unsymmetric operator.
 
-The approximate dual arms are linear implementations of Nguyen et al., arXiv:2406.16685v4, Eqs. (42)–(43), (63)–(73), with the membrane variant specified in Remark 6.3. The same definitions appear in v5. The present calculations use the stated physical component convention throughout. [2025 version](https://arxiv.org/html/2406.16685v4) · [2026 revision](https://arxiv.org/html/2406.16685v5)
+The approximate dual projections use the linear forms of Eqs. (42)–(43) and (63)–(73) in [Nguyen et al.](https://arxiv.org/html/2406.16685v4). Remark 6.3 specifies the variant that projects only membrane strains. Both variants use the physical strain components defined in the paper.
 
 ## Timings and comparison
 

@@ -15,8 +15,8 @@ def load_csv(path):
 
 
 def result(folder):
-    profiles = folder / "figure13_stress_profiles.csv"
-    responses = folder / "table11_responses.csv"
+    profiles = folder / "figure11_stress_profiles.csv"
+    responses = folder / "table7_responses.csv"
     rows = defaultdict(list)
     for row in load_csv(profiles):
         rows[(row["shape"], float(row["corner_target_size_mm"]))].append(row)

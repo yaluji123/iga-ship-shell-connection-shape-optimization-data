@@ -17,7 +17,7 @@ out.mkdir(exist_ok=True,parents=True)
 def rows(name):
     with (folder/name).open(encoding="utf-8-sig",newline="") as source:
         return list(csv.DictReader(source))
-paths=rows("figure13_stress_profiles.csv")
+paths=rows("figure11_stress_profiles.csv")
 peaks=rows("junction_and_projection/junction_peaks.csv")
 assert len(paths)==410 and len(peaks)==10
 cases=["initial","axis_100","local_100","axis_200","local_200"]

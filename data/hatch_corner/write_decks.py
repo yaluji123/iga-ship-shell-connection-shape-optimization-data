@@ -44,7 +44,7 @@ def write_input(file, coord, triangles, quads, deck_t=14.0, coaming_t=12.0,
 def restore(destination):
     """Recover archived Abaqus inputs from the full-precision meshes."""
     folder = Path(__file__).resolve().parent
-    with (folder/"table11_responses.csv").open(encoding="utf-8-sig",newline="") as file:
+    with (folder/"table7_responses.csv").open(encoding="utf-8-sig",newline="") as file:
         rows = list(csv.DictReader(file))
     if len(rows) != 10:
         raise ValueError("Expected five geometries on two meshes.")

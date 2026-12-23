@@ -1,6 +1,6 @@
 # Moving material edge and receiving trace under skew coupling
 
-Run python check_gradient.py with NumPy and SciPy in this directory. The checker re-solves the state and two transpose adjoints, repeats four pairs of real perturbed state solutions, and verifies the archived results. Python and NumPy 1.26.4 with SciPy 1.13.1 were used. The study is an independent implementation of the displayed equations. It uses no private CAD files or production solver.
+Run python check_gradient.py with NumPy and SciPy in this directory. The checker re-solves the state and two transpose adjoints, repeats four pairs of real perturbed state solutions, and verifies the archived results. The calculations used Python with NumPy 1.26.4 and SciPy 1.13.1. The study is an independent implementation of the displayed equations. It uses no private CAD files or production solver.
 
 ## Geometry and loading
 

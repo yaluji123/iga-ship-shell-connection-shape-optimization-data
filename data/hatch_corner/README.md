@@ -6,8 +6,8 @@ The two plan shift allowances of 100 and 200 mm define numerical design domains.
 
 ## Table 7 and the hatch stress profiles
 
-- table11_responses.csv gives the ten path response rows and their input SHA-256 hashes. The reported element size is the corner mesh target. Peak station indices start at one.
-- figure13_stress_profiles.csv gives all 410 station records, each with the deck stress, both coaming face stresses and the larger face value plotted in the coaming panel of manuscript Figure 11(b). The figure uses lines for the 16.25 mm data. It plots every fifth station and the relevant peak from the 32.5 mm data using open symbols.
+- [table7_responses.csv](table7_responses.csv) lists the stress measures at the sampling points for the ten cases in Table 7 and the SHA-256 hashes of the input files. The reported element size is the corner mesh target. Peak station indices start at one.
+- [figure11_stress_profiles.csv](figure11_stress_profiles.csv) gives all 410 station records, each with the deck stress, both coaming face stresses and the larger face value plotted in the coaming panel of manuscript Figure 11(b). The figure uses lines for the 16.25 mm data. It plots every fifth station and the relevant peak from the 32.5 mm data using open symbols.
 - hatch_corner_results.json gives refined IGA responses, shape parameters, geometry and forming measures, optimization records and the same finite element samples. At each mesh and shape, the KS uses all 123 values in deck, first coaming face and second coaming face order. Its parameter is 0.5 per MPa.
 - The five geometry identifiers are initial, axis_100, local_100, axis_200 and local_200. Each mesh folder contains mesh.npz and result.json with the full-precision geometry, shape parameters, response and input checksums. Units are mm, N and MPa, except where explicitly indicated.
 
@@ -17,7 +17,7 @@ The [fixed-distance check](fixed_distance_90mm/README.md) uses the same ten fini
 
 ## Reanalysis in a working copy
 
-The independent shell cases used Abaqus/Standard 2024. The meshing, projected shell analysis and stress registration use Gmsh, NumPy, SciPy, scikit-fem, meshio and Matplotlib. Run the following command here to restore the ten case.inp and input.json files in a working copy. It checks each deck against the input checksum in table11_responses.csv.
+The independent shell cases used Abaqus/Standard 2024. The meshing, projected shell analysis and stress registration use Gmsh, NumPy, SciPy, scikit-fem, meshio and Matplotlib. Run the following command here to restore the ten case.inp and input.json files in a working copy. It checks each deck against the input checksum in table7_responses.csv.
 
     python write_decks.py finite_element
 

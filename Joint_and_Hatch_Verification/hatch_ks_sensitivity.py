@@ -32,7 +32,7 @@ def aggregate(stress, rho):
 
 def load_fields(directory):
     groups = {}
-    for row in read(directory / "figure13_stress_profiles.csv"):
+    for row in read(directory / "figure11_stress_profiles.csv"):
         groups.setdefault(key(row), []).append(row)
     fields = {}
     for identifier, group in groups.items():
@@ -42,7 +42,7 @@ def load_fields(directory):
         q = [float(r["q"]) for r in group]
         np.testing.assert_allclose(q, np.linspace(0.025, 0.975, 41), atol=1e-12, rtol=0)
         fields[identifier] = np.asarray([float(r[k]) for r in group for k in STRESS])
-    reference = read(directory / "table11_responses.csv")
+    reference = read(directory / "table7_responses.csv")
     if len(reference) != 10 or len(fields) != 10 or {key(r) for r in reference} != set(fields):
         raise ValueError("Expected five fixed contours on each of two FE meshes")
     for r in reference:

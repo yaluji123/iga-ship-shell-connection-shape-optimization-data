@@ -152,10 +152,10 @@ def vault_checks():
 def hatch_checks():
     hatch = ROOT / "data/hatch_corner"
     samples = defaultdict(list)
-    for r in rows(hatch / "figure13_stress_profiles.csv"):
+    for r in rows(hatch / "figure11_stress_profiles.csv"):
         samples[r["shape"], r["corner_target_size_mm"]].append(r)
     results = {}
-    for r in rows(hatch / "table11_responses.csv"):
+    for r in rows(hatch / "table7_responses.csv"):
         key = r["shape"], r["corner_target_size_mm"]
         group = samples[key]
         require(len(group) == 41 and len({x["station_1based"] for x in group}) == 41, key)
@@ -170,7 +170,7 @@ def hatch_checks():
     require(len(results) == len(samples) == 10, "Hatch cases")
     reductions = [round(drop(x,y), 2) for x,y in zip(results["initial","16.25"], results["local_200","16.25"])]
     require(reductions == [9.75, 3.24, 6.58], "Hatch reductions")
-    print("Hatch fine mesh, deck peak, coaming peak and KS reductions (%):", *reductions)
+    print("Hatch, fine mesh. Reductions in maximum sampled deck stress, maximum sampled coaming stress and KS (%):", *reductions)
     for r in rows(ROOT / "Joint_and_Hatch_Verification/constant_area/results.csv"):
         require(float(r["freeze_stress"]) < 0 < float(r["complete"]), "Projection sensitivity")
     solves = []

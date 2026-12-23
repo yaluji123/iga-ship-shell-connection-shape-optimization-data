@@ -22,7 +22,7 @@ The script verifies SHA-256 checksums and calculates the main differences in com
 | Sections 4.5 and 6.1, Table 3 | [Shell pair](Anchored_Shell_Pair/README.md). The four combinations of shell extension and prescribed edge are in fixed_profile_cross.csv. |
 | Section 5.1, Table 4 | [Biaxially loaded plate](Biaxial_Hole_Replication_Data/README.md). Compare optimized contours on equal-resolution finite element meshes. |
 | Sections 5.2 and 6.2, Tables 5 and 6 | [Groin vault](Groin_Vault_Replication_Data/README.md). The energy and stress optimizations start from different shapes. |
-| Sections 5.3 and 6.2–6.3, Table 7 | [Deck opening and coaming](data/hatch_corner/README.md). The ten cases cover five shapes at two mesh sizes. The response and profile files are table11_responses.csv and figure13_stress_profiles.csv. The sector area uses the coaming midsurface. Cargo clearance accounts for half the 12 mm thickness. |
+| Sections 5.3 and 6.2–6.3, Table 7 | [Deck opening and coaming](data/hatch_corner/README.md). The ten cases cover five shapes at two mesh sizes. See the [Table 7 results](data/hatch_corner/table7_responses.csv) and the [stress profiles for Figure 11(a,b)](data/hatch_corner/figure11_stress_profiles.csv). The sector area uses the coaming midsurface. Cargo clearance accounts for half the 12 mm thickness. |
 | Section 5.3.3 | [Projection derivatives](data/hatch_corner/junction_and_projection/README.md) and the [constant-area check](Joint_and_Hatch_Verification/constant_area/verify.py). |
 | Section 5.3.4, Table 8 | [Matched searches](data/hatch_corner/matched_search/README.md). Each count includes one final equilibrium check. The searches are separate from the Local 200 design in Table 7. |
 

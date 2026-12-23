@@ -50,7 +50,7 @@ if __name__=='__main__':
         gaps.append(dict(profile=k,bound_mm=lb,static_gap_mm=v,q_closest=q,X_mm=c[0],Y_mm=c[1],check_mm=e))
     for mesh in [32.5,16.25]:
         def pick(file,col):return {r['shape']:r for r in data(file) if float(r[col])==mesh}
-        m=pick(M/'table11_responses.csv','corner_target_size_mm')
+        m=pick(M/'table7_responses.csv','corner_target_size_mm')
         n=pick(M/'junction_and_projection'/'junction_peaks.csv','corner_size_mm')
         f=pick(M/'fixed_distance_90mm'/'fixed_offset_results.csv','mesh_mm')
         for k in meta:

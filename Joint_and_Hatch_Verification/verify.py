@@ -68,9 +68,9 @@ def verify(output):
             profiles.append(dict(profile=key,q=q[i],junction_x_mm=x[i],junction_y_mm=y[i],deck_x_mm=xdeck[i],deck_y_mm=ydeck[i],coaming_z_mm=100))
     write(output/'hatch_material_points.csv',profiles)
     # The two coaming faces are both included in the KS value at each parameter.
-    stress=read(M/'figure13_stress_profiles.csv')
+    stress=read(M/'figure11_stress_profiles.csv')
     peaks=read(M/'junction_and_projection'/'junction_peaks.csv')
-    responses=read(M/'table11_responses.csv')
+    responses=read(M/'table7_responses.csv')
     comparison=[]
     for mesh in (32.5,16.25):
         for upper in (100,200):

@@ -3,8 +3,8 @@
   "maximum_error_MPa": 0.0,
   "definition": "Compare the contributions to the KS exponential sum using both coaming faces. A common shift cancels from all ratios.",
   "inputs_sha256": {
-    "figure13_stress_profiles.csv": "ac8805e78214d50dcadbbbc2f840b263baf544d7ceae35ce6cdfff540c206cb6",
-    "table11_responses.csv": "04bd63feb43883f628060b67e864f86fcbbdc5cdcbd458ec47d0fc6130aa41f9"
+    "figure11_stress_profiles.csv": "ac8805e78214d50dcadbbbc2f840b263baf544d7ceae35ce6cdfff540c206cb6",
+    "table7_responses.csv": "04bd63feb43883f628060b67e864f86fcbbdc5cdcbd458ec47d0fc6130aa41f9"
   },
   "comparisons": [
     {

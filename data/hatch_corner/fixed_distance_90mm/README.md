@@ -35,4 +35,4 @@ After extracting all ten files, pass their common working directory to --fields.
 
 For the two local reshaping cases with limits of 100 and 200 mm, the 90 mm sample gives KS reductions of 4.62% and 6.33% on the 16.25 mm mesh and 4.76% and 6.41% on the 32.5 mm mesh. The material-following reductions in Table 7 are 5.18% and 6.58% on the finer mesh, and 5.37% and 6.67% on the coarser mesh.
 
-The hatch figure is Figure 11 in the accompanying manuscript. The profile data in the parent directory use the original figure number 13 in the file name.
+For the stresses at the material points tracked in Figure 11(a,b), see [the stress profiles](../figure11_stress_profiles.csv).
